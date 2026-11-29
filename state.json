@@ -840,7 +840,8 @@
   "28/11 noche (corrida): para 29/11 solo 11/52 programados (Metricool 2/12: Niko ar, Niko 6; Nuelink 9/40). Pool real casi agotado: lo demas de locales es promo vencida (2x50, 2x70, 3x80, Cyber, mochilas), skits sin contenido o Via Lola a la vista (descartados n03/n08/n11/n12 del render: flyer/cajas Vialola). Mica 06-11/11-11/14-11/17-11 son 8K HEVC (7680x4320, 1-1.7 GB): no se pueden procesar en 2 CPUs a ritmo de 52/dia. Niko 5 sin contenido de tienda online. Reuso no aplicado (regla 26/11). Whisper: HF_HUB_DISABLE_XET=1 para bajar el modelo. Repo ~3 GB (.git 2.8G): sin borrar nada (todo <30 dias). Evaluacion 3/7 dias NO corrida esta noche.",
   "28/11 noche (corrida manual): 29/11 queda en 22/52 (Metricool 10/12: Niko 5 sin 17:45 y 20:30; Nuelink 12/40). Se subieron 11 videos nuevos (videos/2026-11-29/v01..v11). NO se usaron los Editados Mica libres de 150 MB a 1 GB (8K, inviables en 2 CPU) ni las promos vencidas (2x70, 3x80, 3x90, cajas sorpresa, liquidaciones) ni las menciones a Vía Lola. Whisper OK (faster-whisper instalado, modelo en /opt/whisper-small). Pool local sin usar casi agotado: falta material nuevo de locales (con promos vigentes) y versiones cortas o proxies 1080p de los Mica 8K.",
   "28/11 (revisión por Martín): el inventario recursivo de locales (Niko 1/2 Rocky/3/4/7) encontró 61 archivos sin usar; muchos son promos vencidas (liquidaciones, 2x70, 3x80, Cyber, Vía Lola). Se usaron 9 más (Eluu ×3, 6-11 ×3, Niko 7 ×2, Niko 3 28/11). 29/11 queda en 31/52 (Metricool 12/12; Nuelink 19/40). Quedan sin usar: Mica 8K (150MB–1GB, procesar a 1080p en background), Niko 7 IMG_4224/4226 (sin voz), Eluu-4 (liquidación vencida).",
-  "29/11 noche (corrida): 52/52 para 30/11 (Metricool 12/12 + Nuelink 40/40, ids Nuelink 5428935-5428979). Sin material virgen procesable: 52 RE-VERSIONES (regla 28/11) de cortes 28-29/11 con gancho nuevo (texto rojo 3 s), 1.08x, cierre niko.ar, cuenta distinta a la original. Descartados por promo vencida/Vía Lola visible: n11,n33,n48,n08,n21,n45,n29,v07. Nuelink 22-26/11: max 433 vistas, mediana ~84, sin virales ni FAILED. Mica 8K sigue sin usar."
+  "29/11 noche (corrida): 52/52 para 30/11 (Metricool 12/12 + Nuelink 40/40, ids Nuelink 5428935-5428979). Sin material virgen procesable: 52 RE-VERSIONES (regla 28/11) de cortes 28-29/11 con gancho nuevo (texto rojo 3 s), 1.08x, cierre niko.ar, cuenta distinta a la original. Descartados por promo vencida/Vía Lola visible: n11,n33,n48,n08,n21,n45,n29,v07. Nuelink 22-26/11: max 433 vistas, mediana ~84, sin virales ni FAILED. Mica 8K sigue sin usar.",
+  "29/11 noche (corrida): 30/11 verificado en plataformas: Metricool 12/12 (7799818, 7788943, 7798880) y Nuelink 40/40 (10 canales, 4 c/u, ids 5428935-5428979). No se programó nada nuevo (corrida repetida). Evaluación 3 días del 26/11: 0 virales, 5 prometedores Nuelink + 1 Metricool (ver evaluaciones). 0 FAILED 20-29/11. Incentivo 23-28/11 sin verificar."
  ],
  "posts": [
   {
@@ -9413,7 +9414,7 @@
    "nota_14_11": "Cierre sábado NO verificado en esta corrida (sin acceso a conteo por createdTime)."
   },
   "2026-11-23": {
-   "nota": "Semana 23-28/11 pendiente: conteo por fecha de subida no verificado en esta corrida (Friday check no completado)."
+   "nota": "Semana 23-28/11: NO verificada en la corrida del 29/11 (no hay conteo por fecha de subida por local). Pendiente: el sábado 28/11 queda sin CUMPLE/NO CUMPLE."
   }
  },
  "ig_marketing": {
@@ -9557,6 +9558,70 @@
   "2026-11-27": [
    {
     "nota": "Evaluacion a 3 dias de posts del 24/11 NO corrida esta noche (pendiente proxima corrida)."
+   }
+  ],
+  "2026-11-29_3d_26-11": [
+   {
+    "plataforma": "nuelink",
+    "cuenta": "109616 / 325831 Niko calzados Martin",
+    "postId": 5405958,
+    "gancho": "Amanecimos cantando",
+    "vistas": 379,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados Martin/video/7712514612175932693",
+    "origen": "charla de Martín (mediana cuenta 82,5)"
+   },
+   {
+    "plataforma": "nuelink",
+    "cuenta": "109607 / 325785 Niko calzados",
+    "postId": 5405950,
+    "gancho": "No lo edité y quedó así",
+    "vistas": 320,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados/video/7712584148006849844",
+    "origen": "sin editar"
+   },
+   {
+    "plataforma": "nuelink",
+    "cuenta": "110480 / 327441 Niko calzados capcut",
+    "postId": 5405971,
+    "gancho": "Si trabajás en un local, esto te pasa",
+    "vistas": 308,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados capcut/video/7712584142357024021",
+    "origen": "humor de local"
+   },
+   {
+    "plataforma": "nuelink",
+    "cuenta": "109607 / 325785 Niko calzados",
+    "postId": 5405951,
+    "gancho": "2 años después de China",
+    "vistas": 258,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados/video/7712626670288588052",
+    "origen": "China"
+   },
+   {
+    "plataforma": "nuelink",
+    "cuenta": "110480 / 327441 Niko calzados capcut",
+    "postId": 5405970,
+    "gancho": "Fui a China esperando ver robots",
+    "vistas": 256,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados capcut/video/7712514587253427476",
+    "origen": "China"
+   },
+   {
+    "plataforma": "metricool",
+    "cuenta": "7788943 Niko 6",
+    "vistas": 197,
+    "likes": 5,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@nikolibertador/video/7712514621684321556",
+    "origen": "Metricool 26/11 (mediana 83, 12 posts)"
+   },
+   {
+    "nota": "Nuelink 26/11: 40 posts, mediana 82,5 vistas, max 379. 0 VIRAL (≥5.000). 5 PROMETEDOR (≥2x). 0 FAILED entre 20/11 y 29/11. Metricool 26/11: 12 posts, mediana 83, 1 PROMETEDOR. Metricool 7 días no evaluado; re-versiones 28/11 y 29/11 aún no tienen 3 días."
    }
   ]
  },
