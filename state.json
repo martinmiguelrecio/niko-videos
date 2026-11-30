@@ -841,7 +841,8 @@
   "28/11 noche (corrida manual): 29/11 queda en 22/52 (Metricool 10/12: Niko 5 sin 17:45 y 20:30; Nuelink 12/40). Se subieron 11 videos nuevos (videos/2026-11-29/v01..v11). NO se usaron los Editados Mica libres de 150 MB a 1 GB (8K, inviables en 2 CPU) ni las promos vencidas (2x70, 3x80, 3x90, cajas sorpresa, liquidaciones) ni las menciones a Vía Lola. Whisper OK (faster-whisper instalado, modelo en /opt/whisper-small). Pool local sin usar casi agotado: falta material nuevo de locales (con promos vigentes) y versiones cortas o proxies 1080p de los Mica 8K.",
   "28/11 (revisión por Martín): el inventario recursivo de locales (Niko 1/2 Rocky/3/4/7) encontró 61 archivos sin usar; muchos son promos vencidas (liquidaciones, 2x70, 3x80, Cyber, Vía Lola). Se usaron 9 más (Eluu ×3, 6-11 ×3, Niko 7 ×2, Niko 3 28/11). 29/11 queda en 31/52 (Metricool 12/12; Nuelink 19/40). Quedan sin usar: Mica 8K (150MB–1GB, procesar a 1080p en background), Niko 7 IMG_4224/4226 (sin voz), Eluu-4 (liquidación vencida).",
   "29/11 noche (corrida): 52/52 para 30/11 (Metricool 12/12 + Nuelink 40/40, ids Nuelink 5428935-5428979). Sin material virgen procesable: 52 RE-VERSIONES (regla 28/11) de cortes 28-29/11 con gancho nuevo (texto rojo 3 s), 1.08x, cierre niko.ar, cuenta distinta a la original. Descartados por promo vencida/Vía Lola visible: n11,n33,n48,n08,n21,n45,n29,v07. Nuelink 22-26/11: max 433 vistas, mediana ~84, sin virales ni FAILED. Mica 8K sigue sin usar.",
-  "29/11 noche (corrida): 30/11 verificado en plataformas: Metricool 12/12 (7799818, 7788943, 7798880) y Nuelink 40/40 (10 canales, 4 c/u, ids 5428935-5428979). No se programó nada nuevo (corrida repetida). Evaluación 3 días del 26/11: 0 virales, 5 prometedores Nuelink + 1 Metricool (ver evaluaciones). 0 FAILED 20-29/11. Incentivo 23-28/11 sin verificar."
+  "29/11 noche (corrida): 30/11 verificado en plataformas: Metricool 12/12 (7799818, 7788943, 7798880) y Nuelink 40/40 (10 canales, 4 c/u, ids 5428935-5428979). No se programó nada nuevo (corrida repetida). Evaluación 3 días del 26/11: 0 virales, 5 prometedores Nuelink + 1 Metricool (ver evaluaciones). 0 FAILED 20-29/11. Incentivo 23-28/11 sin verificar.",
+  "30/11 (corrida diurna, Lunes 11:20 ART): 1/12 YA ESTABA COMPLETO: Metricool 12/12 (7799818, 7788943, 7798880; ids 447077381-447077810) y Nuelink 40/40 (ids 5433734-5433777), programados en la corrida 29/11 23:03 ART y registrados hoy en posts (archivo no anotado). No se programo nada nuevo. Evaluacion 3 dias del 27/11 hecha (evaluaciones['2026-11-30_3d_27-11']): 0 virales, 14 prometedores Nuelink y 2 Metricool, 0 FAILED. Incentivo 23-28/11 sigue sin verificar."
  ],
  "posts": [
   {
@@ -9361,6 +9362,578 @@
    "musica": "original del clip",
    "version": "v2 (re-versión, gancho nuevo)",
    "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "metricool",
+   "cuenta": "7799818 Niko ar",
+   "post_id": "447077381",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá lo que se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "metricool",
+   "cuenta": "7799818 Niko ar",
+   "post_id": "447077528",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Vos también sos así?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "metricool",
+   "cuenta": "7799818 Niko ar",
+   "post_id": "447077659",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Por qué nos reímos tanto?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "metricool",
+   "cuenta": "7799818 Niko ar",
+   "post_id": "447077717",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Así se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "metricool",
+   "cuenta": "7788943 Niko 6",
+   "post_id": "447077418",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá hasta el final",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "metricool",
+   "cuenta": "7788943 Niko 6",
+   "post_id": "447077552",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo es un día en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "metricool",
+   "cuenta": "7788943 Niko 6",
+   "post_id": "447077689",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Lo que no se ve de un local",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "metricool",
+   "cuenta": "7788943 Niko 6",
+   "post_id": "447077752",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Por qué pasa esto en un local?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "metricool",
+   "cuenta": "7798880 Niko 5",
+   "post_id": "447077451",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Quién no pasó por esto?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "metricool",
+   "cuenta": "7798880 Niko 5",
+   "post_id": "447077603",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo nos divertimos trabajando",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "metricool",
+   "cuenta": "7798880 Niko 5",
+   "post_id": "447077626",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Nadie te cuenta esto de un local",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "metricool",
+   "cuenta": "7798880 Niko 5",
+   "post_id": "447077810",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Nadie te cuenta esto de un local",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327723 (col 110670) info",
+   "post_id": "5433741",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá hasta el final",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327723 (col 110670) info",
+   "post_id": "5433754",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Lo que no se ve de un local",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327723 (col 110670) info",
+   "post_id": "5433766",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Esto pasa todos los días",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327723 (col 110670) info",
+   "post_id": "5433776",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Por qué pasa esto en un local?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327441 (col 110480) capcut",
+   "post_id": "5433740",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá lo que se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327441 (col 110480) capcut",
+   "post_id": "5433755",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Por qué pasa esto en un local?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327441 (col 110480) capcut",
+   "post_id": "5433764",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Te pasó alguna vez?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327441 (col 110480) capcut",
+   "post_id": "5433774",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo nos divertimos trabajando",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327402 (col 110479) reels",
+   "post_id": "5433739",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Quién no pasó por esto?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327402 (col 110479) reels",
+   "post_id": "5433753",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo nos divertimos trabajando",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327402 (col 110479) reels",
+   "post_id": "5433763",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo se trabaja en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327402 (col 110479) reels",
+   "post_id": "5433775",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá hasta el final",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "328528 (col 110478) post",
+   "post_id": "5433743",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá lo que se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "328528 (col 110478) post",
+   "post_id": "5433756",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Por qué nos reímos tanto?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "328528 (col 110478) post",
+   "post_id": "5433768",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Te pasó alguna vez?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "328528 (col 110478) post",
+   "post_id": "5433778",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Así se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327181 (col 110393) clips",
+   "post_id": "5433738",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá hasta el final",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327181 (col 110393) clips",
+   "post_id": "5433752",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo es un día en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327181 (col 110393) clips",
+   "post_id": "5433761",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá lo que se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327181 (col 110393) clips",
+   "post_id": "5433772",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Vos también sos así?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325831 (col 109616) Martin",
+   "post_id": "5433737",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá lo que se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325831 (col 109616) Martin",
+   "post_id": "5433751",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Vos también sos así?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325831 (col 109616) Martin",
+   "post_id": "5433762",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Por qué nos reímos tanto?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325831 (col 109616) Martin",
+   "post_id": "5433773",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Quién no pasó por esto?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325823 (col 109608) SJ-SL-MZA",
+   "post_id": "5433736",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Quién no pasó por esto?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325823 (col 109608) SJ-SL-MZA",
+   "post_id": "5433746",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo nos divertimos trabajando",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325823 (col 109608) SJ-SL-MZA",
+   "post_id": "5433760",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo se trabaja en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325823 (col 109608) SJ-SL-MZA",
+   "post_id": "5433770",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo es un día en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325785 (col 109607) Niko calzados",
+   "post_id": "5433735",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá hasta el final",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325785 (col 109607) Niko calzados",
+   "post_id": "5433745",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo es un día en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325785 (col 109607) Niko calzados",
+   "post_id": "5433758",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá lo que se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325785 (col 109607) Niko calzados",
+   "post_id": "5433771",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá lo que se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325777 (col 109587) corp.",
+   "post_id": "5433734",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Mirá lo que se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325777 (col 109587) corp.",
+   "post_id": "5433744",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Vos también sos así?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325777 (col 109587) corp.",
+   "post_id": "5433759",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Por qué nos reímos tanto?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "325777 (col 109587) corp.",
+   "post_id": "5433769",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Así se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 10:00 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327761 (col 109544) shorts",
+   "post_id": "5433742",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "¿Quién no pasó por esto?",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 13:15 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327761 (col 109544) shorts",
+   "post_id": "5433757",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Así se vive en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 17:45 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327761 (col 109544) shorts",
+   "post_id": "5433767",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Cómo se trabaja en Niko",
+   "evaluado": false
+  },
+  {
+   "fecha": "2026-12-01 20:30 ART",
+   "plataforma": "nuelink",
+   "cuenta": "327761 (col 109544) shorts",
+   "post_id": "5433777",
+   "archivo_final": "no registrado (programado en corrida 29/11 23:03 ART; archivo no anotado)",
+   "origen": "programado en corrida 29/11 noche, registrado el 30/11",
+   "tipo": "no_registrado_previo",
+   "gancho": "Nadie te cuenta esto de un local",
+   "evaluado": false
   }
  ],
  "trends": {
@@ -9622,6 +10195,80 @@
    },
    {
     "nota": "Nuelink 26/11: 40 posts, mediana 82,5 vistas, max 379. 0 VIRAL (≥5.000). 5 PROMETEDOR (≥2x). 0 FAILED entre 20/11 y 29/11. Metricool 26/11: 12 posts, mediana 83, 1 PROMETEDOR. Metricool 7 días no evaluado; re-versiones 28/11 y 29/11 aún no tienen 3 días."
+   }
+  ],
+  "2026-11-30_3d_27-11": [
+   {
+    "plataforma": "nuelink",
+    "cuenta": "325777 (col 109587) Niko calzados corp.",
+    "postId": 5411692,
+    "gancho": "SI TRABAJAS EN UN LOCAL ESTO TE PASA",
+    "vistas": 418,
+    "likes": 14,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados corp./video/7712885663791680788"
+   },
+   {
+    "plataforma": "nuelink",
+    "cuenta": "327402 (col 110479) Niko calzados reels",
+    "postId": 5411714,
+    "gancho": "KILOMETROS Y MUSICA",
+    "vistas": 401,
+    "likes": 1,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados reels/video/7712885689842421013"
+   },
+   {
+    "plataforma": "nuelink",
+    "cuenta": "327402 (col 110479) Niko calzados reels",
+    "postId": 5411716,
+    "gancho": "5 SANDALIAS PARA EL CALOR",
+    "vistas": 367,
+    "likes": 0,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados reels/video/7712997787574488341"
+   },
+   {
+    "plataforma": "nuelink",
+    "cuenta": "327402 (col 110479) Niko calzados reels",
+    "postId": 5411713,
+    "gancho": "RUMBO AL NORTE",
+    "vistas": 359,
+    "likes": 5,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados reels/video/7712835552541723905"
+   },
+   {
+    "plataforma": "nuelink",
+    "cuenta": "109544 (327761) Niko calzados shorts",
+    "postId": 5411733,
+    "gancho": "Fui a China esperando ver robots",
+    "vistas": 342,
+    "likes": 9,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@Niko calzados shorts/video/7712885672473857300"
+   },
+   {
+    "plataforma": "metricool",
+    "cuenta": "7798880 Niko 5",
+    "vistas": 403,
+    "likes": 9,
+    "comentarios": 1,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@nikocalzadomendoza/video/7712955235265776914",
+    "origen": "Metricool 27/11 (mediana 87, 12 posts)"
+   },
+   {
+    "plataforma": "metricool",
+    "cuenta": "7788943 Niko 6",
+    "vistas": 282,
+    "likes": 4,
+    "veredicto": "PROMETEDOR",
+    "url": "https://www.tiktok.com/@nikolibertador/video/7712836130994998580",
+    "origen": "Metricool 27/11 (mediana 87)"
+   },
+   {
+    "nota": "Nuelink 27/11: 40 posts publicados, mediana 80,5 vistas, max 418. 0 VIRAL (>=5.000). 14 PROMETEDOR (>=2x mediana); se listan los 5 mejores. 0 FAILED y 0 RETRYING entre 27/11 y 30/11. Metricool 27/11: 12 posts, mediana 87, 0 VIRAL, 2 PROMETEDOR. Sin caida de mediana >40% (3 dias seguidos)."
    }
   ]
  },
