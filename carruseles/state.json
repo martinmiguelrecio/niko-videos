@@ -3,7 +3,7 @@
   "fecha": "2026-11-28",
   "nota": "Outliers 20-28/11 (vidIQ, LatAm es): @cuerosboulevard.ok (AR) 'UNA SANDALIA, CUATRO ESTILOS' hebillas intercambiables 104.7K (19.7x); @quotidiano_co combinaciones '¿cuál te gustó más? Te leo' 4.5M (140x); @yanbal 3 maneras de brillar estas fiestas 1.4M (54x); @sandragragera_ looks para cenas de Navidad 241K (11.4x); TikTok AR 'Probé cada nivel de...' parte 2 (555-1541x). Patrón: series en partes, persona real, 'te leo'. Sarkany: ÚLTIMO SALE DEL AÑO hasta 60% OFF (27-28/11), live shopping 236K. Ganga: relato de crisis + premio 'Marca Revelación' 122-479K, cientos/miles de comentarios.",
   "que_hacer": "Niko: SERIE CHINA (parte 2 el 29/11, parte 3 si la piden) — el storytelling con Martín es lo que más rinde por lejos. VL: seguir guías tipo reglas/errores (ganador 25/11) alternando con LA ELEGIDA y 3 opciones+voto; ángulo fiestas hasta fin de año. Los CTA 'Comentá LOLA' casi no generan comentarios: probar pregunta abierta corta.",
-  "datos_nuestros": "VL IG 12:30: 25/11 1495 (GANADOR), 26/11 1242, 27/11 124 (a 1 día), 23/11 1225, 24/11 775. Niko: 25/11 1311, 27/11 China 5805 a 1 día (90 interacciones, 9 comentarios).",
+  "datos_nuestros": "VL IG 12:30: 25/11 1495 (GANADOR), 26/11 1242, 27/11 124 (a 1 día), 23/11 1225, 24/11 775. Niko: 25/11 1311, 27/11 China 5805 a 1 día (90 interacciones, 9 comentarios). | 29/11 (2-3 días): VL 26/11 POV ELEGIDA 1735 (GANADOR), 27/11 3 fiestas 202, 28/11 finde 175 (a 1 día). Niko China 27/11 9569 alcance, 150 interacciones, 11 comentarios, 5 guardados a 2 días (evaluar 30/11).",
   "anterior": {
    "fecha": "2026-11-26",
    "nota": "Outliers 22-26/11 (vidIQ, LatAm es): @yanbal '3 maneras de brillar estas fiestas ¿cuál eliges tú?' 907K (35.7x); @erikazaba unboxing de zapatos de viaje 272K (3.4x); @almadozal outfits temporada navideña 165K (5.6x); @fedeseverini combinar colores 3.7M. Patrón: 3 opciones para las fiestas + '¿cuál elegís?'; detrás de escena/viaje con persona real. Sarkany: BLACK SARKANY hasta 60% OFF con live shopping (26/11). Ganga: sigue relato en primera persona de su crisis logística (211-445K, cientos de comentarios). Black Friday 27/11: Tiendanube sin promos nuestras.",
@@ -1186,14 +1186,25 @@
    ],
    "promo": "envío gratis desde $100.000 (Tiendanube sin promos activas)",
    "collaborators": "no",
-   "evaluado": false,
+   "evaluado": true,
    "hecho_por": "tarea nocturna 25/11 (AR)",
    "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-11-26/vialola/",
    "metricool_id": 442546384,
    "metricool_uuid": "-4501976045772910701",
    "metricool_fb_tt_id": 442546397,
    "metricool_fb_tt_uuid": "3283390913827652524",
-   "nota_agenda": "getScheduledPosts VL y Niko 26/11 vacíos → VL 12:30/12:31 (pedido Martín 21/11). Niko no toca (último 25/11); próximo Niko 27/11."
+   "nota_agenda": "getScheduledPosts VL y Niko 26/11 vacíos → VL 12:30/12:31 (pedido Martín 21/11). Niko no toca (último 25/11); próximo Niko 27/11.",
+   "resultado": {
+    "fecha_eval": "2026-11-29",
+    "ig_alcance": 1735,
+    "ig_interacciones": 12,
+    "comentarios": 0,
+    "guardados": 0,
+    "compartidos": 0,
+    "mediana_vl_ig_alcance": 367,
+    "veredicto": "GANADOR",
+    "nota": "4.73x mediana VL. Mejor carrusel nuestro de VL hasta ahora; POV + LA ELEGIDA (un modelo). Agencia mismo día 1543. Sin comentarios (CTA LOLA)."
+   }
   },
   {
    "fecha_publicacion": "2026-11-27",
@@ -1337,6 +1348,35 @@
    "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-11-29/niko/",
    "metricool_id": 446001632,
    "metricool_uuid": "-1458853711105275204"
+  },
+  {
+   "fecha_publicacion": "2026-11-30",
+   "hora": "12:30",
+   "marca": "vialola",
+   "formato": "POV + LA ELEGIDA (repite fórmula del GANADOR 26/11, otro modelo): sandalia marrón de taco ancho de madera con tira al tobillo (sesión Candela, outfit encaje blanco). Portada modelo → detalle taco 'no se entierra en el pasto' → video (detalle + sentada) → tira al tobillo → de día short y encaje → 'un par para todo diciembre' → cierre pregunta abierta '¿CON QUÉ LA USARÍAS? TE LEO' (sin palabra clave LOLA, prueba de CTA abierto). Banda negra arriba + foto entera fondo desenfocado. Mixto (1 video de 2 tramos). Sin precio.",
+   "tendencia": "POV+LA ELEGIDA (ganador 26/11 1735); ángulo fiestas/diciembre; CTA pregunta abierta corta",
+   "gancho": "POV: TE INVITARON A UN BRINDIS EN EL JARDÍN / NECESITAMOS SABER ¿CON QUÉ LA USARÍAS? TE LEO",
+   "fotos": [
+    "Candela C43 1GUXDTZvDMSwAIakwCeipEclFPIHE-qS1 (portada)",
+    "Candela C44 1lk57WAF2PmEGrTK95KyxZPDwBx90xjRX",
+    "Candela C47 1xMVOWRcRr6z-QiPbkMWMwiqiWC9isEnR",
+    "Candela C40 1j55EyIE4z5lpxMJYBKVgrD1s9h7kncNL",
+    "Candela C42 1AvhM1wjb3sQRptI3KUHEW9aXDG_qfM-x",
+    "Candela C39 1byU6sKmxPpAPBleXUosl8OYdy8OQh2yF (descartada, no publicada)"
+   ],
+   "videos": [
+    "Candela Cv11 1weh0s-5EFXjF27ksUen_DBOB4uCbJfNt (1-3.6s + 8-12s, slide 3 IG; frame 2s = slide 3 FB/TT; frame 10.5s = cierre)"
+   ],
+   "promo": "envío gratis desde $100.000 (vialola.com.ar no se pudo leer esta noche)",
+   "collaborators": "no",
+   "evaluado": false,
+   "hecho_por": "tarea nocturna 29/11 (AR)",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-11-30/vialola/",
+   "metricool_id": 447062372,
+   "metricool_uuid": "5136053221616862945",
+   "metricool_fb_tt_id": 447062387,
+   "metricool_fb_tt_uuid": "-7276679829728049079",
+   "nota_agenda": "getScheduledPosts VL y Niko 30/11 vacíos → VL 12:30/12:31. Niko no toca (último 29/11, sale 01/12)."
   }
  ],
  "instrucciones_martin": [
