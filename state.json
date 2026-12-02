@@ -15289,7 +15289,89 @@
         }
       }
     ],
-    "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China."
+    "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
+    "revisiones": [
+      {
+        "fecha": "2026-12-02",
+        "ventana": "publicaciones 2026-11-25 a 2026-11-28; métricas lifetime vía vidIQ (cuenta 29769988702684944)",
+        "tabla_ordenada_por_vistas": [
+          {
+            "post": "Esto es China: voz clonada (2026-11-28)",
+            "permalink": "https://www.instagram.com/reel/DgSZEcTA7iQ/",
+            "vistas": 2646,
+            "alcance": 1643,
+            "likes": 25,
+            "comentarios": 0,
+            "guardados": 3,
+            "compartidos": 0,
+            "retencion_promedio_pct": 76.7,
+            "skip_rate_pct": 36.6,
+            "estado": "con datos",
+            "candidato": "TikTok y YouTube (pendiente OK de Martín)"
+          },
+          {
+            "post": "Camino a La Rioja / rueda (2026-11-26)",
+            "permalink": "https://www.instagram.com/reel/DgNTveoBLyC/",
+            "vistas": 362,
+            "alcance": 259,
+            "likes": 7,
+            "comentarios": 0,
+            "guardados": 0,
+            "compartidos": 0,
+            "retencion_promedio_pct": 54.9,
+            "skip_rate_pct": 27.5,
+            "estado": "con datos",
+            "candidato": "no"
+          },
+          {
+            "post": "Un grupo chino compró una fábrica (2026-11-28)",
+            "permalink": null,
+            "mediaId": "17992144854064897",
+            "estado": "sin datos: vidIQ responde owner_media_not_found (no pertenece a la cuenta o fue borrado)",
+            "candidato": "no"
+          },
+          {
+            "post": "Nací adentro de una fábrica (2026-11-28)",
+            "permalink": null,
+            "mediaId": "18015373415989559",
+            "estado": "sin datos: vidIQ responde owner_media_not_found (no pertenece a la cuenta o fue borrado)",
+            "candidato": "no"
+          },
+          {
+            "post": "Así se elige el cuero en China (2026-11-25)",
+            "permalink": "https://www.instagram.com/reel/DgLANjOhlwT/",
+            "estado": "sin datos: no aparece en el listado de reels de la cuenta desde 2026-11-25",
+            "candidato": "no"
+          },
+          {
+            "post": "El pasillo de aviamentos (2026-11-25)",
+            "permalink": "https://www.instagram.com/reel/DgLAV_1zmLt/",
+            "estado": "sin datos: no aparece en el listado de reels de la cuenta desde 2026-11-25",
+            "candidato": "no"
+          },
+          {
+            "post": "Muestrarios de cuero (2026-11-25)",
+            "permalink": "https://www.instagram.com/reel/DgLAiH5qBqx/",
+            "estado": "sin datos: no aparece en el listado de reels de la cuenta desde 2026-11-25",
+            "candidato": "no"
+          }
+        ],
+        "mediana_vistas_posts_con_datos": 1504.0,
+        "mediana_vistas_context_reels_cuenta_misma_ventana": 1489.0,
+        "n_posts_con_datos": 2,
+        "criterio_candidato": "Candidato = post con datos cuyas vistas superan claramente la mediana de reels de la cuenta en la misma ventana (1.489 vistas, n=10, incluye un reel de marca con 12.772). Con solo 2 posts con datos, la mediana personal (1.504) no es estadísticamente significativa; se usa como referencia, no como umbral.",
+        "candidatos_TikTok_martinmiguel": [
+          "DgSZEcTA7iQ"
+        ],
+        "candidatos_YouTube_tinchomiguel": [
+          "DgSZEcTA7iQ"
+        ],
+        "publicado_en_tiktok_o_youtube": false,
+        "que_se_repite": "Tema China + voz clonada con aclaración: el que más vistas, guardados y retención tuvo. Ambos reels de la semana con datos tienen gancho en texto; el de la rueda tuvo menos retención y más skip.",
+        "que_no_se_repite": "Reel de la rueda (camino a La Rioja): 362 vistas, retención 54,9 %, skip 27,5 %.",
+        "pendiente": "Confirmar en Instagram si 'grupo chino' y 'nacer en fábrica' fueron borrados o si sus mediaId están mal guardados; y confirmar por qué los 3 reels del 25/11 no aparecen en el listado de la cuenta."
+      }
+    ]
   },
   "carruseles_personales": [
     {
