@@ -1307,14 +1307,26 @@
    "nota_indices": "Cxx = índice en embeddedfolderview de la carpeta Candela (incluye los 15 MOV al principio). OJO: la nude de C123-C128/C132 es CON TACHAS, no tejida.",
    "promo": "envío gratis desde $100.000 (vialola.com.ar no se pudo leer; Tiendanube conectado es Niko: Black Friday 30% off 27-29/11 sólo confirmado en Niko)",
    "collaborators": "no",
-   "evaluado": false,
+   "evaluado": true,
    "hecho_por": "tarea nocturna 27/11 (AR)",
    "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-11-28/vialola/",
    "metricool_id": 445059827,
    "metricool_uuid": "7792005608389627649",
    "metricool_fb_tt_id": 445059847,
    "metricool_fb_tt_uuid": "6203101289701460474",
-   "nota_agenda": "getScheduledPosts VL 28/11 vacío → 12:30/12:31 (pedido Martín 21/11). Niko no toca (último 27/11); el 29/11 Niko puede usar Black Friday 30% off (vence 29/11 23:59) si sigue activo."
+   "nota_agenda": "getScheduledPosts VL 28/11 vacío → 12:30/12:31 (pedido Martín 21/11). Niko no toca (último 27/11); el 29/11 Niko puede usar Black Friday 30% off (vence 29/11 23:59) si sigue activo.",
+   "resultado": {
+    "fecha_eval": "2026-12-01",
+    "ig_alcance": 288,
+    "ig_interacciones": 5,
+    "comentarios": 0,
+    "guardados": 0,
+    "compartidos": 1,
+    "mediana_vl_ig_alcance": 369,
+    "cyber_ref": "Un par para cada plan / 5 sandalias",
+    "veredicto": "FLOJO",
+    "nota": "0.78x mediana VL histórica. Agencia mismo día 16:50 = 857. Segunda lista de 3 productos seguida floja (27/11 308). Datos parciales: 29/11 4 errores 800, 30/11 POV ELEGIDA marrón 151 al día 1 (agencia 30/11 22:01 = 326)."
+   }
   },
   {
    "fecha_publicacion": "2026-11-29",
@@ -1456,6 +1468,35 @@
    "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-01/niko/",
    "metricool_id": 448720705,
    "metricool_uuid": "8987942231594845224"
+  },
+  {
+   "fecha_publicacion": "2026-12-02",
+   "hora": "12:30",
+   "marca": "vialola",
+   "formato": "LA ELEGIDA + GUÍA 4 REGLAS 'LA PLATEADA NO ES SÓLO PARA AÑO NUEVO' (un modelo: sandalia plateada y blanca con plataforma, sesión Candela outfit jean ancho + chaleco rayado): portada modelo → detalle 'altura sin taco' → video (pies → cara) regla 1 jean ancho de día → regla 2 un solo brillo → regla 3 el plateado es un neutro → regla 4 de la plaza al brindis → cierre '¿LA USARÍAS DE DÍA? TE LEO'. Banda negra arriba + foto (contain sobre fondo desenfocado). Mixto (1 video). Sin precio.",
+   "tendencia": "plateado Año Nuevo (@martinaggiu 260x; agencia plateadas 27/11 2190) + sandalias Y2K con jean (El Litoral, verano 2027); reglas = formato que más rinde (25/11 GANADOR, 29/11 800)",
+   "gancho": "LA PLATEADA NO ES SÓLO PARA AÑO NUEVO · Así se usa de día / ¿LA USARÍAS DE DÍA? TE LEO",
+   "fotos": [
+    "Candela C102 1a98ltqv8ZSSN1BWpih4tOo_TNivlm4Qh (portada)",
+    "Candela C103 1gaqQXY3Vv-hw01ZFJ4BRqld7CHTZ7Ms1",
+    "Candela C099 1IFol3PxgVDK1KKwfoce5WEejOSon0W-5",
+    "Candela C104 1_h4QevFcV2k2-ZD-mvNdt-gr5Q5tcsPq",
+    "Candela C105 1zhWCHMD540J5HHtzEgid24EyWXioyMtQ",
+    "Candela C100 1xbylEkOm0KpXCn9kWuRBzo5XAwQUIMIR (cierre)"
+   ],
+   "videos": [
+    "Candela IMG_9166.MOV 1yDciuDRGXPe-rG3O7O3cx0iR8dbbstlQ (0.5-8.5s, slide 3 IG, contain sobre fondo desenfocado; frame 1s = slide 3 FB/TT)"
+   ],
+   "promo": "envío gratis desde $100.000 (vialola.com.ar no se pudo leer)",
+   "collaborators": "no",
+   "evaluado": false,
+   "hecho_por": "tarea nocturna 01/12 (AR)",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-02/vialola/",
+   "metricool_id": 450347264,
+   "metricool_uuid": "-9199811680301333215",
+   "metricool_fb_tt_id": 450347275,
+   "metricool_fb_tt_uuid": "1154690171979972831",
+   "nota_agenda": "getScheduledPosts VL 02/12 vacío → 12:30/12:31. Niko no toca (último 01/12, próximo 03/12). Niko 02/12 tiene sólo trial reels de otra tarea."
   }
  ],
  "instrucciones_martin": [
