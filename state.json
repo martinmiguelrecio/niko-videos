@@ -16439,7 +16439,7 @@
   {
    "fecha": "2026-12-04",
    "pilar": "negocio",
-   "estado": "reemplazado por carrusel de origen (sin escena mayorista); publicando",
+   "estado": "publicado",
    "idea_candidata": "Venta mayorista a otras provincias: qué cambia al vender por mayor vs. por menor, contado desde un caso real de Martín",
    "portadas_candidatas": [
     {
@@ -16493,7 +16493,7 @@
     "hipotesis": "Carrusel sin escena ni dato concreto no genera guardados ni comentarios",
     "limite": "n=1, no concluye"
    },
-   "experimento_en_curso": "Próximo carrusel: una sola variable, portada con escena concreta y una cifra/hecho real de Martín vs. portada genérica del 01/12. Métrica principal: guardados + compartidos sobre alcance.",
+   "experimento_en_curso": "Portada con escena concreta (combi) vs genérica del 01/12. Métrica principal: guardados + compartidos sobre alcance; comparar a 7 días con el del 01/12 (1759 vistas, 702 alcance, 0 guardados, 0 compartidos). n=2, no concluye.",
    "falta": "Una escena real de venta mayorista o en vivo (qué pasó, qué decidió, qué aprendió) y 1 dato que Martín quiera mostrar; fotos de esa escena.",
    "idea_publicada": "De la combi a China: historia de origen con datos ya publicados por Martín (sin datos nuevos)",
    "portada_elegida": "Mis viejos vendían alpargatas en una combi. Hoy viajo a China.",
@@ -16512,7 +16512,12 @@
      "archivo": "IMG_20250515_144758.jpg"
     }
    ],
-   "cuadros_usados": []
+   "cuadros_usados": [],
+   "permalinks": {
+    "instagram": "https://www.instagram.com/p/DgihhP7FAas/",
+    "tiktok": "https://www.tiktok.com/@martinmiguelrecio/photo/7715542626400849172"
+   },
+   "nota": "Slides solo con datos ya publicados por Martín; el pilar Negocio/mayorista sigue pendiente de una escena real."
   }
  ]
 }
