@@ -44,7 +44,7 @@ def photo(i,fn,text,cy=0.35,size=66):
     return im
 slides=[
  typo(1,'Mis viejos vendían alpargatas en una combi. Hoy viajo a China.',size=82),
- typo(2,'Nací en el fondo de una fábrica de zapatos, en San Juan.',size=80),
+ typo(2,'El fondo de mi casa era una fábrica de zapatos.',size=80),
  typo(3,'Mis viejos hacían alpargatas y ojotas.',size=84,small='Las salíamos a vender en una combi.'),
  photo(4,'full_20.jpg','Hoy fabrico zapatos en San Juan y viajo a buscar materiales.',cy=0.60),
  photo(5,'full_26.jpg','Casi 40 años en el mundo del zapato.',cy=0.67),
