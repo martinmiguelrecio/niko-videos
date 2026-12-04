@@ -1,0 +1,20 @@
+#!/bin/bash
+# Reel Dubai desierto - 2026-12-04
+D=/home/claude/work/personal_src/dubai
+F=/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf
+OUT=$1
+V="scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,eq=contrast=1.04:saturation=1.05"
+ffmpeg -y -threads 2 \
+ -ss 10.0 -t 4.0 -i $D/v_160137.mp4 \
+ -ss 0.5 -t 5.5 -i $D/v_160243.mp4 \
+ -ss 8.0 -t 4.0 -i $D/v_160243.mp4 \
+ -ss 0.0 -t 4.0 -i $D/v_160827.mp4 \
+ -ss 13.3 -t 4.0 -i $D/v_160827.mp4 \
+ -filter_complex "\
+[0:v]$V[v0];[1:v]$V[v1];[2:v]$V[v2];[3:v]$V[v3];[4:v]$V[v4];\
+[v0][v1][v2][v3][v4]concat=n=5:v=1:a=0[vc];\
+[vc]drawtext=fontfile=$F:text='Escala en Dubai, camino a China':fontsize=64:fontcolor=white:borderw=4:bordercolor=black@0.8:x=(w-text_w)/2:y=230:enable='between(t,0,3.6)',\
+drawtext=fontfile=$F:text='Cuatriciclo en el desierto':fontsize=64:fontcolor=white:borderw=4:bordercolor=black@0.8:x=(w-text_w)/2:y=230:enable='between(t,4.3,8.5)',\
+drawtext=fontfile=$F:text='¿Te animás a una escala así?':fontsize=64:fontcolor=white:borderw=4:bordercolor=black@0.8:x=(w-text_w)/2:y=230:enable='between(t,17.2,21.5)'[vout];\
+[0:a][1:a][2:a][3:a][4:a]concat=n=5:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=in:d=0.1,afade=t=out:st=20.7:d=0.5[aout]" \
+ -map "[vout]" -map "[aout]" -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -ar 48000 -b:a 192k -movflags +faststart $OUT
