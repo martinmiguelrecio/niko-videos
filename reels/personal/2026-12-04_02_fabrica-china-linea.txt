@@ -1,0 +1,18 @@
+set -e
+ffmpeg -y -loglevel error -threads 2 \
+ -ss 0.8 -t 3.5 -i /tmp/claude-0/wa/VID-20250507-WA0147.mp4 -ss 2 -t 3.5 -i /tmp/claude-0/wa/VID-20250507-WA0157.mp4 -ss 5 -t 3.5 -i /tmp/claude-0/wa/VID-20250507-WA0144.mp4 \
+ -ss 24 -t 3.5 -i /tmp/claude-0/wa/VID-20250507-WA0154.mp4 -ss 7 -t 3 -i /tmp/claude-0/wa/VID-20250507-WA0147.mp4 -ss 3 -t 3 -i /tmp/claude-0/wa/VID-20250507-WA0154.mp4 -ss 5 -t 4.5 -i /tmp/claude-0/wa/VID-20250507-WA0167.mp4 \
+ -loop 1 -i t1.png -loop 1 -i t2.png -loop 1 -i t3.png -loop 1 -i t4.png -loop 1 -i t5.png \
+ -filter_complex "\
+[0:v]scale=1080:-2,crop=1080:1920,setsar=1,fps=30[v0];[1:v]scale=1080:-2,crop=1080:1920,setsar=1,fps=30[v1];\
+[2:v]scale=1080:-2,crop=1080:1920,setsar=1,fps=30[v2];[3:v]scale=1080:-2,crop=1080:1920,setsar=1,fps=30[v3];\
+[4:v]scale=1080:-2,crop=1080:1920,setsar=1,fps=30[v4];[5:v]scale=1080:-2,crop=1080:1920,setsar=1,fps=30[v5];\
+[6:v]scale=1080:-2,crop=1080:1920,setsar=1,fps=30[v6];\
+[v0][v1][v2][v3][v4][v5][v6]concat=n=7:v=1:a=0[vc];\
+[vc]eq=contrast=1.04:saturation=1.05[ve];\
+[ve][7:v]overlay=enable='between(t,0.2,3.3)'[o1];[o1][8:v]overlay=enable='between(t,3.9,7.0)'[o2];\
+[o2][9:v]overlay=enable='between(t,14,16.8)'[o3];[o3][10:v]overlay=enable='between(t,20,22)'[o4];[o4][11:v]overlay=enable='between(t,22.2,24.4)'[vo];\
+[0:a]afade=t=in:d=0.3,apad=whole_dur=3.5,atrim=0:3.5[a0];[1:a]atrim=0:3.5,apad=whole_dur=3.5,atrim=0:3.5[a1];[2:a]atrim=0:3.5,apad=whole_dur=3.5,atrim=0:3.5[a2];\
+[3:a]atrim=0:3.5,apad=whole_dur=3.5,atrim=0:3.5[a3];[4:a]atrim=0:3,apad=whole_dur=3,atrim=0:3[a4];[5:a]atrim=0:3,apad=whole_dur=3,atrim=0:3[a5];[6:a]atrim=0:4.5,apad=whole_dur=4.5,atrim=0:4.5[a6];\
+[a0][a1][a2][a3][a4][a5][a6]concat=n=7:v=0:a=1,afade=t=out:st=23.6:d=0.9,loudnorm=I=-16:TP=-1.5:LRA=11[ao]" \
+ -map "[vo]" -map "[ao]" -t 24.5 -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -r 30 -c:a aac -b:a 160k -ar 48000 -movflags +faststart reel.mp4

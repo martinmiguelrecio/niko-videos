@@ -16383,6 +16383,15 @@
      "youtube": "https://www.youtube.com/watch?v=FyLjgTfOnIQ",
      "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7715453484220353813"
     }
+   },
+   {
+    "archivo": "reels/personal/2026-12-04_02_fabrica-china-linea.mp4",
+    "origen": "carpeta China (Drive), clips VID-20250507-WA0147/0157/0144/0154/0167 (piso de fábrica)",
+    "tipo": "Manual (pedido de Martín 04/12)",
+    "fecha": "2026-12-04",
+    "texto": "Así se hace una zapatilla en China",
+    "estado": "pendiente de aprobación, sin publicar",
+    "permalink": null
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -16574,6 +16583,48 @@
     "archivo": "video_20250428_160827.mp4",
     "desde": 13.3,
     "hasta": 17.3,
+    "fecha": "2026-12-04"
+   },
+   {
+    "archivo": "VID-20250507-WA0147.mp4",
+    "desde": 0.8,
+    "hasta": 4.3,
+    "fecha": "2026-12-04"
+   },
+   {
+    "archivo": "VID-20250507-WA0157.mp4",
+    "desde": 2,
+    "hasta": 5.5,
+    "fecha": "2026-12-04"
+   },
+   {
+    "archivo": "VID-20250507-WA0144.mp4",
+    "desde": 5,
+    "hasta": 8.5,
+    "fecha": "2026-12-04"
+   },
+   {
+    "archivo": "VID-20250507-WA0154.mp4",
+    "desde": 24,
+    "hasta": 27.5,
+    "fecha": "2026-12-04"
+   },
+   {
+    "archivo": "VID-20250507-WA0147.mp4",
+    "desde": 7,
+    "hasta": 10,
+    "fecha": "2026-12-04"
+   },
+   {
+    "archivo": "VID-20250507-WA0154.mp4",
+    "desde": 3,
+    "hasta": 6,
+    "fecha": "2026-12-04"
+   },
+   {
+    "archivo": "VID-20250507-WA0167.mp4",
+    "desde": 5,
+    "hasta": 9.5,
     "fecha": "2026-12-04"
    }
   ],
