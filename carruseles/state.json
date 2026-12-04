@@ -1443,14 +1443,34 @@
    ],
    "promo": "envío gratis desde $100.000 (vialola.com.ar no se pudo leer esta noche)",
    "collaborators": "no",
-   "evaluado": false,
+   "evaluado": true,
    "hecho_por": "tarea nocturna 29/11 (AR)",
    "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-11-30/vialola/",
    "metricool_id": 447062372,
    "metricool_uuid": "5136053221616862945",
    "metricool_fb_tt_id": 447062387,
    "metricool_fb_tt_uuid": "-7276679829728049079",
-   "nota_agenda": "getScheduledPosts VL y Niko 30/11 vacíos → VL 12:30/12:31. Niko no toca (último 29/11, sale 01/12)."
+   "nota_agenda": "getScheduledPosts VL y Niko 30/11 vacíos → VL 12:30/12:31. Niko no toca (último 29/11, sale 01/12).",
+   "resultado": {
+    "fecha_eval": "2026-12-03",
+    "ig_alcance": 254,
+    "ig_vistas": 502,
+    "ig_interacciones": 7,
+    "comentarios": 0,
+    "guardados": 1,
+    "compartidos": null,
+    "follows": 0,
+    "mediana_vl_ig_alcance": 358.0,
+    "rango_vl": [
+     92,
+     1735
+    ],
+    "cyber_ref": "Un par para cada plan / 5 sandalias",
+    "veredicto": "FLOJO",
+    "observacion": "0.71x la mediana VL (358). Agencia mismo día 22:01 = 690. Segunda ELEGIDA seguida por debajo de la mediana (plateada 02/12 206 a 1 día; tachas 01/12 188 a 2 días).",
+    "hipotesis": "El POV + ELEGIDA de un modelo funcionó con brillo para fiestas (26/11 1735) pero no con un modelo neutro (marrón de madera); la fórmula sola no alcanza, el producto/tema pesa más. Las guías útiles (reglas/errores) son lo más estable en VL.",
+    "recomendacion": "Volver a guías guardables con criterio claro (04/12: qué sandalia con cada pantalón). Reservar ELEGIDA para modelos con brillo/tendencia fuerte."
+   }
   },
   {
    "fecha_publicacion": "2026-12-01",
@@ -1609,6 +1629,44 @@
    "metricool_id": 451889915,
    "metricool_uuid": "-8173522917861077422",
    "nota_agenda": "getScheduledPosts Niko 03/12: sólo trial reels de otra tarea → 20:00 (último Niko 01/12)."
+  },
+  {
+   "fecha_publicacion": "2026-12-04",
+   "hora": "12:30",
+   "marca": "vialola",
+   "formato": "GUÍA '¿QUÉ SANDALIA VA CON CADA PANTALÓN?' (4 casos guardables, vuelve el formato guía que más rinde en VL: reglas 25/11 1495, errores 29/11 867): portada Valentina pantalón rojo + doradas → pausa rosa 'el pantalón elige la sandalia, no al revés' → 1 ancho = detalle que asome (brillo/piedras) → 2 cargo = sandalia blanca (VIDEO) → 3 capri = baja y clara → 4 ropa de color = dorada o nude → cierre rosa GUARDALO. Banda negra arriba + foto contain sobre fondo desenfocado. Mixto (1 video de 3 tramos). Sin precio.",
+   "tendencia": "outlier @adryhavana truco de styling 8.7x; guías guardables = lo más estable en VL; calor de diciembre",
+   "gancho": "¿QUÉ SANDALIA VA CON CADA PANTALÓN? 4 casos para no dudar más / GUARDALO PARA CUANDO NO SEPAS QUÉ PONERTE",
+   "portadas_puntuadas": {
+    "A ¿Qué sandalia va con cada pantalón?": "C5 Cu4 E4 Cr5 R5 = 23 (ELEGIDA)",
+    "B El pantalón elige la sandalia, no al revés (provocadora)": "C4 Cu4 E3 Cr4 R4 = 19",
+    "C 4 pantalones, 4 sandalias: guía para no dudar (sobria)": "C5 Cu3 E4 Cr5 R4 = 21",
+    "D POV: tenés el pantalón y no sabés qué ponerte en los pies": "C4 Cu3 E3 Cr5 R5 = 20",
+    "E Pantalón ancho con sandalia: ¿sí o no?": "C4 Cu4 E2 Cr4 R4 = 18"
+   },
+   "variable_testeada": "FORMATO: guía de criterios con 4 modelos vs LA ELEGIDA de 1 modelo del 03/12, manteniendo IGUAL el CTA de guardado ('Guardalo para cuando no sepas qué ponerte'). Métrica: alcance + guardados vs 03/12 y vs mediana VL.",
+   "fotos": [
+    "Valentina v16 1NcPGd0gq5VvkyTeGdfsajDTfdCLV1Amg (portada, pantalón rojo + doradas)",
+    "Candela c44 1t1Pjd5pm1937pZRuDs8Uq_MH5RMtNUwB (slide 2)",
+    "Candela c46 1YwJWugtDSM_KDjWg3HLTYRmM9lxnJAq8 (caso 1 ancho)",
+    "Candela c25 1uXFl-D21wXg1_tetRBoi6nGe_QJyalEx (caso 2, sólo FB/TT)",
+    "Valentina v08 1ZUDxfU8yQ_0HPUYNrvV61lt8rK8Ru83g (caso 3 capri)",
+    "Valentina v18 14hOLU3_vR8VjP0BnRGTWNLsFshnja5l6 (caso 4 color)",
+    "Candela c08 1v728nUuNhz3osV7hqkku4MHr8DWwIZrR (cierre)"
+   ],
+   "videos": [
+    "Candela IMG_9170.MOV 1iKVIN5kh8IAxW8VbN4jSZrure5GD82NX (0.3-3.0 + 4.0-5.05 + 7.9-10.2s, slide 4 IG, cargo + sandalia blanca, contain sobre fondo desenfocado)"
+   ],
+   "collaborators": "no",
+   "evaluado": false,
+   "hecho_por": "tarea nocturna 03/12 (AR)",
+   "promo": "envío gratis desde $100.000 (web VL no se pudo leer; sin promo confirmada)",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-04/vialola/",
+   "metricool_id": 453469345,
+   "metricool_uuid": "4174126549973158498",
+   "metricool_fb_tt_id": 453469363,
+   "metricool_fb_tt_uuid": "2594200695024992844",
+   "nota_agenda": "getScheduledPosts VL y Niko 04/12 vacíos → VL 12:30/12:31. Niko no toca (último 03/12, día por medio → próximo 05/12)."
   }
  ],
  "instrucciones_martin": [
