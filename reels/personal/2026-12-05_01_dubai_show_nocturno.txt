@@ -1,0 +1,13 @@
+set -e
+cd /home/claude/work/personal_src
+F="/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+V="scale=1080:1920,setsar=1,fps=30"
+seg(){ # file ss t crop
+ ffmpeg -v error -y -threads 2 -ss $2 -t $3 -i $1 -vf "crop=$4,scale=1080:1920:flags=lanczos,setsar=1,fps=30,eq=contrast=1.05:saturation=1.08" -af "afade=t=in:d=0.1,afade=t=out:st=$(echo "$3-0.15"|bc):d=0.15,aresample=48000" -c:v libx264 -preset veryfast -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 $5
+}
+seg video_20250428_193632.mp4 4 6 864:1536:60:240 s1.mp4
+seg video_20250428_193632.mp4 36 5 864:1536:120:200 s2.mp4
+seg video_20250428_203134.mp4 0.5 6 864:1536:60:120 s3.mp4
+printf "file s1.mp4\nfile s2.mp4\nfile s3.mp4\n" > list.txt
+ffmpeg -v error -y -f concat -i list.txt -c copy cat.mp4
+ffmpeg -v error -y -threads 2 -i cat.mp4 -vf "drawtext=fontfile='$F':text='Noche en el desierto de Dubai':fontsize=70:fontcolor=white:borderw=4:bordercolor=black@0.7:x=(w-text_w)/2:y=230:enable='between(t,0,3.5)',drawtext=fontfile='$F':text='¿Alguna vez viste un show así?':fontsize=64:fontcolor=white:borderw=4:bordercolor=black@0.7:x=(w-text_w)/2:y=1250:enable='between(t,13.5,17)'" -af "loudnorm=I=-16:TP=-1.5:LRA=11" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -movflags +faststart out.mp4
