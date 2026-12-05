@@ -16558,6 +16558,17 @@
         "instagram": "https://www.instagram.com/reel/Dgks0tkNTo5/",
         "youtube": "https://www.youtube.com/watch?v=eH5Zo4KJusE",
         "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7715856476744453394"
+      },
+      {
+        "archivo": "reels/personal/2026-12-05_02_materiales_china.mp4",
+        "origen": "carpeta China (Drive): VID-20250509-WA0074 (8-11 s y 36-38.5 s), VID-20250509-WA0079... ver .txt; muestrarios y telas en China",
+        "fecha": "2026-12-05",
+        "tipo": "Auto",
+        "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+        "texto": "Así se elige el material de un zapato / Cada textura, una por una / ¿Cuál elegirías para tu zapato?",
+        "instagram": "https://www.instagram.com/reel/DglWJZ9z07n/",
+        "youtube": "https://www.youtube.com/watch?v=oOY6EBKljXw",
+        "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7715949629384199432"
       }
     ],
     "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -16810,12 +16821,71 @@
         "desde": 0.5,
         "hasta": 6.5,
         "fecha": "2026-12-05"
+      },
+      {
+        "archivo": "VID-20250509-WA0074.mp4",
+        "desde": 8,
+        "hasta": 11,
+        "fecha": "2026-12-05"
+      },
+      {
+        "archivo": "VID-20250509-WA0074.mp4",
+        "desde": 36,
+        "hasta": 38.5,
+        "fecha": "2026-12-05"
+      },
+      {
+        "archivo": "VID-20250509-WA0079.mp4",
+        "desde": 22,
+        "hasta": 24.5,
+        "fecha": "2026-12-05"
+      },
+      {
+        "archivo": "VID-20250509-WA0079.mp4",
+        "desde": 57,
+        "hasta": 59.5,
+        "fecha": "2026-12-05"
+      },
+      {
+        "archivo": "VID-20250509-WA0081.mp4",
+        "desde": 0.3,
+        "hasta": 2.8,
+        "fecha": "2026-12-05"
+      },
+      {
+        "archivo": "VID-20250509-WA0081.mp4",
+        "desde": 14,
+        "hasta": 16.5,
+        "fecha": "2026-12-05"
+      },
+      {
+        "archivo": "VID-20250509-WA0093.mp4",
+        "desde": 49,
+        "hasta": 51.5,
+        "fecha": "2026-12-05"
+      },
+      {
+        "archivo": "VID-20250509-WA0093.mp4",
+        "desde": 70,
+        "hasta": 73,
+        "fecha": "2026-12-05"
+      },
+      {
+        "archivo": "VID-20250509-WA0117.mp4",
+        "desde": 28,
+        "hasta": 30.5,
+        "fecha": "2026-12-05"
       }
     ],
     "guiones_martin": [
       {
         "fecha": "2026-12-04",
         "idea": "Venta mayorista: cómo sale un pedido de la fábrica hacia otra provincia (recorrido en vivo por el armado del pedido)",
+        "estado": "entregado a Martín para grabar"
+      },
+      {
+        "fecha": "2026-12-05",
+        "idea": "Elegir materiales en China: plano continuo mostrando telas y cueros reales a mano, contando cómo decidís cuál entra en un modelo",
         "estado": "entregado a Martín para grabar"
       }
     ]
