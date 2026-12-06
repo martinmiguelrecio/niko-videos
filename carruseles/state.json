@@ -9,7 +9,8 @@
    "nota": "Outliers 29/11-02/12 (vidIQ, AR/LatAm es): @beaacamposr 'no reserves lo lindo para ocasiones especiales' 11.6x (opinión + básico elevado); @paldomian vestí a mi hermana + '¿con qué opción creen que fue?' (voto) 7.6x; @sohannajeans detrás de cámara mostrando prendas 16.7x; @adryhavana truco de styling con demostración 8.7x; TikTok @aneeiba 'tres looks para estas navidades' 2.7x; @beuraok dueña mostrando lo que entró 2.7x. Patrón: persona real + truco/opinión concreta + voto; Navidad empieza a aparecer. Sarkany 02/12: reel sandalias Dici '¿hoy qué color sos?' 136 plays; sus reels de SALE 123-1.5K (flojos). Ganga 30/11: 'Estamos despachando a full' 579K / 915 com (sigue el relato de dueños en primera persona).",
    "que_hacer": "VL: LA ELEGIDA de un modelo con print/brillo + una regla guardable; probar CTA de guardado (03/12). Próximos: Navidad (look para la cena), '¿con cuál fue?' (voto entre 2 looks del mismo par), truco de styling. Niko: guía de regalos Navidad (03/12, CTA compartir); siguiente storytelling real de Martín cuando haya material (local, llegada de mercadería) — pedirlo.",
    "datos_nuestros": "VL IG (02/12): 29/11 4 errores 867 (GANADOR 2.35x mediana), 30/11 POV ELEGIDA marrón 216, 01/12 tachas sí/no 129 a 1 día (flojo temprano). Agencia VL 26/11-01/12: 607-2282 (plateadas/brillo arriba). Niko: China p1 11163, p2 4684 (GANADOR), p3 1212 a 1 día; agencia Niko 689-4349. Medianas IG nuestras: VL 367 (rango 92-1735, n=23), Niko 1382.5 (rango 646-10201, n=12)."
-  }
+  },
+  "dia_06_12": "Búsqueda rápida 05/12: notas de moda AR (Caras, Aire de Santa Fe) siguen con Navidad/fiestas y sandalias/ojotas verano 2027; sin cambio de tendencia."
  },
  "posts": [
   {
@@ -1589,7 +1590,26 @@
    ],
    "promo": "envío gratis desde $100.000 (vialola.com.ar no se pudo leer)",
    "collaborators": "no",
-   "evaluado": false,
+   "evaluado": {
+    "fecha_eval": "2026-12-05",
+    "ig_alcance": 444,
+    "ig_vistas": 758,
+    "ig_interacciones": 5,
+    "comentarios": 0,
+    "guardados": 0,
+    "compartidos": 0,
+    "follows": 0,
+    "mediana_vl_ig_alcance": 444,
+    "rango_vl": [
+     444,
+     444
+    ],
+    "cyber_ref": "Un par para cada plan / 5 sandalias",
+    "veredicto": "NORMAL",
+    "observacion": "444 alcance = 1.00x la mediana VL (444); 0 guardados, 0 compartidos, 0 comentarios pese al CTA 'te leo' + guardalo. Agencia mismo día 21:29 = 573. No seguidores y visitas al perfil: Metricool no los da por post.",
+    "hipotesis": "El brillo/plateado para fiestas sostiene el alcance (tema), pero pedir comentario + guardado a la vez diluye la acción: no generó ninguna de las dos.",
+    "recomendacion": "Un solo CTA por carrusel. Seguir con plateado/brillo de fiestas; probar CTA de compartir en guía (06/12)."
+   },
    "hecho_por": "tarea nocturna 01/12 (AR)",
    "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-02/vialola/",
    "metricool_id": 450347264,
@@ -1779,6 +1799,47 @@
    "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-05/niko/",
    "metricool_id": 454956924,
    "metricool_uuid": "-1416470158650553305"
+  },
+  {
+   "fecha_publicacion": "2026-12-06",
+   "hora": "12:30",
+   "marca": "vialola",
+   "formato": "GUÍA CHECKLIST '4 PREGUNTAS ANTES DE COMPRAR LA SANDALIA DE LAS FIESTAS' (¿es en el pasto? base ancha / ¿cuántas horas de pie? taco bajo / ¿tu look ya brilla? sandalia lisa / ¿la vas a usar en enero? dorada, plateada o nude) + pausa rosa 'se elige por el plan, no por la vidriera' + machete resumen 'sacale captura' + cierre COMPARTIR 'mandáselo a tu amiga que compra la sandalia el 24 a la tarde'. Banda negra arriba + foto contain. Mixto (1 video). Sin precio. 8 slides.",
+   "tendencia": "outlier @luciarioja 'tipos de vestidos según tu cena' 149K (guía de fiestas por ocasión); Sarkany 04/12 'el item más importante del look' 8.5K; guías = formato más estable VL (reglas 25/11 1495, errores 29/11 867)",
+   "gancho": "ANTES DE COMPRAR LA SANDALIA DE LAS FIESTAS, HACETE 4 PREGUNTAS · Deslizá » / MANDÁSELO A TU AMIGA QUE COMPRA LA SANDALIA EL 24 A LA TARDE",
+   "portadas_puntuadas": {
+    "A Antes de comprar la sandalia de las fiestas, hacete 4 preguntas": "C5 Cu4 E4 Cr5 R5 = 23 (ELEGIDA)",
+    "B 4 preguntas para elegir la sandalia de las fiestas (sobria)": "C5 Cu3 E4 Cr5 R4 = 21",
+    "C POV: es 24 a la tarde y todavía no tenés sandalia (provocadora)": "C4 Cu4 E3 Cr4 R5 = 20",
+    "D La sandalia de las fiestas no se elige en la vidriera": "C4 Cu4 E3 Cr4 R4 = 19",
+    "E ¿Pasto, salón o casa? Tu sandalia depende de eso": "C4 Cu4 E4 Cr5 R4 = 21"
+   },
+   "variable_testeada": "CTA único de COMPARTIR en una guía (vs guía 04/12 pantalones con CTA guardar). Métrica: compartidos + alcance vs mediana VL y vs 04/12.",
+   "fotos": [
+    "Candela idx22 11bw6f0ihkjVaJLJJpOsyqurtSWyqPfa9 (portada, vestido blanco + capa, pared roja)",
+    "Valentina idx51 1t6HApOe0AJ8PlN8F5sUgSNVEyyu7Zxjp (pregunta 2, salón)",
+    "Candela idx20 1RtT1dFM1oHAXt3zUBLFkwGieO5fC6AcS (pregunta 3, capa brillante) + inset idx21 1iwToxG-0C6e3yGmh_CT7_efG-m412tE4",
+    "Valentina V025 1AcBZ7BIHl5Drb4TtPXrFiUceT5sJUDWe (pregunta 4, dorada)",
+    "Valentina idx77 1Oy8TPrd_rKTIlj7dkKTPqL1r8xdWm8LA (cierre, salón)"
+   ],
+   "videos": [
+    "Candela lista#8 1HmBPs9ZbcFAN7bmmSUYFy6erme7on848 (0.5-7.5s, slide 3 IG, contain sobre fondo desenfocado; frame 1s = slide 3 FB/TT)"
+   ],
+   "promo": "envío gratis desde $100.000 (vialola.com.ar no se pudo leer: permiso de WebFetch vencido)",
+   "collaborators": "no",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-06/vialola/",
+   "metricool_ig": {
+    "id": 455969494,
+    "uuid": "5093774566934725987",
+    "hora": "12:30"
+   },
+   "metricool_fb_tt": {
+    "id": 455969508,
+    "uuid": "3306093508252943498",
+    "hora": "12:31"
+   },
+   "evaluado": false,
+   "hecho_por": "tarea nocturna 05/12 (AR)"
   }
  ],
  "instrucciones_martin": [
