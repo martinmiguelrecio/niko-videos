@@ -10,7 +10,8 @@
    "que_hacer": "VL: LA ELEGIDA de un modelo con print/brillo + una regla guardable; probar CTA de guardado (03/12). Próximos: Navidad (look para la cena), '¿con cuál fue?' (voto entre 2 looks del mismo par), truco de styling. Niko: guía de regalos Navidad (03/12, CTA compartir); siguiente storytelling real de Martín cuando haya material (local, llegada de mercadería) — pedirlo.",
    "datos_nuestros": "VL IG (02/12): 29/11 4 errores 867 (GANADOR 2.35x mediana), 30/11 POV ELEGIDA marrón 216, 01/12 tachas sí/no 129 a 1 día (flojo temprano). Agencia VL 26/11-01/12: 607-2282 (plateadas/brillo arriba). Niko: China p1 11163, p2 4684 (GANADOR), p3 1212 a 1 día; agencia Niko 689-4349. Medianas IG nuestras: VL 367 (rango 92-1735, n=23), Niko 1382.5 (rango 646-10201, n=12)."
   },
-  "dia_06_12": "Búsqueda rápida 05/12: notas de moda AR (Caras, Aire de Santa Fe) siguen con Navidad/fiestas y sandalias/ojotas verano 2027; sin cambio de tendencia."
+  "dia_06_12": "Búsqueda rápida 05/12: notas de moda AR (Caras, Aire de Santa Fe) siguen con Navidad/fiestas y sandalias/ojotas verano 2027; sin cambio de tendencia.",
+  "datos_nuestros_05_12": "VL IG al 05/12: 02/12 plateada 444 (NORMAL 1.24x), 03/12 animal print 628 a 2 días, 04/12 pantalones 161 a 1 día. Mediana VL 358.0 (n=26)."
  },
  "posts": [
   {
@@ -1590,7 +1591,15 @@
    ],
    "promo": "envío gratis desde $100.000 (vialola.com.ar no se pudo leer)",
    "collaborators": "no",
-   "evaluado": {
+   "evaluado": true,
+   "hecho_por": "tarea nocturna 01/12 (AR)",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-02/vialola/",
+   "metricool_id": 450347264,
+   "metricool_uuid": "-9199811680301333215",
+   "metricool_fb_tt_id": 450347275,
+   "metricool_fb_tt_uuid": "1154690171979972831",
+   "nota_agenda": "getScheduledPosts VL 02/12 vacío → 12:30/12:31. Niko no toca (último 01/12, próximo 03/12). Niko 02/12 tiene sólo trial reels de otra tarea.",
+   "resultado": {
     "fecha_eval": "2026-12-05",
     "ig_alcance": 444,
     "ig_vistas": 758,
@@ -1599,24 +1608,17 @@
     "guardados": 0,
     "compartidos": 0,
     "follows": 0,
-    "mediana_vl_ig_alcance": 444,
+    "mediana_vl_ig_alcance": 358.0,
     "rango_vl": [
-     444,
-     444
+     92,
+     1735
     ],
     "cyber_ref": "Un par para cada plan / 5 sandalias",
     "veredicto": "NORMAL",
-    "observacion": "444 alcance = 1.00x la mediana VL (444); 0 guardados, 0 compartidos, 0 comentarios pese al CTA 'te leo' + guardalo. Agencia mismo día 21:29 = 573. No seguidores y visitas al perfil: Metricool no los da por post.",
+    "observacion": "444 alcance = 1.24x la mediana VL (358.0); 0 guardados, 0 compartidos, 0 comentarios pese al CTA 'te leo' + guardalo. Agencia mismo día 21:29 = 573. No seguidores y visitas al perfil: Metricool no los da por post.",
     "hipotesis": "El brillo/plateado para fiestas sostiene el alcance (tema), pero pedir comentario + guardado a la vez diluye la acción: no generó ninguna de las dos.",
     "recomendacion": "Un solo CTA por carrusel. Seguir con plateado/brillo de fiestas; probar CTA de compartir en guía (06/12)."
-   },
-   "hecho_por": "tarea nocturna 01/12 (AR)",
-   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-02/vialola/",
-   "metricool_id": 450347264,
-   "metricool_uuid": "-9199811680301333215",
-   "metricool_fb_tt_id": 450347275,
-   "metricool_fb_tt_uuid": "1154690171979972831",
-   "nota_agenda": "getScheduledPosts VL 02/12 vacío → 12:30/12:31. Niko no toca (último 01/12, próximo 03/12). Niko 02/12 tiene sólo trial reels de otra tarea."
+   }
   },
   {
    "fecha_publicacion": "2026-12-03",
