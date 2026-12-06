@@ -17309,6 +17309,17 @@
         "instagram": "https://www.instagram.com/reel/DgnSZMnC2Fq/",
         "youtube": "https://www.youtube.com/watch?v=vJk5cWhzT9g",
         "tiktok": "pendiente de confirmar (postId c4eca932-c75d-45ef-b08b-596e1e96d3e2)"
+      },
+      {
+        "archivo": "reels/personal/2026-12-06_02_viaje_norte_ruta.mp4",
+        "origen": "carpeta Viaje norte (Drive): 20261110_160609.mp4 (2.5-7, 10-14.5, 20-25.5 s) y 20261110_160555.mp4 (6-9 s), selfie en auto, mudo",
+        "fecha": "2026-12-06",
+        "tipo": "Auto",
+        "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+        "texto": "Camino al norte 🚗 ¿Con quién harías un viaje así? #viaje #norteargentino #ruta #tinchomiguel",
+        "permalink_instagram": "https://www.instagram.com/reel/Dgn8IIExysQ/",
+        "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7716323027285183752",
+        "permalink_youtube": "https://www.youtube.com/watch?v=XIiTvDvDLmg"
       }
     ],
     "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -17651,6 +17662,30 @@
         "desde": 29,
         "hasta": 32.5,
         "fecha": "2026-12-06"
+      },
+      {
+        "archivo": "20261110_160609.mp4",
+        "desde": 2.5,
+        "hasta": 7,
+        "fecha": "2026-12-06"
+      },
+      {
+        "archivo": "20261110_160609.mp4",
+        "desde": 10,
+        "hasta": 14.5,
+        "fecha": "2026-12-06"
+      },
+      {
+        "archivo": "20261110_160609.mp4",
+        "desde": 20,
+        "hasta": 25.5,
+        "fecha": "2026-12-06"
+      },
+      {
+        "archivo": "20261110_160555.mp4",
+        "desde": 6,
+        "hasta": 9,
+        "fecha": "2026-12-06"
       }
     ],
     "guiones_martin": [
@@ -17662,6 +17697,11 @@
       {
         "fecha": "2026-12-05",
         "idea": "Elegir materiales en China: plano continuo mostrando telas y cueros reales a mano, contando cómo decidís cuál entra en un modelo",
+        "estado": "entregado a Martín para grabar"
+      },
+      {
+        "fecha": "2026-12-06",
+        "idea": "Vender en vivo: mostrar en un plano continuo cómo armás una transmisión en vivo en el local/fábrica (qué sacás, cómo mostrás el zapato, cómo respondés comentarios), cierre con pregunta",
         "estado": "entregado a Martín para grabar"
       }
     ]
