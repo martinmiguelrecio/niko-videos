@@ -1,0 +1,1 @@
+Fuente VID-20250511-WA0055.mp4 (China). Tramos (ss,t=3.5): 60,3,24,36,72. scale=1080:-2,crop=1080:1920,fps=30,eq=saturation=1.05:contrast=1.03; concat; drawtext LiberationSans-Bold box; loudnorm I=-16 TP=-1.5; libx264 crf19 yuv420p aac 192k +faststart
