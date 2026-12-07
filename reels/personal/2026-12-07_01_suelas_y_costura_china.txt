@@ -1,0 +1,14 @@
+S=/home/claude/work/personal_src/china
+ffmpeg -y -threads 2 \
+ -ss 3 -t 3.2 -i $S/VID-20250511-WA0056.mp4 -ss 14 -t 3.2 -i $S/VID-20250511-WA0056.mp4 -ss 31 -t 3.2 -i $S/VID-20250511-WA0056.mp4 \
+ -ss 1 -t 4 -i $S/VID-20250511-WA0059.mp4 -ss 10 -t 4 -i $S/VID-20250511-WA0059.mp4 -ss 19 -t 4 -i $S/VID-20250511-WA0059.mp4 -ss 28 -t 4 -i $S/VID-20250511-WA0059.mp4 \
+ -filter_complex "\
+[0:v]setpts=PTS-STARTPTS[v0];[1:v]setpts=PTS-STARTPTS[v1];[2:v]setpts=PTS-STARTPTS[v2];[3:v]setpts=PTS-STARTPTS[v3];[4:v]setpts=PTS-STARTPTS[v4];[5:v]setpts=PTS-STARTPTS[v5];[6:v]setpts=PTS-STARTPTS[v6];\
+[v0][v1][v2][v3][v4][v5][v6]concat=n=7:v=1:a=0,fps=30,scale=1080:-2,crop=1080:1920,eq=contrast=1.04:saturation=1.05,\
+drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='De la suela...':fontsize=84:fontcolor=white:borderw=4:bordercolor=black@0.8:box=1:boxcolor=black@0.35:boxborderw=18:x=(w-text_w)/2:y=330:enable='between(t,0,9.4)',\
+drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='...a la línea de costura':fontsize=68:fontcolor=white:borderw=4:bordercolor=black@0.8:box=1:boxcolor=black@0.35:boxborderw=18:x=(w-text_w)/2:y=330:enable='between(t,9.6,25.6)',\
+drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='Fábrica de calzado en China':fontsize=48:fontcolor=white:borderw=3:bordercolor=black@0.8:box=1:boxcolor=black@0.35:boxborderw=12:x=(w-text_w)/2:y=440:enable='between(t,0.3,25.6)',format=yuv420p[v];\
+[0:a]atrim=0:3.2,asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st=3.12:d=0.08[a0];[1:a]atrim=0:3.2,asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st=3.12:d=0.08[a1];[2:a]atrim=0:3.2,asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st=3.12:d=0.08[a2];\
+[3:a]atrim=0:4,asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st=3.92:d=0.08[a3];[4:a]atrim=0:4,asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st=3.92:d=0.08[a4];[5:a]atrim=0:4,asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st=3.92:d=0.08[a5];[6:a]atrim=0:4,asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st=3.92:d=0.08[a6];\
+[a0][a1][a2][a3][a4][a5][a6]concat=n=7:v=0:a=1,highpass=f=80,loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=out:st=24.6:d=1[a]" \
+ -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 20 -r 30 -c:a aac -b:a 192k -ar 48000 -movflags +faststart -threads 2 out.mp4
