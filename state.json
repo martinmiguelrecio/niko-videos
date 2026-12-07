@@ -18004,6 +18004,17 @@
         "permalink_instagram": "https://www.instagram.com/reel/Dgp2rOXBMFO/",
         "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7716599406341999892",
         "permalink_youtube": "https://www.youtube.com/watch?v=lwWveSMGjgM"
+      },
+      {
+        "archivo": "reels/personal/2026-12-07_02_suelas_en_estante_china.mp4",
+        "origen": "carpeta China (Drive): VID-20250511-WA0055 (60-63.5, 3-6.5, 24-27.5, 36-39.5, 72-75.5 s, suelas en estantes)",
+        "fecha": "2026-12-07",
+        "tipo": "Auto",
+        "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+        "texto": "Todo zapato empieza acá / Suelas en una fábrica de China",
+        "permalink_instagram": "https://www.instagram.com/reel/Dgqfa77sckU/",
+        "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7716691092200017170",
+        "permalink_youtube": "https://www.youtube.com/watch?v=Ow2bpABhan4"
       }
     ],
     "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -18412,6 +18423,36 @@
         "desde": 28,
         "hasta": 32,
         "fecha": "2026-12-07"
+      },
+      {
+        "archivo": "VID-20250511-WA0055.mp4",
+        "desde": 60,
+        "hasta": 63.5,
+        "fecha": "2026-12-07"
+      },
+      {
+        "archivo": "VID-20250511-WA0055.mp4",
+        "desde": 3,
+        "hasta": 6.5,
+        "fecha": "2026-12-07"
+      },
+      {
+        "archivo": "VID-20250511-WA0055.mp4",
+        "desde": 24,
+        "hasta": 27.5,
+        "fecha": "2026-12-07"
+      },
+      {
+        "archivo": "VID-20250511-WA0055.mp4",
+        "desde": 36,
+        "hasta": 39.5,
+        "fecha": "2026-12-07"
+      },
+      {
+        "archivo": "VID-20250511-WA0055.mp4",
+        "desde": 72,
+        "hasta": 75.5,
+        "fecha": "2026-12-07"
       }
     ],
     "guiones_martin": [
@@ -18428,6 +18469,11 @@
       {
         "fecha": "2026-12-06",
         "idea": "Vender en vivo: mostrar en un plano continuo cómo armás una transmisión en vivo en el local/fábrica (qué sacás, cómo mostrás el zapato, cómo respondés comentarios), cierre con pregunta",
+        "estado": "entregado a Martín para grabar"
+      },
+      {
+        "fecha": "2026-12-07",
+        "idea": "Qué mirás de una suela antes de aprobar un modelo: plano continuo en la fábrica con suelas en mano, cierre con pregunta",
         "estado": "entregado a Martín para grabar"
       }
     ]
@@ -18571,6 +18617,77 @@
       "cuadros_usados": "video_20250428_122113 (cuadros 4.5, 9.5, 17.6 s; clips 7-13 s y 14-20 s), video_20250428_122734 (2.5 s), 123151/ video_20250428_122848 (cuadros), video_20250428_123151 (4 s, clip 4-10 s)",
       "estado": "publicado en Instagram; TikTok no (no admite video en fotos)",
       "instagram": "https://www.instagram.com/p/DgloZt4nLn5/"
+    },
+    {
+      "fecha": "2026-12-07",
+      "pilar": "fábrica y oficio",
+      "idea": "Cómo se mira una suela (4 cosas visibles: interior, dibujo, costado, altura), sobre fotos reales de estantes de suelas en China",
+      "portadas": [
+        {
+          "t": "Todo zapato empieza por la suela",
+          "c": 4,
+          "cu": 3,
+          "e": 3,
+          "cr": 5,
+          "r": 4
+        },
+        {
+          "t": "Qué mira un zapatero cuando da vuelta una suela",
+          "c": 5,
+          "cu": 5,
+          "e": 4,
+          "cr": 5,
+          "r": 3,
+          "elegida": true
+        },
+        {
+          "t": "¿Por qué una suela tiene celdas por dentro?",
+          "c": 5,
+          "cu": 4,
+          "e": 3,
+          "cr": 4,
+          "r": 4
+        },
+        {
+          "t": "Estantes de suelas en China: qué se ve si las das vuelta",
+          "c": 4,
+          "cu": 4,
+          "e": 4,
+          "cr": 5,
+          "r": 3
+        },
+        {
+          "t": "Una suela parece simple",
+          "c": 3,
+          "cu": 3,
+          "e": 2,
+          "cr": 5,
+          "r": 3
+        }
+      ],
+      "variable_testeada": "cuadros documentales de fábrica sin Martín en cámara + CTA de pregunta de opinión (vs. carruseles anteriores con retratos/historia de origen)",
+      "cuadros_usados": [
+        {
+          "archivo": "VID-20250511-WA0055.mp4",
+          "segundos": [
+            50,
+            20.5,
+            54.5,
+            57,
+            55.5,
+            38,
+            64.5
+          ],
+          "nota": "aprox., extraídos con ss/fps"
+        }
+      ],
+      "experimento_en_curso": "Guardados+compartidos/alcance a 7 días vs carruseles 01/12 y 04/12 (n=3, no concluye)",
+      "aprendizaje": "Con n=2 previos no hay conclusión; sin anécdota propia de Martín el contenido es descriptivo",
+      "falta": "Una anécdota real de Martín sobre suelas/elección de modelo para próximos carruseles",
+      "estado": "publicado IG; TikTok en proceso",
+      "permalinks": {
+        "instagram": "https://www.instagram.com/p/DgqfvxaFkuR/"
+      }
     }
   ]
 }
