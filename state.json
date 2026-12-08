@@ -18755,6 +18755,17 @@
         "permalink_instagram": "https://www.instagram.com/reel/Dgsa8r8IMYe/",
         "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7716969173284441396",
         "permalink_youtube": "https://www.youtube.com/watch?v=pB7nft_oN5Y"
+      },
+      {
+        "archivo": "reels/personal/2026-12-08_02_autopista_china.mp4",
+        "origen": "carpeta China (Drive): VID-20250511-WA0025 (0.2-8.5 s, autopista en auto)",
+        "fecha": "2026-12-08",
+        "tipo": "Auto",
+        "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+        "texto": "Una autopista de China / vista desde adentro del auto / ¿Te subirías?",
+        "permalink_instagram": "https://www.instagram.com/reel/DgtEC-Roi5h/",
+        "permalink_youtube": "https://www.youtube.com/watch?v=34nINmwBfXw",
+        "permalink_tiktok": "pendiente (postId 21300562-326b-48de-97aa-359b742fd38c)"
       }
     ],
     "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -19205,6 +19216,12 @@
         "desde": 20.5,
         "hasta": 28,
         "fecha": "2026-12-08"
+      },
+      {
+        "archivo": "VID-20250511-WA0025.mp4",
+        "desde": 0.2,
+        "hasta": 8.5,
+        "fecha": "2026-12-08"
       }
     ],
     "guiones_martin": [
@@ -19226,6 +19243,11 @@
       {
         "fecha": "2026-12-07",
         "idea": "Qué mirás de una suela antes de aprobar un modelo: plano continuo en la fábrica con suelas en mano, cierre con pregunta",
+        "estado": "entregado a Martín para grabar"
+      },
+      {
+        "fecha": "2026-12-08",
+        "idea": "Desarrollo de producto: de la muestra al zapato aprobado. Plano continuo en la fábrica con una muestra en mano, qué mirás y qué corregís antes de aprobar; cierre con pregunta",
         "estado": "entregado a Martín para grabar"
       }
     ]
