@@ -1760,7 +1760,7 @@
     "Candela IMG_9170.MOV 1iKVIN5kh8IAxW8VbN4jSZrure5GD82NX (0.3-3.0 + 4.0-5.05 + 7.9-10.2s, slide 4 IG, cargo + sandalia blanca, contain sobre fondo desenfocado)"
    ],
    "collaborators": "no",
-   "evaluado": false,
+   "evaluado": true,
    "hecho_por": "tarea nocturna 03/12 (AR)",
    "promo": "envío gratis desde $100.000 (web VL no se pudo leer; sin promo confirmada)",
    "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-04/vialola/",
@@ -1768,7 +1768,28 @@
    "metricool_uuid": "4174126549973158498",
    "metricool_fb_tt_id": 453469363,
    "metricool_fb_tt_uuid": "2594200695024992844",
-   "nota_agenda": "getScheduledPosts VL y Niko 04/12 vacíos → VL 12:30/12:31. Niko no toca (último 03/12, día por medio → próximo 05/12)."
+   "nota_agenda": "getScheduledPosts VL y Niko 04/12 vacíos → VL 12:30/12:31. Niko no toca (último 03/12, día por medio → próximo 05/12).",
+   "resultado": {
+    "fecha_eval": "2026-12-07",
+    "ig_alcance": 348,
+    "ig_vistas": 638,
+    "ig_interacciones": 1,
+    "comentarios": 0,
+    "guardados": 0,
+    "compartidos": 0,
+    "follows": 0,
+    "mediana_vl_ig_alcance_historica": 367,
+    "mediana_vl_ig_alcance_ult_2_semanas": 910,
+    "rango_ult_2_semanas": [
+     248,
+     2580
+    ],
+    "cyber_ref": "Un par para cada plan / 5 sandalias",
+    "veredicto": "FLOJO",
+    "observacion": "348 alcance = 0.38x la mediana de nuestros carruseles VL 22/11-06/12 (910; rango 248-2580); ~igual a la mediana histórica (367). 0 guardados pese al CTA GUARDALO. Post de agencia del mismo día (19:53) 783. No seguidores/visitas al perfil: Metricool no los da por post.",
+    "hipotesis": "Portada de guía genérica (pantalón/sandalia) sin ocasión ni gancho de identificación distribuye poco; el CTA guardar no convierte en esta cuenta (0 en 12/03, 12/04). En cambio el 06/12 con CTA COMPARTIR (mandáselo a tu amiga…) lleva 1131 alcance y 4 compartidos al día 1, el máximo de compartidos nuestro.",
+    "recomendacion": "Dejar el CTA guardar; repetir CTA compartir con remate de identificación (la amiga que…) en guías con ocasión concreta. Experimento 08/12."
+   }
   },
   {
    "fecha_publicacion": "2026-12-05",
@@ -1960,6 +1981,49 @@
    },
    "evaluado": false,
    "hecho_por": "tarea nocturna 06/12 (AR)"
+  },
+  {
+   "fecha_publicacion": "2026-12-08",
+   "hora": "12:30",
+   "marca": "vialola",
+   "formato": "GUÍA CÁPSULA 'VACACIONES: 3 SANDALIAS Y CERRÁS LA VALIJA' (la que camina = negra chata tira ancha / la que sube = plataforma negra base corcho / la que brilla = piedras de colores) + pausa rosa LA FÓRMULA + tip TIRA ANCHA (VIDEO) + machete cierre COMPARTIR 'mandáselo a tu amiga que lleva 8 pares y usa siempre los mismos 2'. Banda negra/rosa alternada arriba + foto cover. Mixto (1 video). Sin precio. 7 slides. Sesión Lali (material poco usado).",
+   "tendencia": "Inicio de vacaciones de verano + feriado 8/12; vuelve el tema verano/día después de 6 carruseles de fiestas. 06/12 CTA compartir = 4 compartidos (récord).",
+   "gancho": "VACACIONES · 3 SANDALIAS Y CERRÁS LA VALIJA / cierre MANDÁSELO A TU AMIGA QUE LLEVA 8 PARES",
+   "portadas_puntuadas": {
+    "A Vacaciones: 3 sandalias y cerrás la valija": "C5 Cu4 E4 Cr5 R5 = 23 (ELEGIDA)",
+    "B ¿Cuántos pares llevás de vacaciones? Con 3 alcanza": "C4 Cu4 E4 Cr4 R5 = 21",
+    "C La valija de sandalias: una que camine, una que suba, una que brille (sobria)": "C4 Cu3 E5 Cr5 R4 = 21",
+    "D POV: llevaste 8 pares y usaste 2 (provocadora)": "C4 Cu4 E3 Cr3 R5 = 19",
+    "E 3 sandalias para todo el verano": "C5 Cu2 E3 Cr5 R4 = 19"
+   },
+   "variable_testeada": "Tema/ocasión: vacaciones (fuera de fiestas) con el mismo CTA compartir del 06/12. Métrica: alcance y compartidos vs 06/12 y mediana.",
+   "fotos": [
+    "Lali idx054 1d5voU3E6zz9CiyJYaYggatAhrkGWyeOP (portada, conjunto amarillo + plataforma blanca, jardín)",
+    "Lali idx046 1vMWrz49C3AIvHWgosuIwQ42YCEkXX-Z6 (inset pausa)",
+    "Lali idx041 1Z0C_xOfz5wFlfR5f66y6_m9FXw_tzuYK (par 1 + cierre)",
+    "Lali idx057 1DzjXboBRmN2dq6zVQ4jMYKogwDYK2COR (slide 4 sólo FB/TT)",
+    "Lali idx047 1vj31H52vlzmW0Y7-EWjL9p4y5v5xd19g (par 2 + cierre)",
+    "Lali idx070 10W6Ic5lpbLJO2S9KwvnF9982ExAqlprt (par 3 + cierre)"
+   ],
+   "videos": [
+    "Lali VID-20261030-WA0184.mp4 1sOaONHoxzqTZ94wLDY1qOSA1Cw4LxMzd (0.5-7.5s, slide 4 IG, vestido marrón + sandalia negra tira ancha, contain sobre fondo desenfocado; 576x1024 de origen)"
+   ],
+   "promo": "envío gratis desde $100.000 (vialola.com.ar no accesible por WebFetch en esta corrida)",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-08/vialola/",
+   "metricool": {
+    "ig": {
+     "id": 458706715,
+     "uuid": "7029690248889715597",
+     "hora": "12:30"
+    },
+    "fb_tt": {
+     "id": 458706739,
+     "uuid": "-8065543351120409899",
+     "hora": "12:31"
+    }
+   },
+   "evaluado": false,
+   "hecho_por": "tarea nocturna 07/12 (AR)"
   }
  ],
  "instrucciones_martin": [
