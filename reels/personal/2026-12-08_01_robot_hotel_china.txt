@@ -1,0 +1,2 @@
+Fuente VID-20250511-WA0005.mp4 (China, hotel). Tramos: 6.8-16.3 (pasillo con robot), 20.5-28 (lobby/piso de marmol).
+ffmpeg -ss 6.8 -t 9.5 / -ss 20.5 -t 7.5 -i SRC; scale=1080:-2,crop=1080:1920,fps=30,eq=saturation=1.05:contrast=1.03,setsar=1; concat; drawtext (LiberationSans-Bold, box, 0-3.5s 'Un robot recorre el pasillo / de un hotel en China', 9.5-14 '¿Lo habías visto en un hotel?'); loudnorm I=-16 TP=-1.5; libx264 crf19 yuv420p aac192k +faststart -threads 2
