@@ -1,0 +1,2 @@
+Fuente VID-20250511-WA0025.mp4 (China, auto en autopista), 0.2-8.5 s.
+ffmpeg -ss 0.2 -t 8.3 -i SRC; scale=1080:-2,crop=1080:1920,fps=30,eq=saturation=1.05:contrast=1.03,setsar=1; drawtext 0-3.5s 'Una autopista de China / vista desde adentro del auto', 5.5s+ '¿Te subirías?'; loudnorm I=-16 TP=-1.5, afade out; libx264 crf19 yuv420p aac192k +faststart -threads 2
