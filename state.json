@@ -19249,7 +19249,8 @@
     "texto": "Así se le pone la suela a una zapatilla / ¿Cuál es tu zapatilla favorita?",
     "permalink_instagram": "https://www.instagram.com/reel/DgvpL4kRCIa/",
     "permalink_youtube": "https://www.youtube.com/watch?v=qJso_1NPu14",
-    "tiktok": "en proceso"
+    "tiktok": "publicado",
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7717433596755070229"
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -20263,7 +20264,11 @@
    "aprendizaje": "Observación: reels del 05-09/12 con Trial: 176 a 1894 vistas, 0 comentarios, 0 compartidos, 0 guardados; el reel propio de Martín del 07/12 (85 s) tuvo 32093 vistas, 234 comentarios, 52 compartidos, 37 guardados. Hipótesis: la voz y la escena propia de Martín generan conversación, el material sin su voz no. Limitado: n chico, sin datos de carruseles recientes en la API.",
    "experimento_en_curso": "Portada con acción concreta + secuencia paso a paso: comparar guardados+compartidos sobre alcance a 7 días vs carruseles 01/12, 04/12 y 07/12 (n=4, no concluye).",
    "falta": "Una decisión real de material de Martín (qué eligió y por qué) para una versión con anécdota propia.",
-   "estado": "por publicar"
+   "estado": "publicado IG y TikTok",
+   "permalinks": {
+    "instagram": "https://www.instagram.com/p/Dgvpl4ECRww/",
+    "tiktok": "https://www.tiktok.com/@martinmiguelrecio/photo/7717434228408896776"
+   }
   }
  ]
 }
