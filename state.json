@@ -18676,9 +18676,12 @@
         "tipo": "Manual (pedido de Martín 04/12)",
         "fecha": "2026-12-04",
         "texto": "Nací en una fábrica de zapatos. Hoy viajo a China a buscar materiales.",
-        "estado": "pendiente de aprobación, sin publicar",
+        "estado": "publicado TikTok y YouTube 2026-12-09 (autorizado por Martín: publicar sin OK). Instagram: sin publicar",
         "permalink": null,
-        "nota": "v2 con guion de historia (04/12). Skills: reels-director, professional-reels-editor, subtitles-motion-graphics, sound-design-mix, cinematic-visual-polish"
+        "nota": "v2 con guion de historia (04/12). Skills: reels-director, professional-reels-editor, subtitles-motion-graphics, sound-design-mix, cinematic-visual-polish",
+        "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7717295315707120904",
+        "permalink_youtube": "https://www.youtube.com/watch?v=G_mX2_uVN0A",
+        "nota_publicacion": "Estaba sin publicar al 09/12; se publicó hoy en TikTok y YouTube por la autorización vigente."
       },
       {
         "archivo": "reels/personal/2026-12-05_01_dubai_show_nocturno.mp4",
@@ -18710,7 +18713,9 @@
         "texto": "Rumbo al norte / Parques eólicos al costado de la ruta / ¿Conocés esta ruta?",
         "instagram": "https://www.instagram.com/reel/DgnSZMnC2Fq/",
         "youtube": "https://www.youtube.com/watch?v=vJk5cWhzT9g",
-        "tiktok": "pendiente de confirmar (postId c4eca932-c75d-45ef-b08b-596e1e96d3e2)"
+        "tiktok": "pendiente de confirmar (postId c4eca932-c75d-45ef-b08b-596e1e96d3e2)",
+        "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7717295332081601813",
+        "nota_publicacion": "TikTok había fallado el 07/12 (retriesExhausted); se republicó 09/12."
       },
       {
         "archivo": "reels/personal/2026-12-06_02_viaje_norte_ruta.mp4",
@@ -18849,6 +18854,176 @@
         "que_se_repite": "Tema China + voz clonada con aclaración: el que más vistas, guardados y retención tuvo. Ambos reels de la semana con datos tienen gancho en texto; el de la rueda tuvo menos retención y más skip.",
         "que_no_se_repite": "Reel de la rueda (camino a La Rioja): 362 vistas, retención 54,9 %, skip 27,5 %.",
         "pendiente": "Confirmar en Instagram si 'grupo chino' y 'nacer en fábrica' fueron borrados o si sus mediaId están mal guardados; y confirmar por qué los 3 reels del 25/11 no aparecen en el listado de la cuenta."
+      },
+      {
+        "fecha": "2026-12-09",
+        "ventana": "publicaciones 2026-11-25 a 2026-12-09; métricas lifetime vía vidIQ (cuenta 29769988702684944)",
+        "mediana_vistas_posts_con_datos": 1282.0,
+        "n_posts_con_datos": 8,
+        "criterio_mediana": "Mediana de vistas lifetime de los 8 reels con datos actuales (se excluyen los sin datos y el dato viejo de la rueda)",
+        "criterio_candidato": "Candidato = vistas claramente por encima de la mediana (1.282). Sólo la voz clonada (3.477, 2,7× la mediana) destaca claramente; Dubai (1.952) y autopista (1.890) quedan por encima pero no con claridad, y la autopista tiene retención >100 % (dato poco confiable).",
+        "tabla_ordenada_por_vistas": [
+          {
+            "post": "Escala en Dubai (2026-12-04)",
+            "permalink": "https://www.instagram.com/reel/Dgh5wZhpHTv/",
+            "vistas": 1952,
+            "alcance": 1295,
+            "likes": 32,
+            "comentarios": 0,
+            "guardados": 0,
+            "compartidos": 0,
+            "retencion_promedio_pct": 49.7,
+            "skip_rate_pct": 30.1,
+            "estado": "con datos"
+          },
+          {
+            "post": "Esto es China: voz clonada (2026-11-28)",
+            "permalink": "https://www.instagram.com/reel/DgSZEcTA7iQ/",
+            "vistas": 3477,
+            "alcance": 2124,
+            "likes": 31,
+            "comentarios": 0,
+            "guardados": 3,
+            "compartidos": 0,
+            "retencion_promedio_pct": 79.5,
+            "skip_rate_pct": 35.5,
+            "estado": "con datos"
+          },
+          {
+            "post": "Autopista de China (2026-12-08_02)",
+            "permalink": "https://www.instagram.com/reel/DgtEC-Roi5h/",
+            "vistas": 1890,
+            "alcance": 1247,
+            "likes": 6,
+            "comentarios": 0,
+            "guardados": 0,
+            "compartidos": 0,
+            "retencion_promedio_pct": 103.2,
+            "skip_rate_pct": 30.9,
+            "estado": "con datos (retención >100 %: probable repetición, dato poco confiable)"
+          },
+          {
+            "post": "Robot en hotel de China (2026-12-08_01)",
+            "permalink": "https://www.instagram.com/reel/Dgsa8r8IMYe/",
+            "vistas": 172,
+            "alcance": 156,
+            "likes": 2,
+            "comentarios": 0,
+            "guardados": 0,
+            "compartidos": 0,
+            "retencion_promedio_pct": 33.7,
+            "skip_rate_pct": 41.7,
+            "estado": "con datos"
+          },
+          {
+            "post": "Suelas en estante, China (2026-12-07_02)",
+            "permalink": "https://www.instagram.com/reel/Dgqfa77sckU/",
+            "vistas": 1317,
+            "alcance": 1061,
+            "likes": 10,
+            "comentarios": 0,
+            "guardados": 0,
+            "compartidos": 0,
+            "retencion_promedio_pct": 44.8,
+            "skip_rate_pct": 40.0,
+            "estado": "con datos"
+          },
+          {
+            "post": "De la suela a la costura (2026-12-07_01)",
+            "permalink": "https://www.instagram.com/reel/Dgp2rOXBMFO/",
+            "vistas": 323,
+            "alcance": 265,
+            "likes": 3,
+            "comentarios": 0,
+            "guardados": 0,
+            "compartidos": 0,
+            "retencion_promedio_pct": 29.4,
+            "skip_rate_pct": 44.5,
+            "estado": "con datos"
+          },
+          {
+            "post": "Camino al norte (2026-12-06_02)",
+            "permalink": "https://www.instagram.com/reel/Dgn8IIExysQ/",
+            "vistas": 653,
+            "alcance": 569,
+            "likes": 5,
+            "comentarios": 0,
+            "guardados": 0,
+            "compartidos": 0,
+            "retencion_promedio_pct": 29.7,
+            "skip_rate_pct": 55.5,
+            "estado": "con datos"
+          },
+          {
+            "post": "Materiales de China (2026-12-05_02)",
+            "permalink": "https://www.instagram.com/reel/DglWJZ9z07n/",
+            "vistas": 1247,
+            "alcance": 1075,
+            "likes": 10,
+            "comentarios": 0,
+            "guardados": 0,
+            "compartidos": 0,
+            "retencion_promedio_pct": 36.9,
+            "skip_rate_pct": 31.0,
+            "estado": "con datos"
+          },
+          {
+            "post": "Camino a La Rioja / rueda (2026-11-26)",
+            "permalink": "https://www.instagram.com/reel/DgNTveoBLyC/",
+            "vistas": null,
+            "estado": "sin datos actuales: mediaId 18444563884177738 no pertenece a la cuenta; último dato 02/12: 362 vistas"
+          },
+          {
+            "post": "Un grupo chino compró una fábrica (2026-11-28)",
+            "permalink": null,
+            "estado": "sin datos: owner_media_not_found desde 02/12"
+          },
+          {
+            "post": "Nací adentro de una fábrica (2026-11-28)",
+            "permalink": null,
+            "estado": "sin datos: owner_media_not_found desde 02/12"
+          },
+          {
+            "post": "Dubai show nocturno (2026-12-05_01)",
+            "permalink": "https://www.instagram.com/reel/Dgks0tkNTo5/",
+            "estado": "sin datos: no aparece en el listado de la cuenta"
+          },
+          {
+            "post": "Ruta norte, parques eólicos (2026-12-06_01)",
+            "permalink": "https://www.instagram.com/reel/DgnSZMnC2Fq/",
+            "estado": "sin datos: no aparece en el listado de la cuenta"
+          },
+          {
+            "post": "Fábrica China, línea (2026-12-04_02)",
+            "permalink": null,
+            "estado": "no publicado en Instagram"
+          }
+        ],
+        "candidatos_TikTok_martinmiguel": [
+          "DgSZEcTA7iQ"
+        ],
+        "candidatos_YouTube_tinchomiguel": [
+          "DgSZEcTA7iQ"
+        ],
+        "publicado_hoy_TikTok_YouTube": [
+          {
+            "post": "Nací en una fábrica de zapatos (reels/personal/2026-12-04_02_fabrica-china-linea.mp4)",
+            "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7717295315707120904",
+            "youtube": "https://www.youtube.com/watch?v=G_mX2_uVN0A",
+            "nota": "no estaba publicado en ninguna de las dos; se publicó por la autorización vigente (el estado decía pendiente de aprobación)"
+          },
+          {
+            "post": "Ruta norte, parques eólicos (reels/personal/2026-12-06_01_ruta_norte_eolicos.mp4)",
+            "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7717295332081601813",
+            "youtube": "ya estaba (https://www.youtube.com/watch?v=vJk5cWhzT9g)",
+            "nota": "el intento del 07/12 en TikTok había fallado"
+          }
+        ],
+        "que_se_repite": "La voz clonada sigue siendo el reel con más vistas, guardados y alcance. Los reels de China con gancho en texto y pregunta de cierre (Dubai, materiales, autopista) rondan las 1.200-1.900 vistas.",
+        "que_no_se_repite": "Los reels de camino/ruta (norte y eólicos) bajan la retención (29-30 %) y suben el skip (55 %). Robot de hotel: 172 vistas y 42 % de skip. Los de costura y suelas (323 y 1.317) varían mucho.",
+        "recomendacion": "Seguir con China + aclaración de voz IA; testear menos reels de ruta; los de procesos de fábrica con gancho fuerte funcionan mejor que los de paisaje.",
+        "pendiente": "Confirmar en Instagram por qué no aparecen 2026-11-25 (china_01..03), Dubai show, ruta eólicos, grupo chino y nacer (mediaId borrado o mal guardado).",
+        "publicacion_auto": true
       }
     ],
     "publicaciones_cruzadas_2026-12-02": [
