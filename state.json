@@ -19863,6 +19863,18 @@
         "permalink_youtube": "https://www.youtube.com/watch?v=Thzj548c6Uk",
         "tiktok": "publicado",
         "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7717711528232766721"
+      },
+      {
+        "archivo": "reels/personal/2026-12-10_02_showroom_zapatillas_china.mp4",
+        "origen": "carpeta China (Drive): VID-20250510-WA0175 (6, 21, 33, 39, 51, 63, 69, 75 s x3.2 s, showroom de zapatillas)",
+        "fecha": "2026-12-10",
+        "tipo": "Auto",
+        "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+        "texto": "Montañas de zapatillas / en un showroom de China / Así se elige: una por una / ¿Cuál te llevarías?",
+        "permalink_instagram": "https://www.instagram.com/reel/DgyOAFBhr1X/",
+        "permalink_youtube": "https://www.youtube.com/watch?v=roSpJ7JmIis",
+        "tiktok": "publicado",
+        "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7717804669904407826"
       }
     ],
     "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -20597,6 +20609,54 @@
         "desde": 66,
         "hasta": 69.5,
         "fecha": "2026-12-10"
+      },
+      {
+        "archivo": "VID-20250510-WA0175.mp4",
+        "desde": 6,
+        "hasta": 9.2,
+        "fecha": "2026-12-10"
+      },
+      {
+        "archivo": "VID-20250510-WA0175.mp4",
+        "desde": 21,
+        "hasta": 24.2,
+        "fecha": "2026-12-10"
+      },
+      {
+        "archivo": "VID-20250510-WA0175.mp4",
+        "desde": 33,
+        "hasta": 36.2,
+        "fecha": "2026-12-10"
+      },
+      {
+        "archivo": "VID-20250510-WA0175.mp4",
+        "desde": 39,
+        "hasta": 42.2,
+        "fecha": "2026-12-10"
+      },
+      {
+        "archivo": "VID-20250510-WA0175.mp4",
+        "desde": 51,
+        "hasta": 54.2,
+        "fecha": "2026-12-10"
+      },
+      {
+        "archivo": "VID-20250510-WA0175.mp4",
+        "desde": 63,
+        "hasta": 66.2,
+        "fecha": "2026-12-10"
+      },
+      {
+        "archivo": "VID-20250510-WA0175.mp4",
+        "desde": 69,
+        "hasta": 72.2,
+        "fecha": "2026-12-10"
+      },
+      {
+        "archivo": "VID-20250510-WA0175.mp4",
+        "desde": 75,
+        "hasta": 78.2,
+        "fecha": "2026-12-10"
       }
     ],
     "guiones_martin": [
@@ -20628,6 +20688,11 @@
       {
         "fecha": "2026-12-09",
         "idea": "Cómo elijo un material: plano continuo con un cuero o tela en mano (muestrario si lo tiene), qué toco y qué miro primero, qué descarto; cierre con pregunta",
+        "estado": "entregado a Martín para grabar"
+      },
+      {
+        "fecha": "2026-12-10",
+        "idea": "Qué miro primero cuando agarro una zapatilla: plano continuo con una zapatilla en mano (fábrica o local), qué toco, qué doy vuelta y qué descarto; cierre con pregunta",
         "estado": "entregado a Martín para grabar"
       }
     ]
