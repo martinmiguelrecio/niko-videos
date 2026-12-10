@@ -1931,8 +1931,24 @@
     "uuid": "3306093508252943498",
     "hora": "12:31"
    },
-   "evaluado": false,
-   "hecho_por": "tarea nocturna 05/12 (AR)"
+   "evaluado": true,
+   "hecho_por": "tarea nocturna 05/12 (AR)",
+   "resultado": {
+    "evaluado_el": "2026-12-09",
+    "ig": {
+     "alcance": 1670,
+     "interacciones": 17,
+     "comentarios": 0,
+     "guardados": 4,
+     "compartidos": 1,
+     "follows": 0
+    },
+    "vs_mediana": "alcance 1.6x (mediana 19 carruseles VL 20/11-08/12 = 1041, rango 285-2598); guardados+compartidos 5 vs mediana ~1 (5x)",
+    "clase": "GANADOR (por guardados+compartidos; alcance NORMAL alto)",
+    "observacion": "Checklist útil con CTA compartir: mejor guardados+compartidos de los carruseles VL desde el 20/11 (5). 0 comentarios. Alcance 1670, 3o del periodo. Números absolutos chicos: 5 vs 1 puede ser ruido.",
+    "hipotesis": "Las guías tipo checklist con una ocasión concreta (fiestas) dan motivo para guardar/mandar; el voto no.",
+    "recomendacion": "Repetir checklist + CTA compartir con otra ocasión real (10/12: regalo de Navidad). Mantener CTA único. No hay datos de no seguidores ni visitas al perfil en Metricool."
+   }
   },
   {
    "fecha_publicacion": "2026-12-07",
@@ -2136,6 +2152,49 @@
    },
    "evaluado": false,
    "hecho_por": "tarea nocturna 08/12 (AR)"
+  },
+  {
+   "fecha_publicacion": "2026-12-10",
+   "hora": "12:30",
+   "marca": "vialola",
+   "formato": "GUÍA CHECKLIST DE REGALO '¿LE VAS A REGALAR SANDALIAS? 4 PISTAS PARA ACERTAR SIN PREGUNTARLE' (portada modelo pantalón rayado rojo → pausa rosa 'regalar calzado da miedo por el talle' con inset → P1 número (espiá sus zapatillas) → VIDEO P2 color (el que ya usa) → P3 altura (chata/plataforma o taco ancho) → P4 hebilla regulable → machete negro + cierre rosa MANDÁSELO a quien te tiene que regalar algo esta Navidad). Banda negra/rosa alternada arriba + foto cover. Mixto (1 video). Sin precio. 7 slides. Sesión Lali.",
+   "tendencia": "Checklist 06/12 GANADOR en guardados+compartidos (5 vs ~1). A 15 días de Navidad: el lector compra para otra persona → CTA compartir natural.",
+   "gancho": "¿LE VAS A REGALAR SANDALIAS? 4 pistas para acertar sin preguntarle · Deslizá » / MANDÁSELO a quien te tiene que regalar algo esta Navidad",
+   "portadas_puntuadas": {
+    "A ¿Le vas a regalar sandalias? 4 pistas para acertar sin preguntarle": "C5 Cu4 E4 Cr5 R5 = 23 (ELEGIDA)",
+    "B Regalar sandalias sin saber el talle: cómo acertar": "C5 Cu4 E4 Cr4 R4 = 21",
+    "C Guía para regalar sandalias esta Navidad (sobria)": "C5 Cu2 E3 Cr5 R4 = 19",
+    "D Si le regalás sandalias y no le van, es por esto (provocadora)": "C4 Cu5 E3 Cr3 R4 = 19",
+    "E Mandáselo a quien te regala en Navidad": "C4 Cu4 E2 Cr5 R4 = 19"
+   },
+   "variable_testeada": "Tema/ocasión: regalo (el lector elige para otra persona) manteniendo formato checklist + CTA compartir del 06/12. Métrica: compartidos + guardados y alcance vs 06/12 y mediana VL (1041).",
+   "fotos": [
+    "Lali #67 1Dz3TLxbeyYaHxH0BJbvLWkltUKl5nqFt (portada, pantalón rayado rojo + plataforma negra)",
+    "Lali #25 1U81RPdinYCkyejHwdU5b-G5D3VUyKGB8 (inset slide 2)",
+    "Lali #4 1Kk7gjbiSay64T-_DuoICCbB0nR48NV2m (P1)",
+    "Lali #46 1Kk5FkPDOiroMOfA3RbcvaTT8Mz44gak_ (P2 sólo FB/TT)",
+    "Lali #38 1zSCEfa30BTkf7A7Ozl4b-L5mAdRxlLlr (P3)",
+    "Lali #57 1-LIO7xCAqEnw5Ek-MB7WVJMZsuH3Pfgk (P4 hebilla)"
+   ],
+   "videos": [
+    "Lali VID-20261030-WA0177.mp4 1CnFLaKNS6uBaaFQTxdVGj-wvkbDFS1fn (0.3-6.3s, slide 4 IG, pantalón rayado rojo; contain sobre fondo desenfocado; 576x1024 de origen)"
+   ],
+   "promo": "envío gratis desde $100.000 + DM para dudas de talle (vialola.com.ar no accesible por WebFetch)",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-10/vialola/",
+   "metricool": {
+    "ig": {
+     "id": 461752811,
+     "uuid": "3442124337106731830",
+     "hora": "12:30"
+    },
+    "fb_tt": {
+     "id": 461752824,
+     "uuid": "4685643205784780839",
+     "hora": "12:31"
+    }
+   },
+   "evaluado": false,
+   "hecho_por": "tarea nocturna 09/12 (AR)"
   }
  ],
  "instrucciones_martin": [
