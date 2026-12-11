@@ -1,0 +1,2 @@
+Fuente VID-20250509-WA0065.mp4 (carpeta China). Segmentos (-ss/-t 3.4): 6, 30, 36, 66, 72, 78 s.
+Por segmento: scale=1080:1920,eq=contrast=1.04:saturation=1.05,fps=30, fades de audio; concat; drawtext (LiberationSans-Bold) + loudnorm I=-16 TP=-1.5; libx264 crf20 yuv420p, aac 48k, +faststart.
