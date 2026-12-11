@@ -1,0 +1,3 @@
+Fuente VID-20250507-WA0138.mp4 (0-4.6 y 4.7-9.3 s) y VID-20250507-WA0140.mp4 (36-40 s), carpeta China.
+Por segmento: scale 1080x1920 increase+crop, eq=contrast=1.04:saturation=1.05, fps=30, fades de audio; concat; drawtext (LiberationSans-Bold); loudnorm I=-16 TP=-1.5; libx264 crf20 yuv420p, aac, +faststart.
+Skills: reels-director, professional-reels-editor (sin voz: no corresponde subtitles/brand).
