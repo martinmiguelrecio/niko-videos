@@ -22101,6 +22101,18 @@
         "permalink_youtube": "https://www.youtube.com/watch?v=kU2qQpH896o",
         "tiktok": "publicado",
         "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7718824899355102485"
+      },
+      {
+        "archivo": "reels/personal/2026-12-13_02_charol_dorado_glitter_china.mp4",
+        "origen": "carpeta China (Drive): VID-20250509-WA0091 (20, 36, 46, 56, 76 s x3.4 s, muestrario de charol, dorado y glitter)",
+        "fecha": "2026-12-13",
+        "tipo": "Auto",
+        "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+        "texto": "Charol, dorado y glitter / ¿Con cuál te quedás?",
+        "permalink_instagram": "https://www.instagram.com/reel/Dg58KpmgpMr/",
+        "permalink_youtube": "https://www.youtube.com/watch?v=AR_SMGEhSV4",
+        "tiktok": "procesando al registrar",
+        "tiktok_publicationId": "ba258ae4-755d-46ec-8ee1-639f3f8b7788"
       }
     ],
     "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -23039,6 +23051,36 @@
         "desde": 72,
         "hasta": 75.4,
         "fecha": "2026-12-13"
+      },
+      {
+        "archivo": "VID-20250509-WA0091.mp4",
+        "desde": 20,
+        "hasta": 23.4,
+        "fecha": "2026-12-13"
+      },
+      {
+        "archivo": "VID-20250509-WA0091.mp4",
+        "desde": 36,
+        "hasta": 39.4,
+        "fecha": "2026-12-13"
+      },
+      {
+        "archivo": "VID-20250509-WA0091.mp4",
+        "desde": 46,
+        "hasta": 49.4,
+        "fecha": "2026-12-13"
+      },
+      {
+        "archivo": "VID-20250509-WA0091.mp4",
+        "desde": 56,
+        "hasta": 59.4,
+        "fecha": "2026-12-13"
+      },
+      {
+        "archivo": "VID-20250509-WA0091.mp4",
+        "desde": 76,
+        "hasta": 79.4,
+        "fecha": "2026-12-13"
       }
     ],
     "guiones_martin": [
@@ -23085,6 +23127,11 @@
       {
         "fecha": "2026-12-12",
         "idea": "El fondo de mi casa era la fábrica: plano continuo caminando desde la casa hasta las máquinas, mostrando qué hay hoy en ese lugar; texto de lugar los primeros 3 s; cierre con pregunta",
+        "estado": "entregado a Martín para grabar"
+      },
+      {
+        "fecha": "2026-12-13",
+        "idea": "Cómo sale un pedido mayorista a otra provincia: plano continuo en el depósito/fábrica con cajas o pares listos, qué revisás antes de despachar; texto de lugar los primeros 3 s; cierre con pregunta",
         "estado": "entregado a Martín para grabar"
       }
     ]
