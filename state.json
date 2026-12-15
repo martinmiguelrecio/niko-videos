@@ -23537,6 +23537,18 @@
         "permalink_instagram": "https://www.instagram.com/reel/Dg8hG8YBlD0/",
         "permalink_youtube": "https://www.youtube.com/watch?v=Y3edm3kgeOE",
         "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7719289054159817990"
+      },
+      {
+        "archivo": "reels/personal/2026-12-15_01_telesilla_muralla_china.mp4",
+        "origen": "carpeta China (Drive): video_20250514_131427 (0.2-3.8, 6.5-9.9, 27-30.4 s, telesilla con selfie de Martín) y video_20250514_145416 (0.3-3.7, 6.5-10 s, vista de la Gran Muralla)",
+        "fecha": "2026-12-15",
+        "tipo": "Auto",
+        "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+        "texto": "Subiendo en telesilla en China / Y desde arriba, la Gran Muralla / ¿Te animarías a subir?",
+        "permalink_instagram": "https://www.instagram.com/reel/Dg-cpBeBAIR/",
+        "permalink_youtube": "https://www.youtube.com/watch?v=D-dRN85bZLI",
+        "tiktok": "publicado",
+        "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7719567237127982356"
       }
     ],
     "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -24565,6 +24577,36 @@
         "desde": 57,
         "hasta": 60.4,
         "fecha": "2026-12-14"
+      },
+      {
+        "archivo": "video_20250514_131427.mp4",
+        "desde": 0.2,
+        "hasta": 3.8,
+        "fecha": "2026-12-15"
+      },
+      {
+        "archivo": "video_20250514_131427.mp4",
+        "desde": 6.5,
+        "hasta": 9.9,
+        "fecha": "2026-12-15"
+      },
+      {
+        "archivo": "video_20250514_131427.mp4",
+        "desde": 27,
+        "hasta": 30.4,
+        "fecha": "2026-12-15"
+      },
+      {
+        "archivo": "video_20250514_145416.mp4",
+        "desde": 0.3,
+        "hasta": 3.7,
+        "fecha": "2026-12-15"
+      },
+      {
+        "archivo": "video_20250514_145416.mp4",
+        "desde": 6.5,
+        "hasta": 10,
+        "fecha": "2026-12-15"
       }
     ],
     "guiones_martin": [
