@@ -1,0 +1,4 @@
+Fuente: carpeta China (Drive) video_20250514_131427 (0.2-3.8, 6.5-9.9, 27-30.4 s) y video_20250514_145416 (0.3-3.7, 6.5-10 s)
+Por segmento: ffmpeg -ss S -t D -i clip -vf "scale=1080:1920:flags=lanczos,eq=contrast=1.04:saturation=1.06,fps=30,setsar=1,drawtext=LiberationSans-Bold 62px blanco borde negro y=260" -af aresample=48000,afade in/out -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k
+Concat: ffmpeg -f concat -i l.txt -c copy raw.mp4
+Final: ffmpeg -i raw.mp4 -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:v copy -c:a aac -b:a 192k -ar 48000 -movflags +faststart
