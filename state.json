@@ -23549,6 +23549,17 @@
         "permalink_youtube": "https://www.youtube.com/watch?v=D-dRN85bZLI",
         "tiktok": "publicado",
         "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7719567237127982356"
+      },
+      {
+        "archivo": "reels/personal/2026-12-15_02_planchas_materiales_china.mp4",
+        "origen": "carpeta China (Drive): VID-20250509-WA0102 (6.5, 37, 54, 66, 72 s x 3.4 s, muestrario de cueros, charol espejo y planchas de colores con etiqueta)",
+        "fecha": "2026-12-15",
+        "tipo": "Auto",
+        "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+        "texto": "Materiales para zapatos, en China / Negro, charol y espejo / Planchas de colores / Con su etiqueta y todo / ¿Cuál tocarías primero?",
+        "permalink_instagram": "https://www.instagram.com/reel/Dg_Fyk4RJCp/",
+        "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7719659801143217426",
+        "permalink_youtube": "https://www.youtube.com/watch?v=0TFnc46lHDE"
       }
     ],
     "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -24607,6 +24618,36 @@
         "desde": 6.5,
         "hasta": 10,
         "fecha": "2026-12-15"
+      },
+      {
+        "archivo": "VID-20250509-WA0102.mp4",
+        "desde": 6.5,
+        "hasta": 9.9,
+        "fecha": "2026-12-15"
+      },
+      {
+        "archivo": "VID-20250509-WA0102.mp4",
+        "desde": 37,
+        "hasta": 40.4,
+        "fecha": "2026-12-15"
+      },
+      {
+        "archivo": "VID-20250509-WA0102.mp4",
+        "desde": 54,
+        "hasta": 57.4,
+        "fecha": "2026-12-15"
+      },
+      {
+        "archivo": "VID-20250509-WA0102.mp4",
+        "desde": 66,
+        "hasta": 69.4,
+        "fecha": "2026-12-15"
+      },
+      {
+        "archivo": "VID-20250509-WA0102.mp4",
+        "desde": 72,
+        "hasta": 75.4,
+        "fecha": "2026-12-15"
       }
     ],
     "guiones_martin": [
@@ -24663,6 +24704,11 @@
       {
         "fecha": "2026-12-14",
         "idea": "Tres herramientas de la fábrica: plano continuo en el taller mostrando tres cosas que usás todos los días y para qué sirve cada una; texto de lugar los primeros 3 s; cierre con pregunta",
+        "estado": "entregado a Martín para grabar"
+      },
+      {
+        "fecha": "2026-12-15",
+        "idea": "Mi mesa de trabajo antes de aprobar un modelo: plano continuo en la fábrica mostrando los tres materiales que combinás en un zapato y por qué elegís cada uno; texto de lugar los primeros 3 s; cierre con pregunta",
         "estado": "entregado a Martín para grabar"
       }
     ]
