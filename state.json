@@ -23584,6 +23584,17 @@
       "plataforma": "metricool",
       "cuenta": "7798880",
       "post_id": "471244176"
+    },
+    {
+      "fecha": "2026-12-16 20:55 ART",
+      "plataforma": "instagram (metricool)",
+      "cuenta": "7435519 @nikocalzados (IG) TRIAL_REEL",
+      "post_id": "472034376",
+      "archivo_final": "reels/personal/zapatos_seguridad_2026-12-16_v1.mp4",
+      "origen": "reel personal zapatos de seguridad mineros, pedido de Martín",
+      "tipo": "reel_personal",
+      "formato": "TRIAL_REEL",
+      "evaluado": false
     }
   ],
   "trends": {
@@ -24692,6 +24703,31 @@
         "permalink_youtube": "https://www.youtube.com/watch?v=BhqDcdIuhgg",
         "tiktok": "publicado",
         "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7719938459565165832"
+      },
+      {
+        "archivo": "reels/personal/zapatos_seguridad_2026-12-16_v1.mp4",
+        "origen": "Drive 'Martin crudos': 20261216_124707.mp4 (12uLTNbzP7q-LTZh9e1YD29dxXJlpbI5F) y 20261216_125214.mp4 (1ZINPUvxM24pW6F0Jkbbotsx2GfthDboh); tramos en el .txt",
+        "gancho": "TRAJE ZAPATOS MINEROS DE CHINA / y se los llevé a mis amigos",
+        "fecha": "2026-12-16",
+        "revisor": "videos/zapatos-seguridad-1612",
+        "publicado": [
+          {
+            "red": "Instagram @tinchomiguel_",
+            "tipo": "Trial (MANUAL) vía vidIQ",
+            "postId": "472ec523-9744-4014-9c84-d97fcb5ec7d9",
+            "fecha": "2026-12-16 20:48 ART",
+            "aprobado": "Martín en el chat",
+            "mediaId": "18114024661944829",
+            "permalink": "https://www.instagram.com/reel/DhB0XL8x7ag/"
+          },
+          {
+            "red": "Instagram @nikocalzados (Metricool 7435519)",
+            "tipo": "TRIAL_REEL",
+            "post_id": "472034376",
+            "fecha": "2026-12-16 20:55 ART",
+            "aprobado": "Martín en el chat"
+          }
+        ]
       }
     ],
     "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
