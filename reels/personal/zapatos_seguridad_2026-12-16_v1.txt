@@ -1,0 +1,58 @@
+Reel personal: zapatos de seguridad mineros en la empresa de servicios industriales (16/12/2026)
+Fuentes (Drive, Martin crudos): 20261216_124707.mp4 (12uLTNbzP7q-LTZh9e1YD29dxXJlpbI5F) y 20261216_125214.mp4 (1ZINPUvxM24pW6F0Jkbbotsx2GfthDboh)
+Tramos A 124707: 3.05-9.95, 18.35-26.25 | B 125214: 12.55-20.35, 23.2-27.3, 33.0-35.6, 56.15-59.9, 103.9-107.5, 148.1-150.25, 152.85-157.1, 162.3-170.2, 173.75-176.4, 194.15-199.5
+Vertical 1080x1920 30fps (4K rotado, sin recorte), eq contrast 1.04 sat 1.07 gamma 0.98; voz original: highpass 90, afftdn suave, compresor 3:1, loudnorm 2 pasadas -14 LUFS TP -1.5; sin música; subtítulos ASS Inter Bold (Whisper medium revisado).
+
+ffmpeg -y -hide_banner -loglevel error -ss 3.050 -t 6.900 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_124707.mp4 -ss 18.350 -t 7.900 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_124707.mp4 -ss 12.550 -t 7.800 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -ss 23.200 -t 4.100 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -ss 33.000 -t 2.600 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -ss 56.150 -t 3.750 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -ss 103.900 -t 3.600 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -ss 148.100 -t 2.150 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -ss 152.850 -t 4.250 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -ss 162.300 -t 7.900 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -ss 173.750 -t 2.650 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -ss 194.150 -t 5.350 -i /tmp/claude-0/s/195829602219/scratchpad/raw/20261216_125214.mp4 -filter_complex "[0:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v0];[0:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=6.860:d=0.04[a0];[1:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v1];[1:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=7.860:d=0.04[a1];[2:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v2];[2:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=7.760:d=0.04[a2];[3:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v3];[3:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=4.060:d=0.04[a3];[4:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v4];[4:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=2.560:d=0.04[a4];[5:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v5];[5:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=3.710:d=0.04[a5];[6:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v6];[6:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=3.560:d=0.04[a6];[7:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v7];[7:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=2.110:d=0.04[a7];[8:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v8];[8:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=4.210:d=0.04[a8];[9:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v9];[9:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=7.860:d=0.04[a9];[10:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v10];[10:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=2.610:d=0.04[a10];[11:v]scale=1080:1920:flags=lanczos,fps=30,eq=contrast=1.04:saturation=1.07:gamma=0.98,setsar=1,format=yuv420p[v11];[11:a]aresample=48000,afade=t=in:d=0.03,afade=t=out:st=5.310:d=0.04[a11];[v0][a0][v1][a1][v2][a2][v3][a3][v4][a4][v5][a5][v6][a6][v7][a7][v8][a8][v9][a9][v10][a10][v11][a11]concat=n=12:v=1:a=1[cv][ca];[cv]ass=subs.ass[vo];[ca]highpass=f=90,afftdn=nf=-28:nr=8,acompressor=threshold=-20dB:ratio=3:attack=10:release=150:makeup=2[ao]" -map [vo] -map [ao] -c:v libx264 -preset medium -crf 19 -pix_fmt yuv420p -c:a pcm_s16le -ar 48000 pre.movPASS2 af: loudnorm=I=-14:TP=-1.5:LRA=9:measured_I=-14.80:measured_TP=0.04:measured_LRA=5.60:measured_thresh=-25.18:offset=0.22:linear=true,aresample=48000
+FINAL encode: libx264 slow crf21 maxrate4M; audio loudnorm=I=-14:TP=-1.5:LRA=9:measured_I=-14.80:measured_TP=0.04:measured_LRA=5.60:measured_thresh=-25.18:offset=0.22:linear=true,aresample=48000
+
+--- subs.ass
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter,74,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,90,90,560,1
+Style: Hook,Inter,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H55000000,-1,0,0,0,100,100,1,0,1,6,3,8,80,80,250,1
+Style: Hook2,Inter,58,&H0000D7FF,&H00FFFFFF,&H00000000,&H55000000,-1,0,0,0,100,100,0,0,1,5,2,8,80,80,470,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.40,Hook,,0,0,0,,{\fad(150,150)}TRAJE ZAPATOS MINEROS\NDE CHINA
+Dialogue: 0,0:00:00.15,0:00:03.40,Hook2,,0,0,0,,{\fad(150,150)}y se los llevé a mis amigos
+Dialogue: 0,0:00:00.19,0:00:03.25,Sub,,0,0,0,,{\fad(80,60)}¿A que no saben con quién estoy?
+Dialogue: 0,0:00:04.37,0:00:05.95,Sub,,0,0,0,,{\fad(80,60)}Con la familia de Servicio Minero,
+Dialogue: 0,0:00:05.95,0:00:06.90,Sub,,0,0,0,,{\fad(80,60)}mis amigos
+Dialogue: 0,0:00:07.01,0:00:10.35,Sub,,0,0,0,,{\fad(80,60)}Hemos traído los {\c&H00D7FF&}zapatos mineros{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.35,0:00:11.73,Sub,,0,0,0,,{\fad(80,60)}de cuando anduve por {\c&H00D7FF&}China{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.73,0:00:13.63,Sub,,0,0,0,,{\fad(80,60)}Y mis amigos los van a probar,
+Dialogue: 0,0:00:13.63,0:00:14.80,Sub,,0,0,0,,{\fad(80,60)}los van a usar
+Dialogue: 0,0:00:14.80,0:00:17.20,Hook2,,0,0,0,,{\fad(150,150)}Después, recorrida por la planta
+Dialogue: 0,0:00:14.90,0:00:17.15,Sub,,0,0,0,,{\fad(80,60)}¿Y qué hacen acá? ¿Esto es un torno?
+Dialogue: 0,0:00:17.34,0:00:19.36,Sub,,0,0,0,,{\fad(80,60)}Sí, acá hacen todas las
+Dialogue: 0,0:00:19.36,0:00:22.60,Sub,,0,0,0,,{\fad(80,60)}fabricaciones especiales
+Dialogue: 0,0:00:22.67,0:00:24.25,Sub,,0,0,0,,{\fad(80,60)}Una banda de máquinas
+Dialogue: 0,0:00:24.37,0:00:26.70,Sub,,0,0,0,,{\fad(80,60)}Torno 1, torno 2
+Dialogue: 0,0:00:26.76,0:00:28.00,Sub,,0,0,0,,{\fad(80,60)}Está todo perfecto
+Dialogue: 0,0:00:28.30,0:00:29.30,Sub,,0,0,0,,{\fad(80,60)}Organizado
+Dialogue: 0,0:00:29.35,0:00:29.98,Sub,,0,0,0,,{\fad(80,60)}Impresionante
+Dialogue: 0,0:00:29.98,0:00:31.55,Sub,,0,0,0,,{\fad(80,60)}¿Todo esto lo estás subiendo?
+Dialogue: 0,0:00:31.55,0:00:33.05,Sub,,0,0,0,,{\fad(80,60)}¿Cómo vas a subir todo esto?
+Dialogue: 0,0:00:33.15,0:00:34.75,Sub,,0,0,0,,{\fad(80,60)}¿Todo esto para dónde va?
+Dialogue: 0,0:00:34.85,0:00:36.65,Sub,,0,0,0,,{\fad(80,60)}Hasta {\c&H00D7FF&}Vicuña{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.70,0:00:38.80,Sub,,0,0,0,,{\fad(80,60)}Una cantidad de mano de obra de…
+Dialogue: 0,0:00:38.85,0:00:41.35,Sub,,0,0,0,,{\fad(80,60)}Casi {\c&H00D7FF&}200{\c&HFFFFFF&}, es una banda
+Dialogue: 0,0:00:41.36,0:00:43.05,Sub,,0,0,0,,{\fad(80,60)}¡Aguante la {\c&H00D7FF&}industria nacional{\c&HFFFFFF&}!
+Dialogue: 0,0:00:43.10,0:00:43.68,Sub,,0,0,0,,{\fad(80,60)}Todo es metalúrgico
+Dialogue: 0,0:00:43.68,0:00:47.15,Sub,,0,0,0,,{\fad(80,60)}Conseguir eso acá es un oficio
+Dialogue: 0,0:00:47.65,0:00:49.30,Sub,,0,0,0,,{\fad(80,60)}Hoy los vamos creando,
+Dialogue: 0,0:00:49.30,0:00:50.95,Sub,,0,0,0,,{\fad(80,60)}hoy los vamos formando
+Dialogue: 0,0:00:50.99,0:00:53.60,Sub,,0,0,0,,{\fad(80,60)}No hay obras así hace años
+Dialogue: 0,0:00:53.66,0:00:55.34,Sub,,0,0,0,,{\fad(80,60)}Estamos por todos lados los pocitanos
+Dialogue: 0,0:00:55.34,0:00:56.50,Sub,,0,0,0,,{\fad(80,60)}Los vamos a conquistar
+Dialogue: 0,0:00:55.75,0:00:58.95,Hook,,0,0,0,,{\fad(200,0)}SEGUIME PARA MÁS\NHISTORIAS DE FÁBRICA
+Dialogue: 0,0:00:56.50,0:00:58.95,Sub,,0,0,0,,{\fad(80,60)}¡Pocito en vez de San Juan!
