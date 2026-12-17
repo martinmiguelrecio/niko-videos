@@ -1,0 +1,1 @@
+tramos de VID-20250509-WA0138.mp4: 18,6,24,36,60,72 (3.4 s c/u) cortados con ffmpeg -ss -t, crop=1072:1920,scale=1080:1920,eq=saturation=1.05,fps=30, fades 0.1; concat; drawtext Montserrat (Tiras para sandalias, en China / Strass, cuentas y trenzados / ¿Cuál te llevarías?); loudnorm I=-14; libx264 crf20 veryfast yuv420p, aac 128k, +faststart
