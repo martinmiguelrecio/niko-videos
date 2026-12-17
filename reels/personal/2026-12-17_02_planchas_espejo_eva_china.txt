@@ -1,0 +1,1 @@
+tramos de VID-20250509-WA0103.mp4: 0,8,24,48,68 (3.4 s c/u) cortados con ffmpeg -ss -t, crop=1072:1920,scale=1080:1920,eq=saturation=1.05,fps=30, fades 0.1; concat; drawtext LiberationSans-Bold (Espejo y EVA, en China / Plata, oro, negro, blanco y beige / ¿Cuál usarías?); loudnorm I=-14:TP=-1.5; libx264 crf20 veryfast yuv420p, aac 48k 128k, +faststart
