@@ -948,7 +948,9 @@
   "16/12 (corrida 16/12 11:17 ART, programación 17/12): 50/52 programados para 17/12. Metricool 10/12 TikTok (Niko ar 7799818 x4, Niko 6 7788943 x4, Niko 5 7798880 x2; ids 471243571-471244176) + Nuelink 40/40 en las 10 colecciones (ids 5554084-5554188). FALTAN 2 en Niko 5 (7798880): sólo 2 clips de producto/tienda sin usar pasaron revisión (n27, n32); no se rellenó con clips de staff/humor. Fuente: 40 reusos + 8 Editados Mica por rotación de 13:15 (mica_02/03/04/05/06/07/08/09 a sus cuentas sin publicar) + 1 re-versión de color (n5v2_pedido_sale, 14/12) + reusos. Revisión: contact sheet de 48 + 4 reemplazos + 2 Niko 5. Excluidos: pink bag/mochila (s18_n10), screens de WhatsApp (s42_v11, v11_mica_editado), cartucheras/mochilas 2x (nuelink109608_utiles), Vía Lola (n48), cartel de cuotas/CERO (s06_v16), m01 (dudoso). Sin transcripción ni re-render (faster-whisper sin modelo; 2 CPUs). Instagram 17/12: NO programado (requiere renders distintos a TikTok). Ramas claude/*: no revisadas (git fetch sin respuesta en esta corrida).",
   "17/12 (corrida 17/12 11:19 ART, programación 18/12): 38/52 programados para 18/12. Metricool 5/12 (Niko ar 7799818 x2, Niko 6 7788943 x3; ids 472935442-472935738) + Nuelink 33/40 en las 10 colecciones (ids 5560300-5560350). FALTAN 7: Niko 5 (7798880) 0/4 (sólo quedaba 1 clip de producto sin usar y tenía liquidación 31/12 en pantalla, no se publicó); Niko ar 2/4 y Niko 6 3/4 en Metricool; Nuelink 1 menos en 7 canales (325785, 325823, 327181, 327402, 327723, 327761, 328528): el pool sin promos ni precios quedó corto. Fuente: 38 reusos de videos ya editados, un archivo distinto por post, sin repetir archivo el mismo día, cada archivo no usado antes por esa cuenta. Revisión visual por contact sheet de 49 candidatos: excluidos por precio/promo en pantalla ($50.000, $100.000, 'rebajas', 'liquidación hasta 31/12', 'para la promo', 'Monday 1x', efectivo), por Niko Rocky (cierre del local) y Fiesta Nacional del Sol (n02_c01, nikoar_zapas_negras, b12_niko4, m09, m11, r52_44, r49_52, m08, n03_c02, r31_17, n5v2_hebillas_online). Sin transcripción ni re-render (faster-whisper sin modelo; 2 CPUs). Instagram 18/12: NO programado (requiere variantes renderizadas distintas a TikTok; sin CPU). Incentivo semana 14-19/12: sin conteo verificado (embeddedfolderview no muestra fecha de subida). Evaluación 3d/7d: pendiente.",
   "17/12 (aviso): Nuelink muestra 10 posts 'CIERRA NIKO ROCKY' (liquidación a $10.000, últimos días 17, 18 y 19/12) publicados NOW el 17/12 en los 10 canales secundarios. No los programó esta tarea; revisar con Martín si fue intencional.",
-  "17/12 evaluación 3 días (posts 14-15/12, 80 posts en Nuelink): ningún VIRAL (máx 480 vistas, 6 likes). Medianas por cuenta 62-237 vistas (mediana global 79,5). PROMETEDORES por regla 2x mediana de su cuenta: Niko calzados Martin (480 vistas, 6,5x), corp. (436), reels (433), shorts (434, mediana alta), post (279), info (390), capcut (371), SJ-SL-MZA (201), clips (238). Ninguna cuenta cayó más de 40% durante 3 días. Ver posts con evaluado false para tramo y caption."
+  "17/12 evaluación 3 días (posts 14-15/12, 80 posts en Nuelink): ningún VIRAL (máx 480 vistas, 6 likes). Medianas por cuenta 62-237 vistas (mediana global 79,5). PROMETEDORES por regla 2x mediana de su cuenta: Niko calzados Martin (480 vistas, 6,5x), corp. (436), reels (433), shorts (434, mediana alta), post (279), info (390), capcut (371), SJ-SL-MZA (201), clips (238). Ninguna cuenta cayó más de 40% durante 3 días. Ver posts con evaluado false para tramo y caption.",
+  "18/12 (corrida 18/12 11:19 ART, programación 19/12): NO SE PROGRAMÓ NADA para 19/12. Motivo: el pool de reuso sin promos quedó casi agotado; en la revisión de miniaturas de 24 candidatos (de 96 seleccionados) sólo 2 pasaron (videos sin cartelería de Vía Lola, Crédito, Cyber Monday, cuotas ni 'últimas horas'). Se bajaron y convirtieron 5 'Editados Mica' nuevos (videos/mica2/, 1080x1920 H.264, 6-8 s) SIN revisar; quedan 28 Mica sin convertir. Pendiente: revisión visual de los Mica nuevos y material fresco de Martín.",
+  "18/12 aviso: los clips 'rocky_ultimos_3_dias' y 'rocky_no_queda_nada_pregunta' (Niko Rocky, liquidación que cierra 19/12) no se usan en cuentas secundarias; Nuelink mostró 10 posts 'CIERRA NIKO ROCKY' publicados el 17/12 que no programó esta tarea."
  ],
  "posts": [
   {
@@ -24567,6 +24569,14 @@
     }
    ],
    "fallidos": 0
+  },
+  "2026-12-18_3d_posts_15-12": {
+   "nota": "Evaluación a 3 días de posts Nuelink del 15/12 (40, 10 canales). Ningún VIRAL (máx 482 vistas). Mediana global 82. PROMETEDORES (>=2x mediana de su canal): Niko calzados Martin (482, mediana 85,5), capcut (372, mediana 171,5), corp. (362, mediana 83), SJ-SL-MZA (276, mediana 63), clips (244, mediana 69,5). Fallidos Nuelink 15-18/12: 0. Metricool 15/12 (7799818, 7788943) pendiente: no se consultó la métrica de TikTok en esta corrida.",
+   "resumen_nuelink": {
+    "n": 40,
+    "mediana_global": 82,
+    "max": 482
+   }
   }
  },
  "serie_viaje_norte": {
