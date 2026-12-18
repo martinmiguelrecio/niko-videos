@@ -25285,6 +25285,18 @@
     "permalink_youtube": "https://www.youtube.com/watch?v=1mQ4KECpGj8",
     "tiktok": "publicado",
     "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7720680770498465045"
+   },
+   {
+    "archivo": "reels/personal/2026-12-18_02_adornos_sandalias_china.mp4",
+    "origen": "carpeta China (Drive): VID-20250509-WA0049 (8, 16, 40, 52, 76 s x 3.4 s, adornos cruzados, perlas y cuentas para sandalias)",
+    "fecha": "2026-12-18",
+    "tipo": "Auto",
+    "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+    "texto": "Adornos para sandalias, en China / Cruzados, perlas y cuentas / ¿Cuál elegirías?",
+    "permalink_instagram": "https://www.instagram.com/reel/DhG0gLih-aS/",
+    "permalink_youtube": "https://www.youtube.com/watch?v=9JWb7u5TVDo",
+    "tiktok": "publicado",
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7720773586188864789"
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -26971,6 +26983,36 @@
     "desde": 68,
     "hasta": 71.4,
     "fecha": "2026-12-18"
+   },
+   {
+    "archivo": "VID-20250509-WA0049.mp4",
+    "desde": 8,
+    "hasta": 11.4,
+    "fecha": "2026-12-18"
+   },
+   {
+    "archivo": "VID-20250509-WA0049.mp4",
+    "desde": 16,
+    "hasta": 19.4,
+    "fecha": "2026-12-18"
+   },
+   {
+    "archivo": "VID-20250509-WA0049.mp4",
+    "desde": 40,
+    "hasta": 43.4,
+    "fecha": "2026-12-18"
+   },
+   {
+    "archivo": "VID-20250509-WA0049.mp4",
+    "desde": 52,
+    "hasta": 55.4,
+    "fecha": "2026-12-18"
+   },
+   {
+    "archivo": "VID-20250509-WA0049.mp4",
+    "desde": 76,
+    "hasta": 79.4,
+    "fecha": "2026-12-18"
    }
   ],
   "guiones_martin": [
@@ -27042,6 +27084,11 @@
    {
     "fecha": "2026-12-17",
     "idea": "El control final: qué reviso en un zapato terminado antes de que salga de la fábrica. Plano continuo con un par en mano, texto de lugar los primeros 3 s, cierre con pregunta",
+    "estado": "entregado a Martín para grabar"
+   },
+   {
+    "fecha": "2026-12-18",
+    "idea": "La escala en Dubai antes de llegar a China: plano continuo, qué fue lo primero que viste al bajar del avión y qué te quedó del desierto; texto de lugar los primeros 3 s; cierre con pregunta",
     "estado": "entregado a Martín para grabar"
    }
   ]
@@ -27349,6 +27396,12 @@
    "pilar": "viajes e importación",
    "estado": "NO publicado: falta anécdota/dato real de Martín",
    "falta": "Una escena real de China (por ejemplo el laboratorio de pruebas de zapatos del clip VID-20250507-WA0040): qué hacía Martín ahí, qué decidió o aprendió. Sin eso el carrusel queda descriptivo."
+  },
+  {
+   "fecha": "2026-12-18",
+   "pilar": "negocio",
+   "estado": "NO publicado: falta anécdota/dato real de Martín",
+   "falta": "Una escena real de negocio (venta mayorista, en vivo o local vs online): qué pasó, qué decidió, qué aprendió, más fotos/video de esa escena. Pendiente desde 04/12 (ya se saltearon 11/12, 14/12 y 16/12)."
   }
  ]
 }
