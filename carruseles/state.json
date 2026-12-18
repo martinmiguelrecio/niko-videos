@@ -2640,8 +2640,26 @@
      "hora": "20:46"
     }
    },
-   "evaluado": false,
-   "hecho_por": "tarea nocturna 13/12 (AR)"
+   "evaluado": true,
+   "hecho_por": "tarea nocturna 13/12 (AR)",
+   "resultado": {
+    "evaluado_el": "2026-12-17",
+    "ig": {
+     "alcance": 454,
+     "vistas": 865,
+     "interacciones": 16,
+     "likes": 12,
+     "comentarios": 0,
+     "guardados": 4,
+     "compartidos": null,
+     "follows": 0
+    },
+    "vs_mediana": "alcance 0.89x mediana VL 01-13/12 (508; rango 202-1820). Agencia VL 14-16/12: 291-1074.",
+    "clase": "NORMAL",
+    "observacion": "Voto 1-2-3-4 con cuenta regresiva: 0 comentarios otra vez, pero 4 guardados (más que los votos 13/12: 0). Alcance cerca de la mediana. Compartidos no los da Metricool.",
+    "hipotesis": "La cuenta regresiva + 4 looks útiles sostuvo alcance y guardados; el pedido de voto no genera comentarios en VL.",
+    "recomendacion": "VL: confirmar abandono de votos; mantener guías útiles con lista de opciones y CTA guardar/compartir."
+   }
   },
   {
    "fecha_publicacion": "2026-12-15",
@@ -2886,6 +2904,71 @@
    },
    "evaluado": false,
    "hecho_por": "rutina carruseles 16/12 noche"
+  },
+  {
+   "fecha_publicacion": "2026-12-18",
+   "hora": "20:45",
+   "marca": "vialola",
+   "formato": "GUÍA SEGÚN EL LARGO (formato nuevo en VL, guardable): '¿QUÉ SANDALIA VA CON TU LOOK DEL 24? depende del largo'. Portada foto a sangre (vestido largo + taco ancho plateado en jardín) con caja rosa arriba-izquierda → pausa rosa 'Mirá dónde termina tu ropa. Ahí empieza la sandalia.' + 4 miniaturas → 1 VESTIDO LARGO taco ancho → 2 MINI que se luzca → VIDEO 3 PANTALÓN ANCHO base alta → 4 SHORT Y REMERA taco alto → machete negro GUARDALO + 4 miniaturas + envío gratis. Bandas negro/rosa + foto contain. Mixto (1 video). Sin precio. 7 slides.",
+   "tendencia": "Cuenta regresiva al 24 (faltan 6 días). Guías útiles con GUARDALO son las que más rinden en VL; votos sin comentarios.",
+   "gancho": "¿QUÉ SANDALIA VA CON TU LOOK DEL 24? · Depende del largo » / GUARDALO para elegir la del 24",
+   "portadas_puntuadas": [
+    {
+     "texto": "¿Qué sandalia va con tu look del 24? Depende del largo",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 4,
+     "credibilidad": 5,
+     "relevancia": 5,
+     "total": 23,
+     "elegida": true
+    },
+    {
+     "texto": "Mirá el largo de tu vestido antes de elegir la sandalia",
+     "total": 22
+    },
+    {
+     "texto": "Vestido largo, mini o pantalón: la sandalia cambia",
+     "total": 22
+    },
+    {
+     "texto": "Tu vestido del 24 ya eligió tu sandalia",
+     "total": 20
+    },
+    {
+     "texto": "POV: tenés el vestido y te falta la sandalia",
+     "total": 20
+    }
+   ],
+   "variable_testeada": "PORTADA: pregunta directa en caja de color sobre foto a sangre (vs portadas con banda/afirmación 12/12, 16/12, 17/12). CTA vuelve a GUARDALO para no mezclar con la prueba de compartir del 17/12. Métrica: alcance + guardados.",
+   "fotos": [
+    "Candela dic #118 1Y4EpouQJV4Acg0vwYh4ATXXC6hqasbP2 (portada)",
+    "Candela dic #115 1k7PJgtpRTWozwZKGY2mPrcpsAgT_v7kw (miniatura largo)",
+    "Candela dic #120 1TUUPSavVjvyCEFMk1EyB7v4vq_q7VJ46 (slide 3 largo)",
+    "Candela dic #107 1QMENk1pGoU74HILl9QD44bp3n1T99EPt (slide 4 mini + miniatura)",
+    "Candela dic #83 1jg-Pm37A5ExbNZ2WglklsUMTU3xmaVVU (miniatura pantalón)",
+    "Candela dic #85 17ouI6s_wAMznCnT1MVZSZvml_cE_KUFi (slide 5 sólo FB/TT)",
+    "Candela dic #37 18RgWwBA7zlGjVLedGobdgHjUb_78hs75 (slide 6 short + miniatura)"
+   ],
+   "videos": [
+    "Candela dic IMG_02xx lista#9 1FdVR-sPCbc9IR0gqYwWAeER_5htOq1Du (0-6s, pantalón claro + base alta blanca con tachas, slide 5 IG, contain sobre desenfocado bajo banda)"
+   ],
+   "promo": "Beneficios permanentes (envío gratis desde $100.000, DM, link en bio). WebFetch vialola.com.ar sin permiso esta corrida.",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-18/vialola/",
+   "metricool": {
+    "ig": {
+     "id": 473804354,
+     "uuid": "6513312915168512618",
+     "hora": "20:45"
+    },
+    "fb_tt": {
+     "id": 473804369,
+     "uuid": "-8665894684911251648",
+     "hora": "20:46"
+    }
+   },
+   "evaluado": false,
+   "hecho_por": "rutina carruseles 17/12 noche"
   }
  ],
  "instrucciones_martin": [
