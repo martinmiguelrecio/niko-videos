@@ -1,0 +1,1 @@
+tramos de VID-20250509-WA0049.mp4: 8,16,40,52,76 (3.4 s c/u); ffmpeg -ss -t, crop=1072:1920,scale=1080:1920,eq=saturation=1.05,fps=30, fades 0.1, concat, drawtext LiberationSans-Bold (Adornos para sandalias, en China / Cruzados, perlas y cuentas / ¿Cuál elegirías?), loudnorm I=-14:TP=-1.5, libx264 crf20 veryfast yuv420p, aac 48k 128k, +faststart
