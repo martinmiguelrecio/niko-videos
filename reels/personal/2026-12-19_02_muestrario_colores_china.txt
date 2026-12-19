@@ -1,0 +1,2 @@
+tramos de VID-20250509-WA0115.mp4: 48,60,16,72,28 (3.4 s c/u); script: ver comandos abajo
+ffmpeg -ss/-t 3.4 -i WA0115 (x5); crop=1072:1920,scale=1080:1920,eq=saturation=1.05,fps=30, fades 0.1, concat, drawtext LiberationSans-Bold (Muestrario de materiales, en China / Negro, azul, kaki y gris / ¿Cuál elegirías?), loudnorm I=-14:TP=-1.5, libx264 crf20 veryfast yuv420p, aac 48k 128k, +faststart
