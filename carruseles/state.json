@@ -2816,8 +2816,25 @@
      "hora": "20:46"
     }
    },
-   "evaluado": false,
-   "hecho_por": "tarea nocturna 15/12 (AR)"
+   "evaluado": true,
+   "hecho_por": "tarea nocturna 15/12 (AR)",
+   "resultado": {
+    "evaluado_el": "2026-12-19",
+    "ig": {
+     "alcance": 295,
+     "vistas": 545,
+     "interacciones": 9,
+     "comentarios": 0,
+     "guardados": 2,
+     "compartidos": null,
+     "follows": 0
+    },
+    "vs_mediana": "alcance 0.58x mediana VL nuestra 12-17/12 (~500; rango 295-1714). Agencia VL 16/12: 344 y 1034.",
+    "clase": "FLOJO",
+    "observacion": "Misma estructura que la regla de lentejuelas del 12/12 (1714) pero rindió 295, el más bajo de la semana. 2 guardados, 0 comentarios.",
+    "hipotesis": "La portada (de espaldas, naranja) y el tema del 31 con 15 días de anticipación pesaron más que el formato; la de lentejuelas tenía el brillo/la prenda como gancho visual. No se puede concluir con 1 caso.",
+    "recomendacion": "Portadas con cara + sandalia visibles y tema del 24 (lo más cercano). Dejar 'el 31' para después del 25. Metricool no da no seguidores ni visitas al perfil por post; compartidos sin dato."
+   }
   },
   {
    "fecha_publicacion": "2026-12-17",
@@ -3124,6 +3141,71 @@
    },
    "evaluado": false,
    "hecho_por": "rutina carruseles 18/12 noche"
+  },
+  {
+   "fecha_publicacion": "2026-12-20",
+   "hora": "20:45",
+   "marca": "vialola",
+   "formato": "GUÍA 'SIN TACO' (3 opciones, guardable): portada banda negra '¿EL 24 SIN TACO? Estas 3 igual son de fiesta' + foto 108 (slide con strass) → pausa rosa 'Taco no. Fiesta sí.' + 3 miniaturas → VIDEO 1 CON BRILLO 'Base plana, brillo de fiesta' → 2 CON TACHAS (slide cruzada negra) → 3 CON PLATAFORMA (nude con hebillas) 'suma altura y no se clava en el pasto' → cierre negro GUARDALO + 3 miniaturas + envío gratis. Mixto (1 video). Sin precio. 6 slides.",
+   "tendencia": "Faltan 4 días para el 24; ángulo comodidad (fiesta sin taco) en vez de look. Búsqueda del día: clima de Nochebuena es tema recurrente en San Juan (calor), no se usó dato en slides.",
+   "gancho": "¿EL 24 SIN TACO? · Estas 3 igual son de fiesta » / GUARDALO para elegir la del 24",
+   "portadas_puntuadas": [
+    {
+     "texto": "¿El 24 sin taco? Estas 3 igual son de fiesta",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 4,
+     "credibilidad": 5,
+     "relevancia": 5,
+     "total": 23,
+     "elegida": true
+    },
+    {
+     "texto": "POV: es 24, hace calor y no querés taco",
+     "total": 21
+    },
+    {
+     "texto": "Fiesta sin taco: 3 sandalias para toda la noche",
+     "total": 20
+    },
+    {
+     "texto": "Si no aguantás el taco, el 24 no es excusa (provocadora)",
+     "total": 19
+    },
+    {
+     "texto": "Las sandalias bajas también son de fiesta (sobria)",
+     "total": 18
+    }
+   ],
+   "variable_testeada": "TEMA/ÁNGULO: comodidad ('sin taco') vs looks/reglas de prenda. Diseño de bandas, CTA GUARDALO y largo (6) iguales. Métrica: alcance + guardados.",
+   "fotos": [
+    "Candela dic #108 1s6OJ_Me-OgmpEY8ALCN8wxXXZDiD0CBZ (portada)",
+    "Candela dic #110 1BYkWoe23jPC7zLv1uNqZKUgt9v7clj1- (miniaturas/inset)",
+    "Candela dic #55 1ofNXEaGioDqkVV4MLHOURtg2T2U-kVLb (miniaturas/inset)",
+    "Candela dic #45 1oZ-RYVqohFShzT8_-8rb23hIiCf3ZSLn (miniaturas/inset)",
+    "Candela dic #109 1-dmp78nksm1pr0uBBP8lSterqgqnWoTc (slide 3 sólo FB/TT)",
+    "Candela dic #48 1dRMTa0k_yWNzPhPB7dbsgextdPYW9FW_ (slide 4)",
+    "Candela dic #47 17oKco3Pmmf_sHPCDANnS6gA9GZOeX4AP (slide 5)"
+   ],
+   "videos": [
+    "Candela dic IMG_0275.MOV lista#13 184FImwkVBvFPZh4Xl03ycHOEMIqPJD7M (0-7s, slide con strass + look brillante, slide 3 IG)"
+   ],
+   "promo": "Beneficios permanentes (envío gratis desde $100.000, DM, link en bio). WebFetch vialola.com.ar sin permiso.",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-20/vialola/",
+   "metricool": {
+    "ig": {
+     "id": 476528302,
+     "uuid": "1873011118347012617",
+     "hora": "20:45"
+    },
+    "fb_tt": {
+     "id": 476528320,
+     "uuid": "-1661521136731862920",
+     "hora": "20:46"
+    }
+   },
+   "evaluado": false,
+   "hecho_por": "rutina carruseles 19/12 noche"
   }
  ],
  "instrucciones_martin": [
