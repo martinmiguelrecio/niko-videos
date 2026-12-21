@@ -1,0 +1,16 @@
+set -e
+cd /home/claude/niko-videos
+S=/home/claude/work/personal_src/WA0043.mp4   # VID-20250507-WA0043.mp4 (China, Drive)
+F=/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf
+OUT=reels/personal/2026-12-21_01_maquina_flexion_zapato_china.mp4
+IN=""; VF=""; AF=""; i=0
+for t in 1 6 11 16 21; do
+  IN="$IN -ss $t -t 3.4 -i $S"
+  VF="$VF[$i:v]crop=1072:1920,scale=1080:1920,eq=saturation=1.05,fps=30,setsar=1,fade=t=in:d=0.1,fade=t=out:st=3.3:d=0.1[v$i];"
+  AF="$AF[$i:a]aresample=48000,afade=t=in:d=0.1,afade=t=out:st=3.3:d=0.1[a$i];"
+  i=$((i+1))
+done
+DT1="drawtext=fontfile=$F:text='Una máquina flexiona un zapato, en China':fontsize=44:fontcolor=white:borderw=4:bordercolor=black@0.8:x=(w-text_w)/2:y=200:enable='between(t,0,13)'"
+DT2="drawtext=fontfile=$F:text='Una y otra vez, sin parar':fontsize=44:fontcolor=white:borderw=4:bordercolor=black@0.8:x=(w-text_w)/2:y=275:enable='between(t,0,13)'"
+DT3="drawtext=fontfile=$F:text='¿Ya viste una así?':fontsize=64:fontcolor=white:borderw=5:bordercolor=black@0.8:x=(w-text_w)/2:y=1330:enable='between(t,13.2,17)'"
+ffmpeg -v error -y -threads 2 $IN -filter_complex "${VF}${AF}[v0][a0][v1][a1][v2][a2][v3][a3][v4][a4]concat=n=5:v=1:a=1[v][a];[v]${DT1},${DT2},${DT3}[vo];[a]loudnorm=I=-14:TP=-1.5:LRA=11[ao]" -map "[vo]" -map "[ao]" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -ar 48000 -b:a 128k -movflags +faststart $OUT
