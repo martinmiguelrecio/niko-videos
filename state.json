@@ -27501,6 +27501,18 @@
     "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7721887569646046482",
     "permalink_youtube": "https://www.youtube.com/watch?v=8iX0Xi91a_8",
     "nota": "publicado vía vidiq_social_post_draft_create (no existe vidiq_instagram_publish_reel en esta sesión) con trialParams SS_PERFORMANCE"
+   },
+   {
+    "archivo": "reels/personal/2026-12-22_01_acomodando_piezas_cuero_china.mp4",
+    "origen": "carpeta China (Drive): VID-20250507-WA0048 (1, 7, 13, 25, 33 s x 3.4 s, operaria acomodando piezas de cuero y pila de piezas cortadas)",
+    "fecha": "2026-12-22",
+    "tipo": "Auto",
+    "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+    "texto": "Acomodando piezas de cuero, en China / Una por una, a mano / ¿Ya viste una así?",
+    "permalink_instagram": "https://www.instagram.com/reel/DhQfTRCIVXe/",
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7722167017884781845",
+    "permalink_youtube": "https://www.youtube.com/watch?v=tatEcuVPrjE",
+    "nota": "publicado vía vidiq_social_post_draft_create con trialParams SS_PERFORMANCE"
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -29397,6 +29409,36 @@
     "desde": 69,
     "hasta": 72.4,
     "fecha": "2026-12-21"
+   },
+   {
+    "archivo": "VID-20250507-WA0048.mp4",
+    "desde": 1,
+    "hasta": 4.4,
+    "fecha": "2026-12-22"
+   },
+   {
+    "archivo": "VID-20250507-WA0048.mp4",
+    "desde": 7,
+    "hasta": 10.4,
+    "fecha": "2026-12-22"
+   },
+   {
+    "archivo": "VID-20250507-WA0048.mp4",
+    "desde": 13,
+    "hasta": 16.4,
+    "fecha": "2026-12-22"
+   },
+   {
+    "archivo": "VID-20250507-WA0048.mp4",
+    "desde": 25,
+    "hasta": 28.4,
+    "fecha": "2026-12-22"
+   },
+   {
+    "archivo": "VID-20250507-WA0048.mp4",
+    "desde": 33,
+    "hasta": 36.4,
+    "fecha": "2026-12-22"
    }
   ],
   "guiones_martin": [
