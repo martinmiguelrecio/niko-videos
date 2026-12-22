@@ -3,7 +3,7 @@
   "fecha": "2026-12-20",
   "nota": "Outliers 16-20/12 (vidIQ AR, es): @bypackcalzados ojotas de goma en el local 249K (5.3x); @brukintendencia 'PLATAFORMAS QUE TE SALVAN' 84K (5x); @heriaheels 'busqué regalos de Navidad y sólo encontré regalos para mí' 278K (humor/POV con producto); TikTok @iamlesliecavazos 'combinaciones para Navidad sin caer en rojo y negro' 181K (187x); @delfimorosolyy looks navideños Zara 100K (10.7x); casamiento Tini/De Paul (looks de Pampita) explotando 285K. Ganga 20/12: vuelta de la web con fecha y hora ('HOY 20 HORAS') 141-224K y hasta 197 com. Sarkany sigue flojo (148-204 en reels de Santa).",
   "que_hacer": "VL: POV con humor + producto (regalos para mí) y CTA de COMPARTIR ('mandáselo a quien te tiene que regalar algo'). Niko: guía de combinaciones 'sin rojo ni negro' con CTA número. Después del 25: ángulo Año Nuevo/enero. Sigue pendiente video del local con producto/precio (lo que más explota: Bypack, Hilltop).",
-  "datos_nuestros": "VL IG nuestros: 10/12 269, 11/12 377, 12/12 1737, 13/12 316, 14/12 539, 15/12 550, 16/12 342, 17/12 601, 18/12 170 (2 días), 19/12 167 (1 día). Agencia VL 14-19/12: 327-2138 (producto único con @desdeelalmasj rinde 1100-2138). Niko nuestros: 11/12 1351, 13/12 2071, 15/12 925, 17/12 1967, 19/12 685 (1 día). Agencia Niko 14-19/12: 909-3028.",
+  "datos_nuestros": "VL IG nuestros: 10/12 269, 11/12 377, 12/12 1737, 13/12 316, 14/12 539, 15/12 550, 16/12 342, 17/12 601, 18/12 170 (2 días), 19/12 167 (1 día). Agencia VL 14-19/12: 327-2138 (producto único con @desdeelalmasj rinde 1100-2138). Niko nuestros: 11/12 1351, 13/12 2071, 15/12 925, 17/12 1967, 19/12 685 (1 día). Agencia Niko 14-19/12: 909-3028. | 21/12: VL 18/12 final 258 (FLOJO), 19/12 512, 20/12 454 (1 día).",
   "anterior": {
    "fecha": "2026-12-18",
    "nota": "Outliers 14-18/12 (vidIQ AR, es): @hilltop_ba skit 'dónde lo compraste y cuánto salió' 352K (10.6x); @brukintendencia 'PLATAFORMAS QUE TE SALVAN' 84K (5x); @bypackcalzados ojotas de goma en el local 118K; @mundourbanoremates dueña con precios 141K; TikTok 'colores en tendencia Navidad 2026' 161K (6x), 'ideas de looks para Navidad' 985K. Ganga 18/12: 7 reels en un día ('¿azul o blanco?', '¿mesa A o B?', vuelta de la web con 18 cuotas) 32-112K y 41-86 com cada uno: voto A/B + lanzamiento con fecha. Sarkany: 'Querido Santa' sigue flojo (148-198); 'item más importante del look' 32K.",
@@ -3053,8 +3053,25 @@
      "hora": "20:46"
     }
    },
-   "evaluado": false,
-   "hecho_por": "rutina carruseles 17/12 noche"
+   "evaluado": true,
+   "hecho_por": "rutina carruseles 17/12 noche",
+   "resultado": {
+    "evaluado_el": "2026-12-21",
+    "ig": {
+     "alcance": 258,
+     "vistas": 523,
+     "interacciones": 9,
+     "comentarios": 0,
+     "guardados": 1,
+     "compartidos": 1,
+     "follows": 0
+    },
+    "vs_mediana": "alcance 0.57x mediana VL nuestra 10-20/12 (454; rango 258-1737). Agencia VL 18/12: 2892 (con @desdeelalmasj) y 422.",
+    "clase": "FLOJO",
+    "observacion": "Peor alcance de nuestros VL de diciembre; 1 guardado, 1 compartido, 0 comentarios. La portada pregunta en caja rosa sobre foto a sangre no mejoró vs bandas.",
+    "hipotesis": "La pregunta '¿qué sandalia va con tu look?' es genérica (otra guía de 4 casos tras 15/12 y 17/12): cansancio de formato guía-por-casos.",
+    "recomendacion": "No repetir guía de 4 casos por un tiempo; volver a formatos con mayor alcance (checklist/preguntas 06/12, reglas 07/12 y 12/12). Metricool no da no seguidores ni visitas al perfil."
+   }
   },
   {
    "fecha_publicacion": "2026-12-19",
@@ -3357,6 +3374,72 @@
    },
    "evaluado": false,
    "hecho_por": "rutina carruseles 20/12 noche"
+  },
+  {
+   "fecha_publicacion": "2026-12-22",
+   "hora": "20:45",
+   "marca": "vialola",
+   "formato": "CHECKLIST PRE-ESTRENO (formato nuevo en VL, emparentado con '4 preguntas' del 06/12, el ganador): '¿ESTRENÁS SANDALIA EL 24? Hacele estas 4 pruebas antes'. Portada banda negra + foto contain (slide negra, arbolito) → pausa rosa 'Una sandalia nueva se prueba antes. No esa noche.' + 4 miniaturas → PRUEBA 1 una hora en casa → VIDEO PRUEBA 2 caminala en ese piso (pasto) → PRUEBA 3 sentate y cruzá las piernas → PRUEBA 4 foto de cuerpo entero → cierre negro GUARDALO 'hacé las 4 pruebas el 23' + envío gratis. Mixto (1 video). Sin precio. 7 slides.",
+   "tendencia": "Cuenta regresiva al 24 (Ganga: fecha concreta); utilidad guardable.",
+   "gancho": "¿ESTRENÁS SANDALIA EL 24? · Hacele estas 4 pruebas antes » / GUARDALO y hacé las 4 pruebas el 23",
+   "portadas_puntuadas": [
+    {
+     "texto": "¿Estrenás sandalia el 24? Hacele estas 4 pruebas antes",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 4,
+     "credibilidad": 5,
+     "relevancia": 5,
+     "total": 23,
+     "elegida": true
+    },
+    {
+     "texto": "Antes del 24, hacele estas pruebas a tu sandalia",
+     "total": 22
+    },
+    {
+     "texto": "La sandalia del 24 se prueba hoy, no esa noche (provocadora)",
+     "total": 21
+    },
+    {
+     "texto": "4 pruebas para que la sandalia no te arruine el 24",
+     "total": 21
+    },
+    {
+     "texto": "Cómo preparar tu sandalia para Navidad (sobria)",
+     "total": 18
+    }
+   ],
+   "variable_testeada": "FORMATO: checklist de acción (pruebas) vs guías por casos (15/12, 18/12) y POV (21/12). CTA vuelve a GUARDALO. Métrica: alcance + guardados.",
+   "fotos": [
+    "Candela dic #51 1TsSv00FRzGi_7ua9lIeNecQifal5j2Zh (portada)",
+    "Candela dic #53 1YsepdrS-b_7Zl2pb07-6a2Ji-ZPi7iYB",
+    "Candela dic #111 1kBhI6tE4W8idGzz6CHb8qcBrm70NkblG (slide 4 sólo FB/TT)",
+    "Candela dic #34 1dJ8xl2pUXnZyJzAzPEUt_OrBMWt7escA",
+    "Candela dic #74 1iBexQ3NGViFxxrpcd91QF8RixbP6jsmY"
+   ],
+   "videos": [
+    "Candela dic IMG_0274.MOV lista#11 1uTcfWMGQirYZGwhnn4WQt4JXyUydXavt (1-8s, print + sandalia marrón con hebillas en pasto, slide 4 IG; frames 2s/6s como miniatura)"
+   ],
+   "fotos_sin_video": null,
+   "promo": "Beneficios permanentes (envío gratis desde $100.000, DM, link en bio). WebFetch vialola.com.ar sin permiso.",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-22/vialola/",
+   "metricool": {
+    "ig": {
+     "id": 479644715,
+     "uuid": "-759837159543127159",
+     "hora": "20:45"
+    },
+    "fb_tt": {
+     "id": 479644744,
+     "uuid": "-8622438989960884694",
+     "hora": "20:46"
+    }
+   },
+   "collaborators": null,
+   "evaluado": false,
+   "resultado": null,
+   "hecho_por": "rutina carruseles 21/12 noche"
   }
  ],
  "instrucciones_martin": [
