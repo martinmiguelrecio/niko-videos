@@ -3289,8 +3289,25 @@
      "hora": "20:46"
     }
    },
-   "evaluado": false,
-   "hecho_por": "rutina carruseles 19/12 noche"
+   "evaluado": true,
+   "hecho_por": "rutina carruseles 19/12 noche",
+   "resultado": {
+    "evaluado_el": "2026-12-23",
+    "ig": {
+     "alcance": 1112,
+     "vistas": 1946,
+     "interacciones": 18,
+     "comentarios": 0,
+     "guardados": 1,
+     "compartidos": 1,
+     "follows": 1
+    },
+    "vs_mediana": "alcance 1.72x mediana VL nuestra 12-19/12 (645; rango 321-1820). Agencia VL 18-22/12: 185-3386 (producto único con @desdeelalmasj 1207-3386; Navidad genéricos 185-489).",
+    "clase": "NORMAL (alto)",
+    "observacion": "Segundo mejor alcance de nuestros VL de diciembre (tras lentejuelas 12/12 1820). 1 guardado, 1 compartido, 1 follow, 0 comentarios con GUARDALO.",
+    "hipotesis": "El ángulo comodidad (sin taco) amplía la audiencia más que las guías de looks; los guardados siguen bajos con cualquier CTA. Un solo caso.",
+    "recomendacion": "Volver al ángulo comodidad/uso real (pileta, quinta, día después) en enero. Metricool no da no seguidores ni visitas al perfil; compartidos sí (1)."
+   }
   },
   {
    "fecha_publicacion": "2026-12-21",
@@ -3591,6 +3608,70 @@
    "evaluado": false,
    "resultado": null,
    "hecho_por": "rutina carruseles 22/12 noche"
+  },
+  {
+   "fecha_publicacion": "2026-12-24",
+   "hora": "20:45",
+   "marca": "vialola",
+   "formato": "POV + PLAN (día después): 'POV: es 25, hay pileta y sobró vitel toné · Tu sandalia para el día después'. Portada banda negra + foto 93 (reposera, marrón 2 hebillas) contain sobre fondo desenfocado → pausa rosa 'El 24 se luce. El 25 se descansa.' + 3 miniaturas → VIDEO 1 PILETA plataforma negra con hebillas (lista#8) → 2 QUINTA marrón dos hebillas a sangre con caja rosa (foto 94) → VIDEO 3 SIESTA nude con tachas (lista#4) → cierre negro MANDÁSELO al grupo de la familia + 3 miniaturas + ¡Feliz Navidad! + envío gratis. Mixto (2 videos). Sin precio. 6 slides.",
+   "tendencia": "Recomendación control 22/12: después del 24, ángulo pileta/enero; 'sin taco' 20/12 (comodidad) 1.72x mediana; POV Ganga/@aprildevitta.",
+   "gancho": "POV: es 25, hay pileta y sobró vitel toné · Tu sandalia para el día después » / MANDÁSELO al grupo de la familia antes de ir a la pileta",
+   "portadas_puntuadas": [
+    {
+     "texto": "POV: es 25, hay pileta y sobró vitel toné",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "relevancia": 5,
+     "total": 24,
+     "elegida": true
+    },
+    {
+     "texto": "El 24 se luce, el 25 se descansa: tu sandalia también",
+     "total": 22
+    },
+    {
+     "texto": "¿Qué sandalia va el 25 a la quinta?",
+     "total": 21
+    },
+    {
+     "texto": "3 sandalias para el 25 de pileta (sobria)",
+     "total": 19
+    },
+    {
+     "texto": "El 25 no se usa la sandalia del 24 (provocadora)",
+     "total": 21
+    }
+   ],
+   "variable_testeada": "TEMA: día después/pileta (casual) vs fiesta, con el mismo formato POV + CTA compartir del 21/12 (367 a 2 días). Métrica: alcance y compartidos vs 21/12.",
+   "fotos": [
+    "Candela dic #93 1mnHC_GfaWPVVHmnZJHeqi8aCypMB0jB_ (portada)",
+    "Candela dic #94 1o8E9CiNW1GachcdqlthsboCjMjS-ERxs (slide 4 + miniaturas)",
+    "Candela dic #72 1eB2aVwJeUkro-NSEcy8FzU-6eaDgRaPs (slide 3 versión FB/TT + miniaturas)",
+    "frame 5s de lista#4 (slide 5 versión FB/TT + miniaturas)"
+   ],
+   "videos": [
+    "Candela dic IMG_0270.MOV lista#8 15wwflqPQsovuoFqKVuq466EGvZIJY1Bk 4.6-11.0s (slide 3)",
+    "Candela dic IMG_0266.MOV lista#4 1qX1cFGVyXuyiIOIIkVJYid2giy-1xlEI 0-6.5s (slide 5)"
+   ],
+   "promo": "Beneficios permanentes (envío gratis desde $100.000, DM, link en bio).",
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-24/vialola/",
+   "metricool": {
+    "ig": {
+     "id": 483508739,
+     "uuid": "8045858146181792160",
+     "hora": "20:45"
+    },
+    "fb_tt": {
+     "id": 483508767,
+     "uuid": "-6650707977451255212",
+     "hora": "20:46"
+    }
+   },
+   "evaluado": false,
+   "resultado": null,
+   "hecho_por": "rutina carruseles 23/12 noche"
   }
  ],
  "instrucciones_martin": [
@@ -3637,8 +3718,8 @@
   }
  },
  "material_restante": {
-  "fecha": "2026-12-22",
-  "candela_dic_sin_usar": "JPG #25 (dorada trenzada taco ancho); videos lista#4 (vestido crochet blanco + nude con tachas) y lista#8 (jardín, negra con tachas y hebillas). El resto ya usado.",
-  "nota": "Quedan sesiones viejas (Candela primavera, Valentina, Luz, Lali) usadas antes del 09/12: sirven para portadas (+14 días) pero ya muy vistas. Pedir sesión nueva."
+  "fecha": "2026-12-23",
+  "candela_dic_sin_usar": "JPG #25 (dorada trenzada taco ancho). Videos lista#4 y lista#8 usados el 24/12. Todo lo demás de Candela dic ya usado.",
+  "nota": "Quedan sesiones viejas (Candela primavera, Valentina, Luz, Lali) y Candela dic para interiores/portadas a +14 días, ya muy vistas. Carpeta FRANCISCO (15/12) en NIKO - PARA EDITAR está vacía. Pedir sesión nueva (pileta/enero, zapatillas, video en el local con producto)."
  }
 }
