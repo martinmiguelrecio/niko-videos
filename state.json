@@ -27715,6 +27715,18 @@
     "permalink_instagram": "https://www.instagram.com/reel/DhVpGotCPdS/",
     "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7722909684121750805",
     "permalink_youtube": "https://www.youtube.com/watch?v=GQ2fLYXk1P8"
+   },
+   {
+    "archivo": "reels/personal/2026-12-24_02_show_noche_desierto_dubai.mp4",
+    "origen": "carpeta Dubai (Drive): video_20250428_193759 (0.5, 8, 10.5, 22, 28, 34 s x 3 s; show de baile giratorio de noche en un campamento del desierto)",
+    "fecha": "2026-12-24",
+    "tipo": "Auto",
+    "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+    "texto": "Una noche en el desierto de Dubai / Gira y gira, sin parar / Un show en vivo, de cerca / ¿Te quedarías a verlo?",
+    "efectos": "6 planos de 3 s, zooms de énfasis, 3 títulos animados (gancho, dato, cierre) delante (sin herramienta de recorte instalada), color moderado, audio original, fundidos cortos, loudnorm",
+    "permalink_instagram": "https://www.instagram.com/reel/DhWR5ZttLY6/",
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723001678005423368",
+    "permalink_youtube": "https://www.youtube.com/watch?v=oRImZ32KAnU"
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -30370,6 +30382,42 @@
     "desde": 30,
     "hasta": 33,
     "fecha": "2026-12-24"
+   },
+   {
+    "archivo": "video_20250428_193759.mp4",
+    "desde": 0.5,
+    "hasta": 3.5,
+    "fecha": "2026-12-24"
+   },
+   {
+    "archivo": "video_20250428_193759.mp4",
+    "desde": 8,
+    "hasta": 11,
+    "fecha": "2026-12-24"
+   },
+   {
+    "archivo": "video_20250428_193759.mp4",
+    "desde": 10.5,
+    "hasta": 13.5,
+    "fecha": "2026-12-24"
+   },
+   {
+    "archivo": "video_20250428_193759.mp4",
+    "desde": 22,
+    "hasta": 25,
+    "fecha": "2026-12-24"
+   },
+   {
+    "archivo": "video_20250428_193759.mp4",
+    "desde": 28,
+    "hasta": 31,
+    "fecha": "2026-12-24"
+   },
+   {
+    "archivo": "video_20250428_193759.mp4",
+    "desde": 34,
+    "hasta": 37,
+    "fecha": "2026-12-24"
    }
   ],
   "guiones_martin": [
@@ -30471,6 +30519,11 @@
    {
     "fecha": "2026-12-23",
     "idea": "Qué me llevo de un showroom de zapatillas infantiles: plano continuo con un par en mano (el del reel de hoy), qué mirás (suela, cierre, etiqueta/ficha) y qué idea te traés para acá; texto de lugar los primeros 3 s; cierre con pregunta",
+    "estado": "entregado a Martín para grabar"
+   },
+   {
+    "fecha": "2026-12-24",
+    "idea": "Lo que una foto no muestra de un zapato: plano continuo con un par en mano, mostrás lo que quien compra online no puede tocar (cómo flexiona la suela, el forro, las costuras) y cómo lo resolvés en la tienda online; texto de lugar los primeros 3 s; cierre con pregunta",
     "estado": "entregado a Martín para grabar"
    }
   ]
