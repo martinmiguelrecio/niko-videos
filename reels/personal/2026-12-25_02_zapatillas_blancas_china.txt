@@ -1,0 +1,23 @@
+PLAN 2026-12-25_02 - zapatillas blancas, fabrica china (VID-20250507-WA0062, carpeta China)
+Concepto: zapatillas blancas revisadas con guantes, una por una (solo lo visible; sin datos inventados). Cierre con pregunta.
+Planos (3 s c/u, 15 s): 1-4 | 36-39 | 48-51 | 53-56 | 70-73 (segundos del original)
+Titulos (delante, sin recorte de persona: no hay herramienta instalada): gancho 0.2-2.9 "ZAPATILLAS BLANCAS / EN CHINA"; dato 5.6-9.4 "REVISADAS CON GUANTES / UNA POR UNA"; cierre 11.6-14.9 "¿VISTE ALGUNA / ASI DE CERCA?"
+Zooms de enfasis: punch-in lento por plano (0.08-0.16). Color: eq leve. Audio original: highpass + compresor + loudnorm.
+Skills: reels-director, professional-reels-editor, sound-design-mix, subtitles-motion-graphics, cinematic-visual-polish.
+
+ffmpeg -ss/-t por tramo, -filter_complex_script (abajo) -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -ar 48000 -movflags +faststart
+
+[0:v]scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.1*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v0];
+[0:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a0];
+[1:v]scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.14*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v1];
+[1:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a1];
+[2:v]scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.08*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v2];
+[2:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a2];
+[3:v]scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.12*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v3];
+[3:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a3];
+[4:v]scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.16*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v4];
+[4:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a4];
+[v0][v1][v2][v3][v4]concat=n=5:v=1:a=0[vc];
+[a0][a1][a2][a3][a4]concat=n=5:v=0:a=1[ac];
+[vc]eq=contrast=1.05:saturation=1.06,drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='ZAPATILLAS BLANCAS':fontsize=68:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1000+30*(1-min(1\,(t-0.2)/0.3)):alpha='min(1\,(t-0.2)/0.25)*min(1\,(2.9-t)/0.25)':enable='between(t,0.2,2.9)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='EN CHINA':fontsize=68:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1110+30*(1-min(1\,(t-0.2)/0.3)):alpha='min(1\,(t-0.2)/0.25)*min(1\,(2.9-t)/0.25)':enable='between(t,0.2,2.9)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='REVISADAS CON GUANTES':fontsize=68:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1000+30*(1-min(1\,(t-5.6)/0.3)):alpha='min(1\,(t-5.6)/0.25)*min(1\,(9.4-t)/0.25)':enable='between(t,5.6,9.4)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='UNA POR UNA':fontsize=68:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1110+30*(1-min(1\,(t-5.6)/0.3)):alpha='min(1\,(t-5.6)/0.25)*min(1\,(9.4-t)/0.25)':enable='between(t,5.6,9.4)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='¿VISTE ALGUNA':fontsize=68:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1000+30*(1-min(1\,(t-11.6)/0.3)):alpha='min(1\,(t-11.6)/0.25)*min(1\,(14.9-t)/0.25)':enable='between(t,11.6,14.9)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='ASÍ DE CERCA?':fontsize=68:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1110+30*(1-min(1\,(t-11.6)/0.3)):alpha='min(1\,(t-11.6)/0.25)*min(1\,(14.9-t)/0.25)':enable='between(t,11.6,14.9)',fade=t=in:d=0.1,fade=t=out:st=14.8:d=0.2[vo];
+[ac]highpass=f=80,acompressor=threshold=-18dB:ratio=2.5,loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=out:st=14.7:d=0.3[ao]
