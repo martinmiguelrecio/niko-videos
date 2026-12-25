@@ -28595,7 +28595,12 @@
     "fecha": "2026-12-25",
     "tipo": "Auto",
     "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
-    "permalink": null
+    "permalink": "https://www.instagram.com/reel/DhYMtY2SuJH/",
+    "permalinks": {
+     "instagram": "https://www.instagram.com/reel/DhYMtY2SuJH/",
+     "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723278122208038151",
+     "youtube": "https://www.youtube.com/watch?v=El02lP_jo6Y"
+    }
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
