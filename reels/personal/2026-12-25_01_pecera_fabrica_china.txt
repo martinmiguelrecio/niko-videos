@@ -1,0 +1,23 @@
+PLAN 2026-12-25_01 - fabrica china (VID-20250507-WA0059, carpeta China)
+Concepto: la pecera misteriosa de una fabrica en China (sin afirmar para que sirve; pregunta de cierre para comentarios).
+Planos (3 s c/u, 15 s): 0-3 general | 6-9 primer plano | 9-12 general alto | 15-18 operario | 21-24 cierre
+Titulos (delante, sin recorte de persona: no hay herramienta instalada): gancho 0-3 "¿UNA PECERA EN UNA FABRICA?" ; dato 5.5-9.5 "LO GRABE YO EN CHINA" ; cierre 11.5-15 "¿SABES PARA QUE SIRVE?"
+Zooms de enfasis: punch-in lento en cada plano, mas fuerte en el 2 y el 5. Color: eq leve. Audio: original filtrado + loudnorm.
+CTA: comentario. Sin datos inventados.
+
+ffmpeg -ss/-filter_complex_script (ver filter.txt) -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -ar 48000 -movflags +faststart
+
+[0:v]trim=0:3,setpts=PTS-STARTPTS,scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.1*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v0];
+[0:a]atrim=0:3,asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a0];
+[0:v]trim=6:9,setpts=PTS-STARTPTS,scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.16*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v1];
+[0:a]atrim=6:9,asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a1];
+[0:v]trim=9:12,setpts=PTS-STARTPTS,scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.08*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v2];
+[0:a]atrim=9:12,asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a2];
+[0:v]trim=15:18,setpts=PTS-STARTPTS,scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.1*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v3];
+[0:a]atrim=15:18,asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a3];
+[0:v]trim=21:24,setpts=PTS-STARTPTS,scale=1080:-2,crop=1080:1920,fps=30,zoompan=z='1+0.16*on/90':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[v4];
+[0:a]atrim=21:24,asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st=2.95:d=0.05[a4];
+[v0][v1][v2][v3][v4]concat=n=5:v=1:a=0[vc];
+[a0][a1][a2][a3][a4]concat=n=5:v=0:a=1[ac];
+[vc]eq=contrast=1.05:saturation=1.08,drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='¿UNA PECERA':fontsize=84:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1000+30*(1-min(1\,(t-0.2)/0.3)):alpha='min(1\,(t-0.2)/0.25)*min(1\,(2.9-t)/0.25)':enable='between(t,0.2,2.9)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='EN UNA FÁBRICA?':fontsize=84:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1110+30*(1-min(1\,(t-0.2)/0.3)):alpha='min(1\,(t-0.2)/0.25)*min(1\,(2.9-t)/0.25)':enable='between(t,0.2,2.9)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='LO GRABÉ YO':fontsize=84:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1000+30*(1-min(1\,(t-5.6)/0.3)):alpha='min(1\,(t-5.6)/0.25)*min(1\,(9.4-t)/0.25)':enable='between(t,5.6,9.4)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='EN CHINA':fontsize=84:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1110+30*(1-min(1\,(t-5.6)/0.3)):alpha='min(1\,(t-5.6)/0.25)*min(1\,(9.4-t)/0.25)':enable='between(t,5.6,9.4)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='¿SABÉS PARA':fontsize=84:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1000+30*(1-min(1\,(t-11.6)/0.3)):alpha='min(1\,(t-11.6)/0.25)*min(1\,(14.9-t)/0.25)':enable='between(t,11.6,14.9)',drawtext=fontfile='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf':text='QUÉ SIRVE?':fontsize=84:fontcolor=white:borderw=6:bordercolor=black@0.85:x=(w-text_w)/2:y=1110+30*(1-min(1\,(t-11.6)/0.3)):alpha='min(1\,(t-11.6)/0.25)*min(1\,(14.9-t)/0.25)':enable='between(t,11.6,14.9)',fade=t=in:d=0.1,fade=t=out:st=14.8:d=0.2[vo];
+[ac]highpass=f=80,acompressor=threshold=-18dB:ratio=2.5,loudnorm=I=-16:TP=-1.5:LRA=11,afade=t=out:st=14.7:d=0.3[ao]
