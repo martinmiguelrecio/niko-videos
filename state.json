@@ -28601,6 +28601,20 @@
      "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723278122208038151",
      "youtube": "https://www.youtube.com/watch?v=El02lP_jo6Y"
     }
+   },
+   {
+    "archivo": "reels/personal/2026-12-25_02_zapatillas_blancas_china.mp4",
+    "origen": "carpeta China (Drive): VID-20250507-WA0062 (1, 36, 48, 53, 70 s x 3 s; operario con guantes revisando zapatillas blancas y máquinas)",
+    "texto": "ZAPATILLAS BLANCAS / EN CHINA / REVISADAS CON GUANTES / UNA POR UNA / ¿VISTE ALGUNA ASÍ DE CERCA?",
+    "fecha": "2026-12-25",
+    "tipo": "Auto",
+    "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+    "permalink": "https://www.instagram.com/reel/DhY2B43veMc/",
+    "permalinks": {
+     "instagram": "https://www.instagram.com/reel/DhY2B43veMc/",
+     "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723371028717522194",
+     "youtube": "https://www.youtube.com/watch?v=My2t8CdIqc4"
+    }
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -31322,6 +31336,36 @@
     "desde": 21,
     "hasta": 24,
     "fecha": "2026-12-25"
+   },
+   {
+    "archivo": "VID-20250507-WA0062.mp4",
+    "desde": 1,
+    "hasta": 4,
+    "fecha": "2026-12-25"
+   },
+   {
+    "archivo": "VID-20250507-WA0062.mp4",
+    "desde": 36,
+    "hasta": 39,
+    "fecha": "2026-12-25"
+   },
+   {
+    "archivo": "VID-20250507-WA0062.mp4",
+    "desde": 48,
+    "hasta": 51,
+    "fecha": "2026-12-25"
+   },
+   {
+    "archivo": "VID-20250507-WA0062.mp4",
+    "desde": 53,
+    "hasta": 56,
+    "fecha": "2026-12-25"
+   },
+   {
+    "archivo": "VID-20250507-WA0062.mp4",
+    "desde": 70,
+    "hasta": 73,
+    "fecha": "2026-12-25"
    }
   ],
   "guiones_martin": [
@@ -31428,6 +31472,11 @@
    {
     "fecha": "2026-12-24",
     "idea": "Lo que una foto no muestra de un zapato: plano continuo con un par en mano, mostrás lo que quien compra online no puede tocar (cómo flexiona la suela, el forro, las costuras) y cómo lo resolvés en la tienda online; texto de lugar los primeros 3 s; cierre con pregunta",
+    "estado": "entregado a Martín para grabar"
+   },
+   {
+    "fecha": "2026-12-25",
+    "idea": "Qué miro distinto en mi fábrica desde que vi fábricas en China: plano continuo caminando por tu taller, señalás UNA cosa concreta (una máquina, un paso del armado) y contás qué viste allá y qué cambió o querés cambiar acá; texto de lugar los primeros 3 s; cierre con pregunta",
     "estado": "entregado a Martín para grabar"
    }
   ]
@@ -31753,6 +31802,12 @@
    "pilar": "viajes e importación",
    "estado": "NO publicado: falta anécdota/dato real de Martín",
    "falta": "Una escena real de viaje o importación (qué hacías en China o Dubai, qué decidiste, qué aprendiste) y fotos de esa escena. Pendiente desde 16/12; el carrusel sin anécdota queda descriptivo."
+  },
+  {
+   "fecha": "2026-12-25",
+   "pilar": "negocio",
+   "estado": "NO publicado: falta anécdota/dato real de Martín",
+   "falta": "Una escena real de negocio (venta mayorista, en vivo o local vs online): qué pasó, qué decidió, qué aprendió, más fotos/video de esa escena. Pendiente desde 04/12."
   }
  ]
 }
