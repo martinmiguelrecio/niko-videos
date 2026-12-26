@@ -1,0 +1,7 @@
+PLAN 2026-12-26_01 - linea de armado de zapatillas rosas, fabrica china (VID-20250507-WA0070, carpeta China)
+Concepto: la zapatilla pasa por muchas manos en la linea de armado (solo lo visible; sin datos inventados). Cierre con pregunta.
+Planos (3 s c/u, 15 s): 1-4 | 29-32 | 33-36 | 50-53 | 60-63 (segundos del original)
+Titulos (delante, sin recorte de persona: no hay modelo de segmentacion instalado): gancho 0.2-2.9 "ASI SE ARMAN / UNAS ZAPATILLAS"; dato 5.6-9.4 "PASA POR MUCHAS MANOS / EN UNA FABRICA DE CHINA"; cierre 11.6-14.9 "CUANTAS MANOS / TIENE TU ZAPATILLA?"
+Zooms de enfasis: punch-in lento por plano (0.08-0.16). Color: eq leve. Audio original: highpass + compresor + loudnorm.
+Skills: reels-director, professional-reels-editor, sound-design-mix, subtitles-motion-graphics, cinematic-visual-polish (criterios aplicados; no cargadas via Skill en esta corrida).
+Filtro: /home/claude/work/out/f.txt (LiberationSans-Bold 78 px, borde 7); ffmpeg -ss/-t por tramo, libx264 veryfast crf20 yuv420p 30 fps, aac 192k, +faststart.
