@@ -29617,6 +29617,24 @@
      "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723649521586015509",
      "youtube": "https://www.youtube.com/watch?v=dMjq7uMhb4o"
     }
+   },
+   {
+    "archivo": "reels/personal/2026-12-26_02_maquina_pistones_zapatilla_china.mp4",
+    "origen": "carpeta China (Drive): VID-20250507-WA0068 (43, 49, 54, 57.5, 64 s x 3 s; máquina con dos pistones manejada por un operario sobre zapatilla rosa)",
+    "texto": "ESTA MÁQUINA TIENE DOS PISTONES / SE MANEJA A MANO EN UNA FÁBRICA CHINA / ¿SABÉS PARA QUÉ SIRVE?",
+    "fecha": "2026-12-26",
+    "tipo": "Auto",
+    "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+    "efectos": "5 planos de 3 s, zooms de énfasis, 3 títulos animados (gancho, dato, cierre) delante (sin modelo de recorte instalado), color moderado, audio original normalizado",
+    "permalink": "https://www.instagram.com/reel/DhbazgrBz2k/",
+    "permalink_instagram": "https://www.instagram.com/reel/DhbazgrBz2k/",
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723742387486379285",
+    "permalink_youtube": "https://www.youtube.com/watch?v=iWP_nPLpnOQ",
+    "permalinks": {
+     "instagram": "https://www.instagram.com/reel/DhbazgrBz2k/",
+     "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723742387486379285",
+     "youtube": "https://www.youtube.com/watch?v=iWP_nPLpnOQ"
+    }
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -32398,6 +32416,36 @@
     "desde": 60,
     "hasta": 63,
     "fecha": "2026-12-26"
+   },
+   {
+    "archivo": "VID-20250507-WA0068.mp4",
+    "desde": 43,
+    "hasta": 46,
+    "fecha": "2026-12-26"
+   },
+   {
+    "archivo": "VID-20250507-WA0068.mp4",
+    "desde": 49,
+    "hasta": 52,
+    "fecha": "2026-12-26"
+   },
+   {
+    "archivo": "VID-20250507-WA0068.mp4",
+    "desde": 54,
+    "hasta": 57,
+    "fecha": "2026-12-26"
+   },
+   {
+    "archivo": "VID-20250507-WA0068.mp4",
+    "desde": 57.5,
+    "hasta": 60.5,
+    "fecha": "2026-12-26"
+   },
+   {
+    "archivo": "VID-20250507-WA0068.mp4",
+    "desde": 64,
+    "hasta": 67,
+    "fecha": "2026-12-26"
    }
   ],
   "guiones_martin": [
@@ -32509,6 +32557,11 @@
    {
     "fecha": "2026-12-25",
     "idea": "Qué miro distinto en mi fábrica desde que vi fábricas en China: plano continuo caminando por tu taller, señalás UNA cosa concreta (una máquina, un paso del armado) y contás qué viste allá y qué cambió o querés cambiar acá; texto de lugar los primeros 3 s; cierre con pregunta",
+    "estado": "entregado a Martín para grabar"
+   },
+   {
+    "fecha": "2026-12-26",
+    "idea": "La máquina de tu fábrica que hace el mismo laburo que la que vi en China: plano continuo parado frente a una máquina tuya (prensa/pegadora), texto de lugar los primeros 3 s, mostrás qué hacés vos a mano y qué hace ella, qué te sorprendió al ver una parecida allá; cierre con pregunta",
     "estado": "entregado a Martín para grabar"
    }
   ]
