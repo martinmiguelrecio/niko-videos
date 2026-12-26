@@ -29599,6 +29599,24 @@
      "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723371028717522194",
      "youtube": "https://www.youtube.com/watch?v=My2t8CdIqc4"
     }
+   },
+   {
+    "archivo": "reels/personal/2026-12-26_01_linea_armado_zapatillas_rosas_china.mp4",
+    "origen": "carpeta China (Drive): VID-20250507-WA0070 (1, 29, 33, 50, 60 s x 3 s; línea de armado de zapatillas rosas)",
+    "texto": "ASÍ SE ARMAN UNAS ZAPATILLAS / PASA POR MUCHAS MANOS EN UNA FÁBRICA DE CHINA / ¿CUÁNTAS MANOS TIENE TU ZAPATILLA?",
+    "fecha": "2026-12-26",
+    "tipo": "Auto",
+    "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+    "efectos": "5 planos de 3 s, zooms de énfasis, 3 títulos animados (gancho, dato, cierre) delante (sin modelo de recorte instalado), color moderado, audio original normalizado",
+    "permalink": "https://www.instagram.com/reel/DhaxqnXNUEv/",
+    "permalink_instagram": "https://www.instagram.com/reel/DhaxqnXNUEv/",
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723649521586015509",
+    "permalink_youtube": "https://www.youtube.com/watch?v=dMjq7uMhb4o",
+    "permalinks": {
+     "instagram": "https://www.instagram.com/reel/DhaxqnXNUEv/",
+     "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723649521586015509",
+     "youtube": "https://www.youtube.com/watch?v=dMjq7uMhb4o"
+    }
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -32350,6 +32368,36 @@
     "desde": 70,
     "hasta": 73,
     "fecha": "2026-12-25"
+   },
+   {
+    "archivo": "VID-20250507-WA0070.mp4",
+    "desde": 1,
+    "hasta": 4,
+    "fecha": "2026-12-26"
+   },
+   {
+    "archivo": "VID-20250507-WA0070.mp4",
+    "desde": 29,
+    "hasta": 32,
+    "fecha": "2026-12-26"
+   },
+   {
+    "archivo": "VID-20250507-WA0070.mp4",
+    "desde": 33,
+    "hasta": 36,
+    "fecha": "2026-12-26"
+   },
+   {
+    "archivo": "VID-20250507-WA0070.mp4",
+    "desde": 50,
+    "hasta": 53,
+    "fecha": "2026-12-26"
+   },
+   {
+    "archivo": "VID-20250507-WA0070.mp4",
+    "desde": 60,
+    "hasta": 63,
+    "fecha": "2026-12-26"
    }
   ],
   "guiones_martin": [
