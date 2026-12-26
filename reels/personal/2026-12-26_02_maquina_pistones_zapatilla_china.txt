@@ -1,0 +1,6 @@
+PLAN 2026-12-26_02 - maquina con dos pistones, fabrica china (VID-20250507-WA0068, carpeta China)
+Concepto: una maquina con dos pistones que un operario maneja a mano sobre una zapatilla rosa; solo lo visible, sin datos inventados. Cierre con pregunta.
+Planos (3 s c/u, 15 s): 43-46 | 54-57 | 49-52 | 57.5-60.5 | 64-67 (segundos del original)
+Titulos (delante; sin modelo de recorte instalado): gancho 0.2-2.9 "ESTA MAQUINA / TIENE DOS PISTONES"; dato 5.6-9.4 "SE MANEJA A MANO / EN UNA FABRICA CHINA"; cierre 11.6-14.9 "SABES PARA QUE / SIRVE?"
+Zooms de enfasis 0.08-0.16 por plano. Color eq leve. Audio original: highpass+compresor+loudnorm.
+Comando: python3 /home/claude/work/build.py (ffmpeg -ss/-t por tramo, libx264 veryfast crf20 yuv420p 30fps, aac 192k, +faststart)
