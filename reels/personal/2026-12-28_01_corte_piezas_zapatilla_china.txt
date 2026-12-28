@@ -1,0 +1,2 @@
+Fuente: VID-20250507-WA0055.mp4 (China). Tramos de 3 s en s: 1, 6, 17, 24, 33, 52.
+ffmpeg -filter_complex_script graph.txt (trim+zoompan alterno, ass Montserrat Bold, whoosh en cortes, loudnorm -14) -c:v libx264 -crf 20 -pix_fmt yuv420p -c:a aac -ar 48000 -movflags +faststart
