@@ -32923,6 +32923,24 @@
     "permalink": "https://www.instagram.com/reel/Dhigj9KIrG5/",
     "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7724763843494219015",
     "permalink_youtube": "https://www.youtube.com/watch?v=ifFNSANVduc"
+   },
+   {
+    "archivo": "reels/personal/2026-12-29_02_negros_distintos_materiales_china.mp4",
+    "origen": "carpeta China (Drive): VID-20250509-WA0125 (6, 18, 36, 48, 60, 72 s x 3 s; muestrario de materiales negros con etiquetas)",
+    "texto": "TODOS DICEN / COLOR: NEGRO / PERO NINGUNO ES IGUAL / ESPESOR EN MM 0.6 · 1.0 · 1.2 / LO VI YO EN CHINA / ¿CUÁL ELEGÍS PARA TU CALZADO?",
+    "fecha": "2026-12-29",
+    "tipo": "Auto",
+    "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+    "efectos": "6 cortes de 3 s, zoom de énfasis alternado push-in/pull-out, 5 títulos animados delante (sin herramienta de recorte: no hay persona en cuadro), whoosh en cortes, loudnorm -14",
+    "permalink": "https://www.instagram.com/reel/DhjJmyPhJDx/",
+    "permalink_instagram": "https://www.instagram.com/reel/DhjJmyPhJDx/",
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7724856354741030152",
+    "permalink_youtube": "https://www.youtube.com/watch?v=wfwulqGZmA0",
+    "permalinks": {
+     "instagram": "https://www.instagram.com/reel/DhjJmyPhJDx/",
+     "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7724856354741030152",
+     "youtube": "https://www.youtube.com/watch?v=wfwulqGZmA0"
+    }
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -35926,6 +35944,42 @@
     "desde": 56,
     "hasta": 59,
     "fecha": "2026-12-29"
+   },
+   {
+    "archivo": "VID-20250509-WA0125.mp4",
+    "desde": 6,
+    "hasta": 9,
+    "fecha": "2026-12-29"
+   },
+   {
+    "archivo": "VID-20250509-WA0125.mp4",
+    "desde": 18,
+    "hasta": 21,
+    "fecha": "2026-12-29"
+   },
+   {
+    "archivo": "VID-20250509-WA0125.mp4",
+    "desde": 36,
+    "hasta": 39,
+    "fecha": "2026-12-29"
+   },
+   {
+    "archivo": "VID-20250509-WA0125.mp4",
+    "desde": 48,
+    "hasta": 51,
+    "fecha": "2026-12-29"
+   },
+   {
+    "archivo": "VID-20250509-WA0125.mp4",
+    "desde": 60,
+    "hasta": 63,
+    "fecha": "2026-12-29"
+   },
+   {
+    "archivo": "VID-20250509-WA0125.mp4",
+    "desde": 72,
+    "hasta": 75,
+    "fecha": "2026-12-29"
    }
   ],
   "guiones_martin": [
@@ -36052,6 +36106,11 @@
    {
     "fecha": "2026-12-28",
     "idea": "Cuántas manos tiene un par: plano continuo en tu taller (el fondo de tu casa era la fábrica), celular a la altura de la cara, texto de lugar 3 s; seguís un zapato por los puestos (corte, costura, armado, pegado) contando quién hace cada paso en TU fábrica y qué mirás vos en cada uno; sin números salvo los reales tuyos; 30 a 60 s; cierre: ¿cuántos pasos creés que tiene el zapato que tenés puesto?",
+    "estado": "entregado a Martín para grabar"
+   },
+   {
+    "fecha": "2026-12-29",
+    "idea": "Lo que la foto no te deja sentir de un material: plano continuo en tu taller (el fondo de tu casa era la fábrica), celular a la altura de la cara, texto de lugar 3 s; con dos muestras en mano (una lisa y otra con textura o perforada) contás qué tocás y qué mirás en cada una antes de aprobarla y por qué una foto no alcanza; sin números salvo los reales tuyos; 30 a 60 s; cierre: ¿qué material te costó más explicar a alguien que compra por foto?",
     "estado": "entregado a Martín para grabar"
    }
   ]
