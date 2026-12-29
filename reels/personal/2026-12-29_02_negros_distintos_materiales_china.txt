@@ -1,0 +1,3 @@
+Fuente: VID-20250509-WA0125.mp4 (carpeta China, Drive). Tramos de 3 s en s: 6, 18, 36, 48, 60, 72.
+Filtro: ver .filtro.txt (zoompan alterno push-in/pull-out, 5 títulos animados drawtext Liberation Bold, whoosh en cortes, loudnorm -14). Textos leídos de las etiquetas visibles: Colour Black, espesores 0.6/1.0/1.2 mm.
+ffmpeg -ss S -t 3 -i fuente (x6) -filter_complex_script graph.txt -c:v libx264 -crf 22 -preset veryfast -pix_fmt yuv420p -r 30 -c:a aac -ar 48000 -b:a 192k -movflags +faststart -t 18
