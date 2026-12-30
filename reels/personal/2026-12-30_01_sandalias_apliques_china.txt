@@ -1,0 +1,28 @@
+set -e
+cd /home/claude/work/render
+SRC=/home/claude/work/personal_src/WA0145.mp4
+F="/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
+F=/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf
+echo FONT $F
+ss=(1 13 25 49 64 73)
+l1=("ANTES DE SER SANDALIA" "APLIQUE POR APLIQUE" "DE TODOS LOS COLORES" "Y EN PLATEADO" "PIEDRA POR PIEDRA" "ASÍ QUEDA ARMADA")
+l2=("SON PIEZAS SUELTAS" "LO VI YO EN CHINA" "" "" "" "¿LA USARÍAS?")
+for i in 0 1 2 3 4 5; do
+ if [ $((i%2)) -eq 0 ]; then Z="min(1.0+0.0014*on,1.13)"; else Z="max(1.13-0.0014*on,1.0)"; fi
+ printf '%s' "${l1[$i]}" > t1_$i.txt; printf '%s' "${l2[$i]}" > t2_$i.txt
+ DT="drawtext=fontfile='$F':textfile=t1_$i.txt:fontsize=82:fontcolor=white:borderw=7:bordercolor=black@0.9:box=1:boxcolor=black@0.35:boxborderw=18:x=(w-text_w)/2:y=330+30*max(0\,1-(t-0.05)/0.35):alpha='min(1\,max(0\,(t-0.05)/0.3))'"
+ if [ -s t2_$i.txt ]; then DT="$DT,drawtext=fontfile='$F':textfile=t2_$i.txt:fontsize=70:fontcolor=0xFFD84D:borderw=7:bordercolor=black@0.9:box=1:boxcolor=black@0.35:boxborderw=16:x=(w-text_w)/2:y=450+30*max(0\,1-(t-0.25)/0.35):alpha='min(1\,max(0\,(t-0.25)/0.3))'"; fi
+ ffmpeg -v error -y -ss ${ss[$i]} -t 3 -i $SRC -threads 2 -filter_complex "[0:v]fps=30,scale=1080:1920:flags=lanczos,zoompan=z='$Z':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,eq=contrast=1.04:saturation=1.06,$DT,format=yuv420p[v];[0:a]atrim=0:3,asetpts=PTS-STARTPTS,volume=0.55,aresample=48000[a]" -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 19 -c:a aac -ar 48000 seg_$i.mp4
+done
+for i in 0 1 2 3 4 5; do echo "file seg_$i.mp4"; done > list.txt
+ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy joined.mp4
+# whoosh
+ffmpeg -v error -y -f lavfi -i "anoisesrc=d=0.4:c=pink:a=0.5" -af "highpass=f=400,lowpass=f=5000,afade=t=in:d=0.18,afade=t=out:st=0.18:d=0.22,volume=1.4" wh.wav
+ffmpeg -v error -y -i joined.mp4 -i wh.wav -i wh.wav -i wh.wav -i wh.wav -i wh.wav -filter_complex "[1:a]adelay=2850|2850[w1];[2:a]adelay=5850|5850[w2];[3:a]adelay=8850|8850[w3];[4:a]adelay=11850|11850[w4];[5:a]adelay=14850|14850[w5];[0:a][w1][w2][w3][w4][w5]amix=inputs=6:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 48000 -movflags +faststart final.mp4
+ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate -of csv=p=0 final.mp4
+PLAN reel 2026-12-30_01 - sandalias, apliques y piedras (China)
+Origen: China/VID-20250509-WA0145.mp4 (1072x1920, 83.5s). Tramos x3s: 1, 13, 25, 49, 64, 73.
+Objetivo: marca personal, mostrar lo que Martin vio en China. Gancho 0-3s: "ANTES DE SER SANDALIA / SON PIEZAS SUELTAS".
+Textos: 1 ANTES DE SER SANDALIA / SON PIEZAS SUELTAS | 2 APLIQUE POR APLIQUE / LO VI YO EN CHINA | 3 DE TODOS LOS COLORES | 4 Y EN PLATEADO | 5 PIEDRA POR PIEDRA | 6 ASI QUEDA ARMADA / ¿LA USARIAS?
+Efectos: cortes cada 3s, zoom de enfasis alternado, titulos animados (fade+slide) delante (no hay persona), whoosh en cortes, color suave, loudnorm -14.
+Sin datos ni precios inventados.
