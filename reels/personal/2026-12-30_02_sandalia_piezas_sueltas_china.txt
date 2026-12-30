@@ -1,0 +1,5 @@
+PLAN reel 2026-12-30_02 - una sandalia, piezas sueltas (China)
+Origen: China/VID-20250509-WA0143.mp4 (1072x1920, 83.3s). Tramos x3s: 1, 5, 13, 21, 37, 53.
+Gancho 0-3s: UNA SANDALIA / TIENE MÁS PIEZAS QUE LAS QUE VES. Cierre: ¿QUÉ MIRÁS PRIMERO?
+Efectos: 6 cortes de 3 s, zoom de énfasis alternado, títulos animados delante (sin persona en cuadro, sin recorte), whoosh en cortes, color suave, loudnorm -14.
+Comandos: /home/claude/work/render2/build.sh (ffmpeg -ss antes de -i, scale 1080x1920, zoompan, drawtext LiberationSans-Bold, concat, loudnorm, libx264 yuv420p, aac, faststart).
