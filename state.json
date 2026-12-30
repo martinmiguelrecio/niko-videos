@@ -32794,7 +32794,9 @@
      "instagram": "https://www.instagram.com/reel/DhYMtY2SuJH/",
      "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723278122208038151",
      "youtube": "https://www.youtube.com/watch?v=El02lP_jo6Y"
-    }
+    },
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723278122208038151",
+    "permalink_youtube": "https://www.youtube.com/watch?v=El02lP_jo6Y"
    },
    {
     "archivo": "reels/personal/2026-12-25_02_zapatillas_blancas_china.mp4",
@@ -32808,7 +32810,9 @@
      "instagram": "https://www.instagram.com/reel/DhY2B43veMc/",
      "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723371028717522194",
      "youtube": "https://www.youtube.com/watch?v=My2t8CdIqc4"
-    }
+    },
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7723371028717522194",
+    "permalink_youtube": "https://www.youtube.com/watch?v=My2t8CdIqc4"
    },
    {
     "archivo": "reels/personal/2026-12-26_01_linea_armado_zapatillas_rosas_china.mp4",
@@ -34227,6 +34231,597 @@
     "que_no_se_repite": "Ruta, paisaje y viaje sin producto: viaje norte 657 vistas (skip 55 %), telesilla 526, adornos 499, robot 176. Escenas de viaje sueltas no traccionan.",
     "recomendacion": "Mantener el formato muestrario/proceso con pregunta de cierre, que es el que sostiene la mediana. Probar una variante del formato de la voz clonada (narración con aclaración y tema 'Esto es China') para ver si se repite el 3×; con un solo caso no alcanza para concluir. Dejar de subir escenas de viaje sin producto.",
     "nota": "Corrida automática del 23/12. Ninguna publicación nueva en TikTok ni YouTube. Quedó sin tocar un draft de TikTok ('El fondo de mi casa era la fábrica...') que no pertenece a esta serie. La mediana de 7 días (1.228) queda apenas debajo de la general (1.267): la serie está estable, no creciendo."
+   },
+   {
+    "fecha": "2026-12-30",
+    "ventana": "reels de Instagram publicados 2026-11-28 a 2026-12-29 (vidIQ instagram_my_post_analytics, cuenta 29769988702684944, datos lifetime a 30/12); 'últimos 7 días' = 23 a 29/12",
+    "nota_alcance": "el endpoint de reels no devolvió alcance (reach) en esta corrida; se reporta vistas, likes, guardados, compartidos, retención y skip rate",
+    "tabla_ordenada_por_vistas": [
+     {
+      "post": "2026-11-28_03_china-voz-clonada.mp4",
+      "fecha": "2026-11-28",
+      "permalink_ig": "https://www.instagram.com/reel/DgSZEcTA7iQ/",
+      "vistas": 3867,
+      "likes": 38,
+      "guardados": 3,
+      "compartidos": 0,
+      "retencion_pct": 80.7,
+      "skip_rate_pct": 35
+     },
+     {
+      "post": "2026-12-04_01_dubai-desierto-cuatriciclo.mp4",
+      "fecha": "2026-12-04",
+      "permalink_ig": "https://www.instagram.com/reel/Dgh5wZhpHTv/",
+      "vistas": 2363,
+      "likes": 38,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 48.1,
+      "skip_rate_pct": 31.3
+     },
+     {
+      "post": "2026-12-08_02_autopista_china.mp4",
+      "fecha": "2026-12-08",
+      "permalink_ig": "https://www.instagram.com/reel/DgtEC-Roi5h/",
+      "vistas": 1900,
+      "likes": 6,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 103.0,
+      "skip_rate_pct": 30.9
+     },
+     {
+      "post": "2026-12-16_02_probando_zapatos_china.mp4",
+      "fecha": "2026-12-16",
+      "permalink_ig": "https://www.instagram.com/reel/DhBq_4AOv8q/",
+      "vistas": 1538,
+      "likes": 8,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 58.0,
+      "skip_rate_pct": 19.5
+     },
+     {
+      "post": "2026-12-17_02_planchas_espejo_eva_china.mp4",
+      "fecha": "2026-12-17",
+      "permalink_ig": "https://www.instagram.com/reel/DhEPqydqT0z/",
+      "vistas": 1538,
+      "likes": 14,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 50.9,
+      "skip_rate_pct": 28.7
+     },
+     {
+      "post": "2026-12-21_02_maquina_corte_piezas_china.mp4",
+      "fecha": "2026-12-21",
+      "permalink_ig": "https://www.instagram.com/reel/DhOjNVIiz9c/",
+      "vistas": 1466,
+      "likes": 11,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 56.1,
+      "skip_rate_pct": 31.1
+     },
+     {
+      "post": "2026-12-09_02_suelas_zapatilla_china.mp4",
+      "fecha": "2026-12-09",
+      "permalink_ig": "https://www.instagram.com/reel/DgvpL4kRCIa/",
+      "vistas": 1458,
+      "likes": 14,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 35.3,
+      "skip_rate_pct": 22
+     },
+     {
+      "post": "2026-12-25_01_pecera_fabrica_china.mp4",
+      "fecha": "2026-12-25",
+      "permalink_ig": "https://www.instagram.com/reel/DhYMtY2SuJH/",
+      "vistas": 1457,
+      "likes": 6,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 48.0,
+      "skip_rate_pct": 34.5
+     },
+     {
+      "post": "2026-12-26_02_maquina_pistones_zapatilla_china.mp4",
+      "fecha": "2026-12-26",
+      "permalink_ig": "https://www.instagram.com/reel/DhbazgrBz2k/",
+      "vistas": 1443,
+      "likes": 8,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 45.7,
+      "skip_rate_pct": 41.5
+     },
+     {
+      "post": "2026-12-11_02_llegada_fabrica_china.mp4",
+      "fecha": "2026-12-11",
+      "permalink_ig": "https://www.instagram.com/reel/Dg0yqYbBiRM/",
+      "vistas": 1421,
+      "likes": 23,
+      "guardados": 2,
+      "compartidos": 1,
+      "retencion_pct": 59,
+      "skip_rate_pct": 37
+     },
+     {
+      "post": "2026-12-13_01_metalizados_china.mp4",
+      "fecha": "2026-12-13",
+      "permalink_ig": "https://www.instagram.com/reel/Dg5S_GKyFGL/",
+      "vistas": 1416,
+      "likes": 16,
+      "guardados": 1,
+      "compartidos": 0,
+      "retencion_pct": 68.0,
+      "skip_rate_pct": 25.9
+     },
+     {
+      "post": "2026-12-12_01_materiales_zapato_china.mp4",
+      "fecha": "2026-12-12",
+      "permalink_ig": "https://www.instagram.com/reel/Dg2uCWuIiaY/",
+      "vistas": 1397,
+      "likes": 22,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 43.5,
+      "skip_rate_pct": 25.4
+     },
+     {
+      "post": "2026-12-13_02_charol_dorado_glitter_china.mp4",
+      "fecha": "2026-12-13",
+      "permalink_ig": "https://www.instagram.com/reel/Dg58KpmgpMr/",
+      "vistas": 1360,
+      "likes": 11,
+      "guardados": 1,
+      "compartidos": 0,
+      "retencion_pct": 52.1,
+      "skip_rate_pct": 20.8
+     },
+     {
+      "post": "2026-12-12_02_muestrario_zapatos_china.mp4",
+      "fecha": "2026-12-12",
+      "permalink_ig": "https://www.instagram.com/reel/Dg3XYw8uN7t/",
+      "vistas": 1353,
+      "likes": 19,
+      "guardados": 1,
+      "compartidos": 0,
+      "retencion_pct": 47.5,
+      "skip_rate_pct": 37.3
+     },
+     {
+      "post": "2026-12-14_02_estampados_glitter_china.mp4",
+      "fecha": "2026-12-14",
+      "permalink_ig": "https://www.instagram.com/reel/Dg8hG8YBlD0/",
+      "vistas": 1343,
+      "likes": 19,
+      "guardados": 2,
+      "compartidos": 0,
+      "retencion_pct": 48.1,
+      "skip_rate_pct": 19.6
+     },
+     {
+      "post": "2026-12-07_02_suelas_en_estante_china.mp4",
+      "fecha": "2026-12-07",
+      "permalink_ig": "https://www.instagram.com/reel/Dgqfa77sckU/",
+      "vistas": 1331,
+      "likes": 10,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 44.9,
+      "skip_rate_pct": 39.9
+     },
+     {
+      "post": "2026-12-27_01_suelas_zapatilla_china.mp4",
+      "fecha": "2026-12-27",
+      "permalink_ig": "https://www.instagram.com/reel/DhdWkETSMe3/",
+      "vistas": 1318,
+      "likes": 7,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 38.0,
+      "skip_rate_pct": 41.9
+     },
+     {
+      "post": "2026-12-14_01_colores_cuero_china.mp4",
+      "fecha": "2026-12-14",
+      "permalink_ig": "https://www.instagram.com/reel/Dg735VLqrpw/",
+      "vistas": 1315,
+      "likes": 1,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 37.4,
+      "skip_rate_pct": 27.8
+     },
+     {
+      "post": "2026-12-15_02_planchas_materiales_china.mp4",
+      "fecha": "2026-12-15",
+      "permalink_ig": "https://www.instagram.com/reel/Dg_Fyk4RJCp/",
+      "vistas": 1302,
+      "likes": 10,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 45.1,
+      "skip_rate_pct": 26.2
+     },
+     {
+      "post": "2026-12-21_01_maquina_flexion_zapato_china.mp4",
+      "fecha": "2026-12-21",
+      "permalink_ig": "https://www.instagram.com/reel/DhN56GABl9f/",
+      "vistas": 1294,
+      "likes": 8,
+      "guardados": 1,
+      "compartidos": 2,
+      "retencion_pct": 40.4,
+      "skip_rate_pct": 32
+     },
+     {
+      "post": "2026-12-22_02_piezas_maquina_verde_china.mp4",
+      "fecha": "2026-12-22",
+      "permalink_ig": "https://www.instagram.com/reel/DhRH2ZQpkz8/",
+      "vistas": 1292,
+      "likes": 14,
+      "guardados": 0,
+      "compartidos": 1,
+      "retencion_pct": 47.1,
+      "skip_rate_pct": 32.1
+     },
+     {
+      "post": "2026-12-25_02_zapatillas_blancas_china.mp4",
+      "fecha": "2026-12-25",
+      "permalink_ig": "https://www.instagram.com/reel/DhY2B43veMc/",
+      "vistas": 1282,
+      "likes": 9,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 37.1,
+      "skip_rate_pct": 40.1
+     },
+     {
+      "post": "2026-12-29_02_negros_distintos_materiales_china.mp4",
+      "fecha": "2026-12-29",
+      "permalink_ig": "https://www.instagram.com/reel/DhjJmyPhJDx/",
+      "vistas": 1279,
+      "likes": 4,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 40.7,
+      "skip_rate_pct": 40.2
+     },
+     {
+      "post": "2026-12-22_01_acomodando_piezas_cuero_china.mp4",
+      "fecha": "2026-12-22",
+      "permalink_ig": "https://www.instagram.com/reel/DhQfTRCIVXe/",
+      "vistas": 1255,
+      "likes": 10,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 45.5,
+      "skip_rate_pct": 29.6
+     },
+     {
+      "post": "2026-12-05_02_materiales_china.mp4",
+      "fecha": "2026-12-05",
+      "permalink_ig": "https://www.instagram.com/reel/DglWJZ9z07n/",
+      "vistas": 1250,
+      "likes": 10,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 36.9,
+      "skip_rate_pct": 31.1
+     },
+     {
+      "post": "2026-12-18_01_trenzados_rafia_china.mp4",
+      "fecha": "2026-12-18",
+      "permalink_ig": "https://www.instagram.com/reel/DhGLR-1xwWS/",
+      "vistas": 1234,
+      "likes": 5,
+      "guardados": 1,
+      "compartidos": 0,
+      "retencion_pct": 38.3,
+      "skip_rate_pct": 26.9
+     },
+     {
+      "post": "2026-12-19_01_cueros_negro_marron_china.mp4",
+      "fecha": "2026-12-19",
+      "permalink_ig": "https://www.instagram.com/reel/DhIwH5RinRd/",
+      "vistas": 1224,
+      "likes": 4,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 36.4,
+      "skip_rate_pct": 36.9
+     },
+     {
+      "post": "2026-12-28_02_linea_armado_manos_china.mp4",
+      "fecha": "2026-12-28",
+      "permalink_ig": "https://www.instagram.com/reel/DhgkmArv11U/",
+      "vistas": 1216,
+      "likes": 7,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 34.6,
+      "skip_rate_pct": 36.1
+     },
+     {
+      "post": "2026-12-16_01_muestrario_cueros_china.mp4",
+      "fecha": "2026-12-16",
+      "permalink_ig": "https://www.instagram.com/reel/DhBBrCEK-uk/",
+      "vistas": 1209,
+      "likes": 7,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 44.9,
+      "skip_rate_pct": 32.8
+     },
+     {
+      "post": "2026-12-11_01_muestrario_cuero_china.mp4",
+      "fecha": "2026-12-11",
+      "permalink_ig": "https://www.instagram.com/reel/Dg0Jif8h_N1/",
+      "vistas": 1180,
+      "likes": 8,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 39.2,
+      "skip_rate_pct": 38.2
+     },
+     {
+      "post": "2026-12-23_01_linea_armado_zapato_china.mp4",
+      "fecha": "2026-12-23",
+      "permalink_ig": "https://www.instagram.com/reel/DhTDZB0BmHc/",
+      "vistas": 1176,
+      "likes": 9,
+      "guardados": 1,
+      "compartidos": 0,
+      "retencion_pct": 42.1,
+      "skip_rate_pct": 33
+     },
+     {
+      "post": "2026-12-20_02_corte_piezas_fabrica_china.mp4",
+      "fecha": "2026-12-20",
+      "permalink_ig": "https://www.instagram.com/reel/DhL-AQwBXtJ/",
+      "vistas": 1164,
+      "likes": 7,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 39.2,
+      "skip_rate_pct": 31.8
+     },
+     {
+      "post": "2026-12-20_01_maquina_zapato_fabrica_china.mp4",
+      "fecha": "2026-12-20",
+      "permalink_ig": "https://www.instagram.com/reel/DhLU1Z3zbBy/",
+      "vistas": 922,
+      "likes": 6,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 33.7,
+      "skip_rate_pct": 42.7
+     },
+     {
+      "post": "2026-12-10_01_linea_armado_china.mp4",
+      "fecha": "2026-12-10",
+      "permalink_ig": "https://www.instagram.com/reel/DgxkkmPucGE/",
+      "vistas": 736,
+      "likes": 2,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 37.4,
+      "skip_rate_pct": 40.4
+     },
+     {
+      "post": "2026-12-06_02_viaje_norte_ruta.mp4",
+      "fecha": "2026-12-06",
+      "permalink_ig": "https://www.instagram.com/reel/Dgn8IIExysQ/",
+      "vistas": 657,
+      "likes": 5,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 29.9,
+      "skip_rate_pct": 55.3
+     },
+     {
+      "post": "2026-12-15_01_telesilla_muralla_china.mp4",
+      "fecha": "2026-12-15",
+      "permalink_ig": "https://www.instagram.com/reel/Dg-cpBeBAIR/",
+      "vistas": 529,
+      "likes": 4,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 36.8,
+      "skip_rate_pct": 45.8
+     },
+     {
+      "post": "2026-12-18_02_adornos_sandalias_china.mp4",
+      "fecha": "2026-12-18",
+      "permalink_ig": "https://www.instagram.com/reel/DhG0gLih-aS/",
+      "vistas": 499,
+      "likes": 6,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 35.1,
+      "skip_rate_pct": 37.2
+     },
+     {
+      "post": "2026-12-24_02_show_noche_desierto_dubai.mp4",
+      "fecha": "2026-12-24",
+      "permalink_ig": "https://www.instagram.com/reel/DhWR5ZttLY6/",
+      "vistas": 404,
+      "likes": 1,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 31.8,
+      "skip_rate_pct": 50
+     },
+     {
+      "post": "2026-12-07_01_suelas_y_costura_china.mp4",
+      "fecha": "2026-12-07",
+      "permalink_ig": "https://www.instagram.com/reel/Dgp2rOXBMFO/",
+      "vistas": 324,
+      "likes": 3,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 29.3,
+      "skip_rate_pct": 44.7
+     },
+     {
+      "post": "2026-12-09_01_muestras_china_zapatillas.mp4",
+      "fecha": "2026-12-09",
+      "permalink_ig": "https://www.instagram.com/reel/Dgu_1gytIYy/",
+      "vistas": 306,
+      "likes": 2,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 23.4,
+      "skip_rate_pct": 63.1
+     },
+     {
+      "post": "2026-12-26_01_linea_armado_zapatillas_rosas_china.mp4",
+      "fecha": "2026-12-26",
+      "permalink_ig": "https://www.instagram.com/reel/DhaxqnXNUEv/",
+      "vistas": 291,
+      "likes": 0,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 36.1,
+      "skip_rate_pct": 39.7
+     },
+     {
+      "post": "2026-12-24_01_maquina_corte_pantalla_china.mp4",
+      "fecha": "2026-12-24",
+      "permalink_ig": "https://www.instagram.com/reel/DhVpGotCPdS/",
+      "vistas": 246,
+      "likes": 1,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 29.7,
+      "skip_rate_pct": 42.5
+     },
+     {
+      "post": "2026-12-17_01_tiras_sandalias_china.mp4",
+      "fecha": "2026-12-17",
+      "permalink_ig": "https://www.instagram.com/reel/DhDnBtXhiuZ/",
+      "vistas": 238,
+      "likes": 3,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 28.9,
+      "skip_rate_pct": 49.8
+     },
+     {
+      "post": "2026-12-08_01_robot_hotel_china.mp4",
+      "fecha": "2026-12-08",
+      "permalink_ig": "https://www.instagram.com/reel/Dgsa8r8IMYe/",
+      "vistas": 176,
+      "likes": 3,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 33.7,
+      "skip_rate_pct": 41.3
+     },
+     {
+      "post": "2026-12-29_01_tachas_strass_apliques_china.mp4",
+      "fecha": "2026-12-29",
+      "permalink_ig": "https://www.instagram.com/reel/Dhigj9KIrG5/",
+      "vistas": 173,
+      "likes": 0,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 35.7,
+      "skip_rate_pct": 51
+     },
+     {
+      "post": "2026-12-27_02_muestrarios_materiales_china.mp4",
+      "fecha": "2026-12-27",
+      "permalink_ig": "https://www.instagram.com/reel/Dhd_z3CzxVI/",
+      "vistas": 172,
+      "likes": 1,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 21.4,
+      "skip_rate_pct": 63.1
+     },
+     {
+      "post": "2026-12-23_02_showroom_zapatillas_nena_china.mp4",
+      "fecha": "2026-12-23",
+      "permalink_ig": "https://www.instagram.com/reel/DhTu-P3Ooue/",
+      "vistas": 164,
+      "likes": 1,
+      "guardados": 1,
+      "compartidos": 0,
+      "retencion_pct": 18.3,
+      "skip_rate_pct": 72.4
+     },
+     {
+      "post": "2026-12-10_02_showroom_zapatillas_china.mp4",
+      "fecha": "2026-12-10",
+      "permalink_ig": "https://www.instagram.com/reel/DgyOAFBhr1X/",
+      "vistas": 155,
+      "likes": 1,
+      "guardados": 1,
+      "compartidos": 0,
+      "retencion_pct": 19.0,
+      "skip_rate_pct": 76.5
+     },
+     {
+      "post": "2026-12-19_02_muestrario_colores_china.mp4",
+      "fecha": "2026-12-19",
+      "permalink_ig": "https://www.instagram.com/reel/DhJZyV_vvFn/",
+      "vistas": 125,
+      "likes": 0,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 21.2,
+      "skip_rate_pct": 63.2
+     },
+     {
+      "post": "2026-12-28_01_corte_piezas_zapatilla_china.mp4",
+      "fecha": "2026-12-28",
+      "permalink_ig": "https://www.instagram.com/reel/Dhf7Y8dK2Dl/",
+      "vistas": 118,
+      "likes": 1,
+      "guardados": 0,
+      "compartidos": 0,
+      "retencion_pct": 23.7,
+      "skip_rate_pct": 48.1
+     }
+    ],
+    "sin_datos": [
+     "2026-11-25_china_01_cuero (DgLANjOhlwT)",
+     "china_02_aviamentos (DgLAV_1zmLt)",
+     "china_03_muestrarios (DgLAiH5qBqx)",
+     "2026-11-26_01_rueda-ruta (DgNTveoBLyC)",
+     "2026-11-28_01_grupo-chino-fabrica (DgRSfS5xMhx)",
+     "2026-11-28_02_nacer-en-fabrica (DgRSY-ex0NP)",
+     "2026-12-05_01_dubai_show_nocturno (Dgks0tkNTo5)",
+     "2026-12-06_01_ruta_norte_eolicos (DgnSZMnC2Fq)"
+    ],
+    "sin_permalink_ig": [
+     "2026-12-04_02_fabrica-china-linea: nunca se publicó en Instagram (estado en state.json)"
+    ],
+    "n_posts_con_datos": 50,
+    "mediana_vistas_todos_con_datos": 1242.0,
+    "mediana_vistas_ultimos_7_dias": 790.0,
+    "n_ultimos_7_dias": 14,
+    "criterio_candidato": "Candidato = post con vistas >= 2x la mediana de todos los posts con datos (1242 x 2 = 2484 vistas). Umbral explicado, no ajustado a lo que convenga. Se revisaron además los posts cercanos (>= 1.5x) como referencia.",
+    "candidatos_TikTok_martinmiguel": [],
+    "candidatos_YouTube_tinchomiguel": [],
+    "candidatos_nota": "Único post sobre el umbral: 2026-11-28_03_china-voz-clonada (3.867 vistas). Ya estaba publicado en TikTok y YouTube desde el 02/12; no se republica. Cerca del umbral: 2026-12-04_01_dubai-desierto-cuatriciclo (2.363 vistas, 1,9x), también ya publicado en ambas.",
+    "publicado_en_tiktok_o_youtube_hoy": [],
+    "verificacion_tiktok_youtube": "Se cruzó vidiq_social_post_list (01/12 a 31/12, TikTok y YouTube) contra la lista de reels_personales_china: todos los reels con datos ya están en TikTok y YouTube. Pecera y zapatillas blancas (25/12) estaban en ambas desde el 25/12 y el estado no lo registraba; se corrige abajo. Único fallo: TikTok de 2026-12-06_01 ruta norte (retriesExhausted, 07/12), luego publicado el 09/12 (7717295332081601813).",
+    "que_se_repite": [
+     "La serie 'así se elige / así se arma en China' con pregunta de cierre ronda entre 1.200 y 1.500 vistas: es el piso habitual.",
+     "Los posts de Dubai y de historia personal superan la serie: voz clonada 3.867 y Dubai desierto 2.363.",
+     "Los clips de máquina y corte de los últimos 7 días bajan a 118-246 vistas con skip rate alto (48-72%): 2026-12-23_02, 12-24_01, 12-27_02, 12-28_01, 12-29_01."
+    ],
+    "que_no_se_repite": [
+     "No se repite un pico con los clips de proceso puro (máquina, corte, prensa) de los últimos 7 días: la mediana de la semana cae a 790 vistas contra 1.242 de la serie completa.",
+     "Vidiq marca 41 de los 50 reels como posible Trial (isPossibleTrial): los reels se muestran primero a no seguidores, lo que puede explicar parte de la caída."
+    ],
+    "recomendacion": "No hay nada nuevo que subir a TikTok o YouTube: todo lo con datos ya está en ambas. Para la próxima semana: más historia personal y Dubai/viaje (lo que más vistas trajo), y menos clips de máquina sin voz ni gancho en texto.",
+    "tabla_completa_nota": "50 reels con datos. Ver tabla_ordenada_por_vistas."
    }
   ],
   "publicaciones_cruzadas_2026-12-02": [
