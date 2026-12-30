@@ -33848,6 +33848,24 @@
      "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7725136946586012935",
      "youtube": "https://www.youtube.com/watch?v=3mXL13Tctvg"
     }
+   },
+   {
+    "archivo": "reels/personal/2026-12-30_02_sandalia_piezas_sueltas_china.mp4",
+    "origen": "carpeta China (Drive): VID-20250509-WA0143 (1, 5, 13, 21, 37, 53 s x 3 s; sandalia armada, plantillas, suelas y tiras sueltas)",
+    "texto": "UNA SANDALIA / TIENE MÁS PIEZAS QUE LAS QUE VES / LA PLANTILLA VA POR SU LADO / LA SUELA ES OTRA PIEZA / CON FORMA PARA APOYAR EL PIE / TODO SOBRE LA MESA - LO VI YO EN CHINA / Y LAS TIRAS - ¿QUÉ MIRÁS PRIMERO?",
+    "fecha": "2026-12-30",
+    "tipo": "Auto",
+    "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+    "efectos": "6 cortes de 3 s, zoom de énfasis alternado push-in/pull-out, 6 títulos animados (fade+slide, 2 niveles) delante (sin persona en cuadro: sin recorte), whoosh en cortes, color suave, loudnorm -14",
+    "permalink": "https://www.instagram.com/reel/Dhlt9-NRBmg/",
+    "permalink_instagram": "https://www.instagram.com/reel/Dhlt9-NRBmg/",
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7725226466622999829",
+    "permalink_youtube": "https://www.youtube.com/watch?v=Tg03In59S-A",
+    "permalinks": {
+     "instagram": "https://www.instagram.com/reel/Dhlt9-NRBmg/",
+     "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7725226466622999829",
+     "youtube": "https://www.youtube.com/watch?v=Tg03In59S-A"
+    }
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -37514,6 +37532,42 @@
     "desde": 73,
     "hasta": 76,
     "fecha": "2026-12-30"
+   },
+   {
+    "archivo": "VID-20250509-WA0143.mp4",
+    "desde": 1,
+    "hasta": 4,
+    "fecha": "2026-12-30"
+   },
+   {
+    "archivo": "VID-20250509-WA0143.mp4",
+    "desde": 5,
+    "hasta": 8,
+    "fecha": "2026-12-30"
+   },
+   {
+    "archivo": "VID-20250509-WA0143.mp4",
+    "desde": 13,
+    "hasta": 16,
+    "fecha": "2026-12-30"
+   },
+   {
+    "archivo": "VID-20250509-WA0143.mp4",
+    "desde": 21,
+    "hasta": 24,
+    "fecha": "2026-12-30"
+   },
+   {
+    "archivo": "VID-20250509-WA0143.mp4",
+    "desde": 37,
+    "hasta": 40,
+    "fecha": "2026-12-30"
+   },
+   {
+    "archivo": "VID-20250509-WA0143.mp4",
+    "desde": 53,
+    "hasta": 56,
+    "fecha": "2026-12-30"
    }
   ],
   "guiones_martin": [
@@ -37645,6 +37699,11 @@
    {
     "fecha": "2026-12-29",
     "idea": "Lo que la foto no te deja sentir de un material: plano continuo en tu taller (el fondo de tu casa era la fábrica), celular a la altura de la cara, texto de lugar 3 s; con dos muestras en mano (una lisa y otra con textura o perforada) contás qué tocás y qué mirás en cada una antes de aprobarla y por qué una foto no alcanza; sin números salvo los reales tuyos; 30 a 60 s; cierre: ¿qué material te costó más explicar a alguien que compra por foto?",
+    "estado": "entregado a Martín para grabar"
+   },
+   {
+    "fecha": "2026-12-30",
+    "idea": "Lo que nadie mira de una sandalia: plano continuo en tu taller (el fondo de tu casa era la fábrica), celular a la altura de la cara, texto de lugar 3 s; con una sandalia en la mano la desarmás a la vista: plantilla, suela y tiras, y contás qué mirás vos en cada pieza antes de aprobar un modelo (lo que viste en China y lo que hacés en tu fábrica); sin números salvo los reales tuyos; 30 a 60 s; cierre: ¿qué mirás primero cuando comprás una sandalia?",
     "estado": "entregado a Martín para grabar"
    }
   ]
@@ -37982,6 +38041,14 @@
    "pilar": "fábrica y oficio",
    "estado": "NO publicado: falta anécdota/dato real de Martín",
    "falta": "Una escena real de fábrica o taller (modelo que desarrollaste, material que elegiste, un problema de producción): qué pasó, qué decidiste, qué aprendiste. Además el 26/12 Martín dijo 'yo soy más del humor' y rechazó un carrusel de negocio: confirmar si los L/M/V deben ser humor del rubro en vez de educativo.",
+   "aprendizaje": "Sin datos nuevos de analytics en esta corrida",
+   "experimento": "Pendiente hasta tener escena real: portada con escena concreta vs genérica; métrica guardados+compartidos/alcance"
+  },
+  {
+   "fecha": "2026-12-30",
+   "pilar": "viajes e importación",
+   "estado": "NO publicado: falta anécdota/dato real de Martín",
+   "falta": "Una escena real de viaje o importación (qué hacías en China o Dubai, qué decidiste, qué aprendiste) y fotos de esa escena. Pendiente desde 16/12. Sigue sin respuesta si los L/M/V deben ser humor del rubro (Martín dijo el 26/12 \"yo soy más del humor\").",
    "aprendizaje": "Sin datos nuevos de analytics en esta corrida",
    "experimento": "Pendiente hasta tener escena real: portada con escena concreta vs genérica; métrica guardados+compartidos/alcance"
   }
