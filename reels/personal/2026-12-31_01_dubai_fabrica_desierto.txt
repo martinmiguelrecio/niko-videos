@@ -1,0 +1,7 @@
+Reel 2026-12-31_01 Dubai (corrida 13:17). Origen Drive Dubai.
+Tramos (sin usar antes): video_20250428_160243 16.2-19.0 y 12.0-15.0; video_20250428_160137 0.2-3.2 y 8.5-9.95; video_20250428_160827 4.2-7.2, 7.6-10.6 y 10.2-13.2
+Cortes: ffmpeg -ss S -i src -t D -an -vf scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30 -c:v libx264 -crf 12
+Composición: python (cv2 + onnxruntime u2netp) con zoom push-in/pull-out 10 %, títulos Montserrat ExtraBold; en gancho y cierre el título va DETRÁS de Martín (recorte u2netp), el resto delante con fade+slide.
+Audio: ambiente de cada tramo (HP100/LP9k, vol .55) + whoosh sintético (ruido rosa) en cada corte + loudnorm -14 LUFS.
+Final: ffmpeg eq=contrast=1.05:saturation=1.07,unsharp=3:3:0.4 -c:v libx264 -crf 19 -pix_fmt yuv420p -r 30 -c:a aac -b:a 160k -movflags +faststart
+Textos: DE LA FÁBRICA / AL DESIERTO | DUBAI | EN CUATRICICLO | Y CAMELLOS / AL COSTADO | ¿CUATRICICLO / O CAMELLO?
