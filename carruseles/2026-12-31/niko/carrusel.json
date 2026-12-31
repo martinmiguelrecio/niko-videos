@@ -1,0 +1,85 @@
+{
+ "marca": "niko",
+ "placas": [
+  {
+   "foto": "r_10.png",
+   "recorte": [
+    0,
+    120,
+    1080
+   ],
+   "franja": "fuerte",
+   "cuerpo": 68,
+   "texto": [
+    [
+     "titulo",
+     "EN SAN JUAN Y SAN LUIS:"
+    ],
+    [
+     "cuerpo",
+     "Hoy es el último día de las sandalias a 2~pares~por~$50.000"
+    ]
+   ]
+  },
+  {
+   "foto": "l_0.5.png",
+   "recorte": [
+    0,
+    750,
+    1080
+   ],
+   "franja": "oscuro",
+   "cuerpo": 52,
+   "texto": [
+    [
+     "titulo",
+     "HOY 31 EN NIKO"
+    ],
+    [
+     "cuerpo",
+     "San Juan: Tucumán 40 sur, Rivadavia 255 este y Zalazar~791~oeste~(Pocito)"
+    ],
+    [
+     "cuerpo",
+     "San Luis: San~Martín~657. Y~en~niko.ar"
+    ]
+   ]
+  },
+  {
+   "foto": "l_12.5.png",
+   "recorte": [
+    0,
+    100,
+    1080
+   ],
+   "franja": "gris",
+   "cuerpo": 60,
+   "texto": [
+    [
+     "cuerpo",
+     "Hay sandalias con plataforma, bajitas y con hebillas, del~35~al~40"
+    ]
+   ]
+  },
+  {
+   "foto": "r_19.png",
+   "recorte": [
+    0,
+    230,
+    1080
+   ],
+   "franja": "oscuro",
+   "cuerpo": 60,
+   "texto": [
+    [
+     "cuerpo",
+     "Elegís dos y cada par te queda en~$25.000"
+    ],
+    [
+     "cuerpo",
+     "¿Está tu talle? Escribime al 264~567-8350"
+    ]
+   ]
+  }
+ ]
+}

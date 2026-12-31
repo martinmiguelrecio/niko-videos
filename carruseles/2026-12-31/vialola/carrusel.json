@@ -1,0 +1,77 @@
+{
+ "marca": "vialola",
+ "placas": [
+  {
+   "foto": "035.jpg",
+   "recorte": [
+    0,
+    400,
+    1200
+   ],
+   "franja": "fuerte",
+   "cuerpo": 64,
+   "texto": [
+    [
+     "titulo",
+     "DE SAN JUAN A TODO EL PAÍS:"
+    ],
+    [
+     "cuerpo",
+     "Una familia sanjuanina fabrica sus sandalias y las envía gratis desde~$100.000"
+    ]
+   ]
+  },
+  {
+   "foto": "038.jpg",
+   "recorte": [
+    0,
+    300,
+    1200
+   ],
+   "franja": "oscuro",
+   "cuerpo": 60,
+   "texto": [
+    [
+     "cuerpo",
+     "No tienen local: venden solo online, en vialola.com.ar, con envíos a~todo~el~país"
+    ]
+   ]
+  },
+  {
+   "foto": "082.jpg",
+   "recorte": [
+    0,
+    300,
+    1200
+   ],
+   "franja": "gris",
+   "cuerpo": 60,
+   "texto": [
+    [
+     "cuerpo",
+     "Hay chatas, con plataforma, con hebillas y con tachas. Todas hechas en~San~Juan"
+    ]
+   ]
+  },
+  {
+   "foto": "089.jpg",
+   "recorte": [
+    0,
+    350,
+    1200
+   ],
+   "franja": "oscuro",
+   "cuerpo": 60,
+   "texto": [
+    [
+     "cuerpo",
+     "En la foto: sandalia negra con hebilla"
+    ],
+    [
+     "cuerpo",
+     "Mirá todos los modelos en vialola.com.ar"
+    ]
+   ]
+  }
+ ]
+}
