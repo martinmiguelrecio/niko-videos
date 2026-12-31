@@ -1,5 +1,5 @@
 PLAN reel 2026-12-31_02 - piso de costura de una fábrica china (corrida 19:17)
 Origen: China (Drive) VID-20250507-WA0072 (0-3, 4-7, 8-11 s) y VID-20250507-WA0075 (0-3, 4.5-7.5, 8-11, 11.5-14.5 s). 1072x1920, 21 s.
-Gancho 0-3s: ASÍ SE VE UNA FÁBRICA DE CALZADO POR DENTRO. Cierre: sin título final, tag fijo CHINA · FÁBRICA DE CALZADO. (Corrección: ver state.json)
+Gancho 0-3s: ASÍ SE VE UNA FÁBRICA DE CALZADO POR DENTRO. Cierre: sin título final (queda el rótulo fijo) CHINA · FÁBRICA DE CALZADO.
 Efectos: 7 cortes de 3 s alternando pasillo/costura, zoom de énfasis push-in/pull-out 10 %, títulos Montserrat ExtraBold animados (fade+slide) delante (sin persona en cámara, sin recorte), rótulo de lugar, whoosh en cortes, color suave, loudnorm -14.
 Comandos: /home/claude/work/r2/build.py (cv2+PIL, ffmpeg -ss antes de -i, scale/crop 1080x1920 30 fps, eq=contrast=1.05:saturation=1.07,unsharp, libx264 crf19 yuv420p) + ffmpeg concat de audio ambiente HP100/LP9k, whoosh de ruido rosa, loudnorm -14, aac 160k, faststart.
