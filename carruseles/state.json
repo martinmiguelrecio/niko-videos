@@ -4066,8 +4066,25 @@
      "hora": "20:46"
     }
    },
-   "evaluado": false,
-   "resultado": null,
+   "evaluado": true,
+   "resultado": {
+    "evaluado_el": "2026-12-30",
+    "ig": {
+     "vistas": 1356,
+     "alcance": 852,
+     "me_gusta": 5,
+     "comentarios": 0,
+     "guardados": 1,
+     "compartidos": 2,
+     "follows": 0
+    },
+    "fb_tt": "no relevado esta noche",
+    "vs_mediana": "alcance 1.14x mediana VL formatos viejos (~750)",
+    "veredicto": "NORMAL",
+    "observacion": "Formato viejo; rinde en la media.",
+    "hipotesis": "Sin dato fuerte en portada, el alcance queda en seguidores.",
+    "recomendacion": "Reemplazado por NOTICIA desde 31/12."
+   },
    "hecho_por": "rutina carruseles 26/12 noche"
   },
   {
@@ -4121,8 +4138,25 @@
     "uuid": "5168348368565325795",
     "hora": "20:00"
    },
-   "evaluado": false,
-   "resultado": null,
+   "evaluado": true,
+   "resultado": {
+    "evaluado_el": "2026-12-30",
+    "ig": {
+     "vistas": 1504,
+     "alcance": 763,
+     "me_gusta": 8,
+     "comentarios": 0,
+     "guardados": 1,
+     "compartidos": null,
+     "follows": 0
+    },
+    "fb_tt": "no relevado esta noche",
+    "vs_mediana": "alcance 0.33x mediana Niko formatos viejos (~2.300)",
+    "veredicto": "FLOJO",
+    "observacion": "Formato viejo (guía/consigna) sin precio, 20:00.",
+    "hipotesis": "Consignas sin dato concreto no se comparten; el NOTICIA del 29/12 hizo 44.272 de alcance.",
+    "recomendacion": "No volver a ese formato."
+   },
    "hecho_por": "rutina carruseles 26/12 noche"
   },
   {
@@ -4378,6 +4412,201 @@
    "evaluado": false,
    "resultado": null,
    "hecho_por": "rutina carruseles 29/12 noche"
+  },
+  {
+   "fecha_publicacion": "2026-12-29",
+   "hora": "17:33",
+   "marca": "niko",
+   "formato": "NOTICIA",
+   "titular": "EN SAN JUAN: Un fabricante vende sus sandalias al costo: 2 pares por $50.000",
+   "hecho_por": "chat con Martín (no por la tarea)",
+   "fotos": [
+    "cuadros de videos de Martín en el local (sandalias croco negra/blanca, frente del local, sandalias en mano)"
+   ],
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-29/niko-noticia/",
+   "instagram_url": "https://www.instagram.com/p/Dhi8h9Znqh3/",
+   "evaluado": true,
+   "resultado": {
+    "evaluado_el": "2026-12-30",
+    "ig": {
+     "vistas": 77146,
+     "alcance": 44272,
+     "me_gusta": 558,
+     "comentarios": 8,
+     "guardados": 64,
+     "compartidos": 249,
+     "follows": 61
+    },
+    "total_aprox_ig_fb_tt": "~111.000 vistas en 7 h (dato de Martín)",
+    "veredicto": "GANADOR (alcance IG ~19x la mediana de carruseles Niko viejos ~2.300)",
+    "observacion": "El carrusel de la misma promo a las 12:30 con fotos de sesión y consignas hizo ~12.800.",
+    "hipotesis": "Titular-noticia en 3ra persona con lugar + precio + Martín real en el local genera compartidos (249) y alcance a no seguidores.",
+    "recomendacion": "Formato base para las dos marcas; testear una variable por vez."
+   }
+  },
+  {
+   "fecha_publicacion": "2026-12-31",
+   "hora": "10:00",
+   "marca": "niko",
+   "formato": "NOTICIA",
+   "titular": "EN SAN JUAN Y SAN LUIS: Hoy es el último día de las sandalias a 2 pares por $50.000",
+   "titulares_puntuados": [
+    {
+     "texto": "EN SAN JUAN Y SAN LUIS: Hoy es el último día de las sandalias a 2 pares por $50.000",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "total": 19,
+     "elegido": true
+    },
+    {
+     "texto": "EN SAN JUAN: Un fabricante termina hoy su venta de sandalias al costo: 2 pares por $50.000",
+     "claridad": 4,
+     "curiosidad": 5,
+     "especificidad": 5,
+     "credibilidad": 4,
+     "total": 18,
+     "nota": "demasiado parecido al titular del 29/12"
+    },
+    {
+     "texto": "31 DE DICIEMBRE: Último día para llevar 2 pares de sandalias por $50.000",
+     "claridad": 5,
+     "curiosidad": 3,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "total": 18
+    },
+    {
+     "texto": "EN 4 LOCALES: Hoy cierra el 2x$50.000 en sandalias",
+     "claridad": 4,
+     "curiosidad": 3,
+     "especificidad": 4,
+     "credibilidad": 5,
+     "total": 16
+    },
+    {
+     "texto": "HOY A LA NOCHE: Se termina el 2x$50.000 en sandalias de Niko",
+     "claridad": 4,
+     "curiosidad": 3,
+     "especificidad": 4,
+     "credibilidad": 5,
+     "total": 16,
+     "nota": "implica horario de local en feriado: descartado"
+    }
+   ],
+   "placas": [
+    "1 Martín con sandalia marrón (titular)",
+    "2 cartel real '2X $50.000 promoción válida hasta el 31/12' + direcciones SJ/SL + niko.ar",
+    "3 pared de sandalias en promo: plataforma, bajitas, hebillas, 35 al 40",
+    "4 Martín con sandalia negra: cada par $25.000 + escribime al 264 567-8350"
+   ],
+   "fuentes": {
+    "promo_y_fecha": "Tiendanube Niko: promoción 'Sandalias 2x1' categoría 'SANDALIAS 2x$50.000', 27/12 a 31/12 23:59 (leído 30/12 22:40); cartel en local (video Drive Niko 3/Semana 28-dic, 28/12); short de Martín programado 31/12 'Hoy termina el 2x50'",
+    "talles": "Tiendanube categoría 2x$50.000: variantes en stock 35 a 40 (y algunos de niña 21-29)",
+    "locales": "instrucción de la tarea (Tucumán 40 sur, Rivadavia 255 este, Zalazar 791 oeste, San Martín 657 SL)",
+    "telefono": "placa 4 del ganador del 29/12 hecho con Martín",
+    "precio_por_par": "50.000/2"
+   },
+   "variable_testeada": "HORA (10:00 vs 17:33 del ganador), manteniendo titular con lugar + precio y Martín en portada. Además es día de cierre de promo.",
+   "fotos": [
+    "video repo videos/2026-12-26/sandalias-reto-un-minuto.mp4 seg 10 (portada) y seg 19 (placa 4)",
+    "Drive Niko 3/Semana 28 dic VID_20261228_112246.mp4 1YGQt2V_prOSBEwVq5JdkjejWu75bP4Oy seg 0.5 (cartel) y seg 12.5 (pared)"
+   ],
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-31/niko/",
+   "metricool": {
+    "id": 495349983,
+    "uuid": "-6378601444171759342",
+    "hora": "10:00",
+    "providers": [
+     "instagram",
+     "facebook",
+     "tiktok"
+    ]
+   },
+   "evaluado": false,
+   "hecho_por": "tarea nocturna"
+  },
+  {
+   "fecha_publicacion": "2026-12-31",
+   "hora": "12:30",
+   "marca": "vialola",
+   "formato": "NOTICIA",
+   "titular": "DE SAN JUAN A TODO EL PAÍS: Una familia sanjuanina fabrica sus sandalias y las envía gratis desde $100.000",
+   "titulares_puntuados": [
+    {
+     "texto": "DE SAN JUAN A TODO EL PAÍS: Una familia sanjuanina fabrica sus sandalias y las envía gratis desde $100.000",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "total": 19,
+     "elegido": true
+    },
+    {
+     "texto": "Hecha en San Juan: así es la sandalia que una familia fabrica y vende solo online",
+     "claridad": 4,
+     "curiosidad": 4,
+     "especificidad": 3,
+     "credibilidad": 5,
+     "total": 16
+    },
+    {
+     "texto": "EN SAN JUAN: Una familia fabrica sandalias y no tiene local: vende solo por internet",
+     "claridad": 4,
+     "curiosidad": 5,
+     "especificidad": 3,
+     "credibilidad": 4,
+     "total": 16
+    },
+    {
+     "texto": "DE SAN JUAN A TODO EL PAÍS: Sandalias de fábrica sanjuanina con envío gratis",
+     "claridad": 4,
+     "curiosidad": 3,
+     "especificidad": 4,
+     "credibilidad": 5,
+     "total": 16
+    },
+    {
+     "texto": "Una marca sanjuanina sin local manda sandalias a todo el país",
+     "claridad": 4,
+     "curiosidad": 4,
+     "especificidad": 2,
+     "credibilidad": 5,
+     "total": 15
+    }
+   ],
+   "placas": [
+    "1 Valentina sentada junto al agua, slide blanca con tachas (titular)",
+    "2 detalle slide con tachas: no tienen local, solo online en vialola.com.ar",
+    "3 Valentina de pie (fardos): chatas, plataforma, hebillas, tachas, hechas en San Juan",
+    "4 detalle sandalia negra con hebilla: mirá todos los modelos en vialola.com.ar"
+   ],
+   "fuentes": {
+    "marca_familia_sanjuan_online": "instrucción de la tarea (marca propia fabricada en San Juan por la familia, solo online)",
+    "envio_gratis": "beneficio permanente indicado en la tarea; Tiendanube Niko también tiene 'Envío gratis desde $100.000' activo. vialola.com.ar no se pudo leer (WebFetch sin permiso, curl bloqueado)",
+    "tipos_de_modelo": "fotos de la sesión Valentina Fontt"
+   },
+   "variable_testeada": "TITULAR SIN PRECIO DE PRODUCTO (dato fuerte = envío gratis + hecho en San Juan) y sin persona conocida; primer NOTICIA de VL.",
+   "fotos": [
+    "Valentina Fontt #35 1T_RGt7MQ7MNm1uVSuUxPy9UWWpyRxSlj",
+    "Valentina Fontt #38 1ZuRl0uWKtjowwKiJxpibztKP3XEwKOtd",
+    "Valentina Fontt #82 1QuyHJXkusKhTcPKuJGCubmjfW4p1bqgg",
+    "Valentina Fontt #89 1084mUT46kTkb-DExgfyW54NvBCzOkUbI"
+   ],
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2026-12-31/vialola/",
+   "metricool": {
+    "id": 495350003,
+    "uuid": "407555479983509357",
+    "hora": "12:30",
+    "providers": [
+     "instagram",
+     "facebook",
+     "tiktok"
+    ]
+   },
+   "evaluado": false,
+   "hecho_por": "tarea nocturna"
   }
  ],
  "instrucciones_martin": [
@@ -4387,7 +4616,8 @@
   "18/11/2026 (Martín): agregó la carpeta 'China' en Drive (id 1LkAk0FGfAS52J5UROTJjjSWaygaySzxQ, dueño nikocalzados@gmail.com) como fuente de material para editar. Contenido (revisado 18/11): viaje de mayo 2025, 4 JPG + 84 videos cortos: selfies de Martín, ferias/showrooms de calzado, muestrarios de materiales (cueros, texturas, animal print, charol), avíos/tiras/bijou, fábrica y depósito, Gran Muralla y Ciudad Prohibida. Sirve para carruseles 'detrás de escena' (POV/storytelling). NO usar el muestrario con monograma tipo LV (lista#30). Martín confirmó (18/11): usarla SÓLO para Niko, como relato de viaje de compras ('Viajamos a China a elegir materiales y modelos para esta temporada'), sin afirmar qué producto puntual vino de ahí. No usar en Via Lola.",
   "20/11/2026 (Martín): sumó 2 sesiones nuevas de Via Lola (sandalias, con modelo; los videos ya traen la marca VIA LOLA) dentro de 'NIKO - PARA EDITAR': 'SESION PRIMAVERA CANDELA JOFRE' id 1yKtsDiMJXE75b2etvadVPfFptil3otCY (121 JPEG + 15 MOV, fondos rojos/parque) y 'SESION PRIMAVERA VALENTINA FONTT' id 1qVscQV0jjljXCWKNyBxgfSJ0lnzQxI5n (92 JPEG + 15 MP4, salón/jardín). Usarlas con prioridad en Via Lola (y en Niko, sin repetir formato ni portada) como material nuevo; registrar fotos y videos por fileId igual que Luz/Lali. Las JPEG de WhatsApp pueden venir en menor resolución: verificar tamaño ≥1080 px de ancho antes de usarlas a pantalla completa. 'Sesion snakers Candela Jofre' (1mdWUXyRzIjjoLAYjbyjAp6LJ4KzMiisZ) sigue vacía.",
   "20/11/2026 (Martín): la carpeta vacía 'Sesion snakers Candela Jofre' (1mdWUXyRzIjjoLAYjbyjAp6LJ4KzMiisZ) se elimina (era duplicada); ya no revisarla. La sesión de Candela Jofre es 'SESION PRIMAVERA CANDELA JOFRE'. También se mandó a la papelera la carpeta vacía 'Carruseles Cyber NUEVOS (subir acá)'.",
-  "21/11/2026 (Martín): aprobó cambiar el horario de Via Lola. Desde el 22/11 el carrusel de Via Lola sale a las 12:30 (IG) y 12:31 (FB/TT) en lugar de 20:45/20:46. Si getScheduledPosts muestra un post de la agencia (no draft) entre 12:00 y 13:30, mover el nuestro a 15:00/15:01. Niko sigue a las 20:00. Evaluar el cambio vs los de 20:45 (mediana nuestra ~300)."
+  "21/11/2026 (Martín): aprobó cambiar el horario de Via Lola. Desde el 22/11 el carrusel de Via Lola sale a las 12:30 (IG) y 12:31 (FB/TT) en lugar de 20:45/20:46. Si getScheduledPosts muestra un post de la agencia (no draft) entre 12:00 y 13:30, mover el nuestro a 15:00/15:01. Niko sigue a las 20:00. Evaluar el cambio vs los de 20:45 (mediana nuestra ~300).",
+  "30/12/2026 (Martín): 'necesito que cambiemos la estrategia de carruseles... el que subimos hoy ya lleva más de 70 mil vistas'. Desde ahora TODOS los carruseles de Niko y Via Lola van en FORMATO NOTICIA (molde carruseles/molde-noticia/armar.py): 4-5 placas 1080x1350, foto real arriba (2/3) sin nada encima + franja lisa con Inter; placa 1 titular-noticia en 3ra persona con lugar y dato fuerte; 2 cuándo/dónde; 3 qué hay; 4 producto + UNA invitación. Caption con humor revelando la marca ('Soy yo' en Niko). Prohibido: esto o esto, team A/B, comentá 1-4, guías de looks, cábalas, POV, checklists, miniaturas, círculos, cajas de color sobre foto, slides de video, recortes sobre desenfocado, imitar medios, 'urgente'. Via Lola 12:30 diario (15:00 si ya hay post 12:00-13:30); Niko 17:30 día por medio (10:00 si es el último día de una promo). Datos siempre verificados esa noche. Manda sobre referentes, tendencias_semana e instrucciones anteriores."
  ],
  "referentes": {
   "fecha": "2026-12-06",
@@ -4426,6 +4656,6 @@
  "material_restante": {
   "fecha": "2026-12-29",
   "candela_dic_sin_usar": "Ninguna JPG sin usar (#25 usada 26/12). Todo Candela dic usado al menos una vez.",
-  "nota": "Quedan sesiones viejas (Candela primavera, Valentina, Luz, Lali) y Candela dic para interiores/portadas a +14 días, ya muy vistas. Carpeta FRANCISCO (15/12) en NIKO - PARA EDITAR está vacía. Pedir sesión nueva (pileta/enero, zapatillas, video en el local con producto). 24/12: sin sesiones nuevas en Drive (FRANCISCO sigue vacía). Candela primavera tiene portadas frescas para Niko (#96, #111 usadas 25/12). 25/12: sin sesiones nuevas (FRANCISCO y snakers vacías). Quedan sólo reusos de interiores; portadas VL disponibles a +14 días. 26/12: sin sesiones nuevas (FRANCISCO y FOTOS PRODUCCIÓN vacías). Candela dic: casi todo usado; portadas VL libres a +14 días desde ~27/12 (las del 12-13/12). 27/12: sin sesiones nuevas (FRANCISCO, snakers y FOTOS PRODUCCIÓN vacías). Candela dic: portadas VL libres a +14 días; quedan ~3-4 días de combinaciones sin repetir portada antes de reciclar fuerte. 28/12: sin sesiones nuevas (FRANCISCO, snakers, FOTOS PRODUCCIÓN VL/Niko vacías). Usadas 29/12 #22,#26,#41,#83,#58 (VL) y #98,#110,#72,#24,#57,#44,#94 (Niko). Quedan ~2-3 días de combinaciones antes de reciclar portadas fuerte. 29/12: sin sesiones nuevas (FRANCISCO, snakers vacías; FOTOS PRODUCCIÓN no lista). Se volvió a Candela primavera (1yKtsDiMJ…): looks casuales de verano (jean, short, encaje blanco, vestido blanco, cargo) con último uso VL a fines de nov → portadas frescas para VL ~5-7 días más (sin usar como portada: #15,#26,#27,#47-#55,#61-#75,#78-#81,#85,#88,#95-#98,#100-#113,#121-#134). Usadas 30/12: #117,#114,#118,#90,#94,#99,#23,#25 + MOV14."
+  "nota": "Quedan sesiones viejas (Candela primavera, Valentina, Luz, Lali) y Candela dic para interiores/portadas a +14 días, ya muy vistas. Carpeta FRANCISCO (15/12) en NIKO - PARA EDITAR está vacía. Pedir sesión nueva (pileta/enero, zapatillas, video en el local con producto). 24/12: sin sesiones nuevas en Drive (FRANCISCO sigue vacía). Candela primavera tiene portadas frescas para Niko (#96, #111 usadas 25/12). 25/12: sin sesiones nuevas (FRANCISCO y snakers vacías). Quedan sólo reusos de interiores; portadas VL disponibles a +14 días. 26/12: sin sesiones nuevas (FRANCISCO y FOTOS PRODUCCIÓN vacías). Candela dic: casi todo usado; portadas VL libres a +14 días desde ~27/12 (las del 12-13/12). 27/12: sin sesiones nuevas (FRANCISCO, snakers y FOTOS PRODUCCIÓN vacías). Candela dic: portadas VL libres a +14 días; quedan ~3-4 días de combinaciones sin repetir portada antes de reciclar fuerte. 28/12: sin sesiones nuevas (FRANCISCO, snakers, FOTOS PRODUCCIÓN VL/Niko vacías). Usadas 29/12 #22,#26,#41,#83,#58 (VL) y #98,#110,#72,#24,#57,#44,#94 (Niko). Quedan ~2-3 días de combinaciones antes de reciclar portadas fuerte. 29/12: sin sesiones nuevas (FRANCISCO, snakers vacías; FOTOS PRODUCCIÓN no lista). Se volvió a Candela primavera (1yKtsDiMJ…): looks casuales de verano (jean, short, encaje blanco, vestido blanco, cargo) con último uso VL a fines de nov → portadas frescas para VL ~5-7 días más (sin usar como portada: #15,#26,#27,#47-#55,#61-#75,#78-#81,#85,#88,#95-#98,#100-#113,#121-#134). Usadas 30/12: #117,#114,#118,#90,#94,#99,#23,#25 + MOV14. 30/12: Valentina Fontt tiene ~25 JPG nunca usadas (6-9,12-16,19,21,34-36,38,41,43,52,59,65,66,69,76,82,87,89,91); usadas 31/12 #35,#38,#82,#89. Drive Niko 3 tiene carpeta 'Semana 28 de diciembre al 02 de enero' con video del cartel 2x$50.000 y pared de sandalias."
  }
 }
