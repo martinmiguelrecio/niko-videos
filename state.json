@@ -35000,6 +35000,24 @@
      "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7725226466622999829",
      "youtube": "https://www.youtube.com/watch?v=Tg03In59S-A"
     }
+   },
+   {
+    "archivo": "reels/personal/2026-12-31_01_dubai_fabrica_desierto.mp4",
+    "origen": "carpeta Dubai (Drive): video_20250428_160243 (16.2-19.0, 12.0-15.0), 160137 (0.2-3.2, 8.5-9.95), 160827 (4.2-7.2, 7.6-10.6, 10.2-13.2); Martín de frente + cuatriciclos y camellos",
+    "texto": "DE LA FÁBRICA / AL DESIERTO | DUBAI | EN CUATRICICLO | Y CAMELLOS / AL COSTADO | ¿CUATRICICLO / O CAMELLO?",
+    "fecha": "2026-12-31",
+    "tipo": "Auto",
+    "modo_instagram": "Trial Reel (SS_PERFORMANCE)",
+    "efectos": "7 cortes de 3 s, títulos DETRÁS de Martín (recorte u2netp) en gancho y cierre, 3 títulos animados delante (fade+slide), zoom push-in/pull-out 10% alternado, whoosh sintético en cortes, color suave, loudnorm -14. Sin subtítulos: no hay voz hablada identificada",
+    "permalink": "https://www.instagram.com/reel/DhnscWYyo5N/",
+    "permalink_instagram": "https://www.instagram.com/reel/DhnscWYyo5N/",
+    "permalink_tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7725511358514531605",
+    "permalink_youtube": "https://www.youtube.com/watch?v=maZWJdm2v6E",
+    "permalinks": {
+     "instagram": "https://www.instagram.com/reel/DhnscWYyo5N/",
+     "tiktok": "https://www.tiktok.com/@martinmiguelrecio/video/7725511358514531605",
+     "youtube": "https://www.youtube.com/watch?v=maZWJdm2v6E"
+    }
    }
   ],
   "nota": "Revisión a 7 días (2026-12-02): comparar vistas, retención y guardados; los mejores pasan a TikTok y YouTube. Sin mención de qué producto vino de China.",
@@ -38702,6 +38720,48 @@
     "desde": 53,
     "hasta": 56,
     "fecha": "2026-12-30"
+   },
+   {
+    "archivo": "video_20250428_160243.mp4",
+    "desde": 16.2,
+    "hasta": 19.0,
+    "fecha": "2026-12-31"
+   },
+   {
+    "archivo": "video_20250428_160137.mp4",
+    "desde": 0.2,
+    "hasta": 3.2,
+    "fecha": "2026-12-31"
+   },
+   {
+    "archivo": "video_20250428_160827.mp4",
+    "desde": 4.2,
+    "hasta": 7.2,
+    "fecha": "2026-12-31"
+   },
+   {
+    "archivo": "video_20250428_160827.mp4",
+    "desde": 7.6,
+    "hasta": 10.6,
+    "fecha": "2026-12-31"
+   },
+   {
+    "archivo": "video_20250428_160827.mp4",
+    "desde": 10.2,
+    "hasta": 13.2,
+    "fecha": "2026-12-31"
+   },
+   {
+    "archivo": "video_20250428_160243.mp4",
+    "desde": 12.0,
+    "hasta": 15.0,
+    "fecha": "2026-12-31"
+   },
+   {
+    "archivo": "video_20250428_160137.mp4",
+    "desde": 8.5,
+    "hasta": 9.95,
+    "fecha": "2026-12-31"
    }
   ],
   "guiones_martin": [
