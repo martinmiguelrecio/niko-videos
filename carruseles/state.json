@@ -4221,8 +4221,38 @@
      "hora": "20:46"
     }
    },
-   "evaluado": false,
-   "resultado": null,
+   "evaluado": true,
+   "resultado": {
+    "evaluado_el": "2026-12-31",
+    "ig": {
+     "vistas": 5287,
+     "alcance": 3006,
+     "me_gusta": 15,
+     "comentarios": 0,
+     "guardados": 5,
+     "compartidos": null,
+     "follows": 0
+    },
+    "fb": {
+     "impresiones": 81,
+     "alcance": 48,
+     "reacciones": 1,
+     "comentarios": 0,
+     "compartidos": 0
+    },
+    "tt": {
+     "vistas": 1753,
+     "me_gusta": 1,
+     "comentarios": 0,
+     "compartidos": 0,
+     "guardados": null
+    },
+    "vs_mediana": "alcance IG 4.0x mediana VL formatos viejos (~750)",
+    "veredicto": "GANADOR (formato viejo)",
+    "observacion": "Esto vs esto taco/chata sacó 3006 de alcance IG y 5 guardados; ese mismo día la agencia también hizo 2507 y el 29/12 1166: fue un día alto para toda la cuenta (semana de Año Nuevo). 0 comentarios.",
+    "hipotesis": "Pregunta práctica del 31 (qué me pongo) en plena semana de fiestas empujó a no seguidores; el formato no explica solo el salto.",
+    "recomendacion": "No volver al formato (manda NOTICIA); sí rescatar que VL rinde con una pregunta útil y fechada: probar titulares NOTICIA con fecha concreta."
+   },
    "hecho_por": "rutina carruseles 27/12 noche"
   },
   {
@@ -4607,6 +4637,88 @@
    },
    "evaluado": false,
    "hecho_por": "tarea nocturna"
+  },
+  {
+   "fecha_publicacion": "2027-01-01",
+   "hora": "12:30",
+   "marca": "vialola",
+   "formato": "NOTICIA",
+   "titular": "HECHA EN SAN JUAN: La sandalia blanca trenzada que una familia fabrica y envía a todo el país",
+   "titulares_puntuados": [
+    {
+     "texto": "HECHA EN SAN JUAN: La sandalia blanca trenzada que una familia fabrica y envía a todo el país",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 4,
+     "credibilidad": 5,
+     "total": 18,
+     "elegido": true
+    },
+    {
+     "texto": "HECHA EN SAN JUAN: Una sandalia blanca trenzada que solo se compra online",
+     "claridad": 4,
+     "curiosidad": 4,
+     "especificidad": 4,
+     "credibilidad": 5,
+     "total": 17
+    },
+    {
+     "texto": "EN SAN JUAN: Una familia fabrica a mano una sandalia trenzada y la vende solo por internet",
+     "claridad": 4,
+     "curiosidad": 5,
+     "especificidad": 4,
+     "credibilidad": 3,
+     "total": 16,
+     "nota": "'a mano' no verificado"
+    },
+    {
+     "texto": "DE SAN JUAN A TODO EL PAÍS: La sandalia blanca trenzada que arranca el 2027",
+     "claridad": 3,
+     "curiosidad": 3,
+     "especificidad": 3,
+     "credibilidad": 5,
+     "total": 14
+    },
+    {
+     "texto": "1 DE ENERO: Una marca sanjuanina arranca el año con su sandalia blanca trenzada",
+     "claridad": 4,
+     "curiosidad": 3,
+     "especificidad": 3,
+     "credibilidad": 4,
+     "total": 14
+    }
+   ],
+   "placas": [
+    "1 Candela sentada en banco de plaza, cargo camuflado + sandalia blanca trenzada (titular)",
+    "2 vista lateral sobre el banco: solo online en vialola.com.ar, envío gratis desde $100.000",
+    "3 detalle: tira trenzada y hebilla al costado, va con cargo, jean y vestido",
+    "4 pies en el banco: en la foto sandalia blanca trenzada con hebilla + buscala en vialola.com.ar"
+   ],
+   "fuentes": {
+    "hecha_en_san_juan_familia_solo_online": "instrucción de la tarea (marca propia fabricada en San Juan por la familia, solo online en vialola.com.ar)",
+    "envio_gratis_100000": "beneficio permanente indicado en la tarea (vialola.com.ar no accesible esta noche: WebFetch sin permiso, curl bloqueado por proxy)",
+    "producto": "visible en las fotos de la sesión Candela primavera; catálogo VL (Nubea VL/Tiendanube) no trae precios por API, por eso sin precio"
+   },
+   "variable_testeada": "TITULAR CENTRADO EN UN SOLO MODELO (vs marca en general el 31/12), sin precio, modelo en portada. Además 1 de enero (feriado).",
+   "fotos": [
+    "Candela primavera #73 1uXFl-D21wXg1_tetRBoi6nGe_QJyalEx (portada)",
+    "#72 1Tz7sUQI2_e8K4u1ri7AjCcwMcL0ujR-b",
+    "#74 1yDigWQXJ7kN5aEff5RkKOu9aNFo9LQIK",
+    "#75 10lbxMgecKy9oMzVdPk_WBgBqS3VdGpCE"
+   ],
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2027-01-01/vialola/",
+   "metricool": {
+    "id": 497128444,
+    "uuid": "5386486847540907593",
+    "hora": "12:30",
+    "providers": [
+     "instagram",
+     "facebook",
+     "tiktok"
+    ]
+   },
+   "evaluado": false,
+   "hecho_por": "tarea nocturna"
   }
  ],
  "instrucciones_martin": [
@@ -4656,6 +4768,6 @@
  "material_restante": {
   "fecha": "2026-12-29",
   "candela_dic_sin_usar": "Ninguna JPG sin usar (#25 usada 26/12). Todo Candela dic usado al menos una vez.",
-  "nota": "Quedan sesiones viejas (Candela primavera, Valentina, Luz, Lali) y Candela dic para interiores/portadas a +14 días, ya muy vistas. Carpeta FRANCISCO (15/12) en NIKO - PARA EDITAR está vacía. Pedir sesión nueva (pileta/enero, zapatillas, video en el local con producto). 24/12: sin sesiones nuevas en Drive (FRANCISCO sigue vacía). Candela primavera tiene portadas frescas para Niko (#96, #111 usadas 25/12). 25/12: sin sesiones nuevas (FRANCISCO y snakers vacías). Quedan sólo reusos de interiores; portadas VL disponibles a +14 días. 26/12: sin sesiones nuevas (FRANCISCO y FOTOS PRODUCCIÓN vacías). Candela dic: casi todo usado; portadas VL libres a +14 días desde ~27/12 (las del 12-13/12). 27/12: sin sesiones nuevas (FRANCISCO, snakers y FOTOS PRODUCCIÓN vacías). Candela dic: portadas VL libres a +14 días; quedan ~3-4 días de combinaciones sin repetir portada antes de reciclar fuerte. 28/12: sin sesiones nuevas (FRANCISCO, snakers, FOTOS PRODUCCIÓN VL/Niko vacías). Usadas 29/12 #22,#26,#41,#83,#58 (VL) y #98,#110,#72,#24,#57,#44,#94 (Niko). Quedan ~2-3 días de combinaciones antes de reciclar portadas fuerte. 29/12: sin sesiones nuevas (FRANCISCO, snakers vacías; FOTOS PRODUCCIÓN no lista). Se volvió a Candela primavera (1yKtsDiMJ…): looks casuales de verano (jean, short, encaje blanco, vestido blanco, cargo) con último uso VL a fines de nov → portadas frescas para VL ~5-7 días más (sin usar como portada: #15,#26,#27,#47-#55,#61-#75,#78-#81,#85,#88,#95-#98,#100-#113,#121-#134). Usadas 30/12: #117,#114,#118,#90,#94,#99,#23,#25 + MOV14. 30/12: Valentina Fontt tiene ~25 JPG nunca usadas (6-9,12-16,19,21,34-36,38,41,43,52,59,65,66,69,76,82,87,89,91); usadas 31/12 #35,#38,#82,#89. Drive Niko 3 tiene carpeta 'Semana 28 de diciembre al 02 de enero' con video del cartel 2x$50.000 y pared de sandalias."
+  "nota": "Quedan sesiones viejas (Candela primavera, Valentina, Luz, Lali) y Candela dic para interiores/portadas a +14 días, ya muy vistas. Carpeta FRANCISCO (15/12) en NIKO - PARA EDITAR está vacía. Pedir sesión nueva (pileta/enero, zapatillas, video en el local con producto). 24/12: sin sesiones nuevas en Drive (FRANCISCO sigue vacía). Candela primavera tiene portadas frescas para Niko (#96, #111 usadas 25/12). 25/12: sin sesiones nuevas (FRANCISCO y snakers vacías). Quedan sólo reusos de interiores; portadas VL disponibles a +14 días. 26/12: sin sesiones nuevas (FRANCISCO y FOTOS PRODUCCIÓN vacías). Candela dic: casi todo usado; portadas VL libres a +14 días desde ~27/12 (las del 12-13/12). 27/12: sin sesiones nuevas (FRANCISCO, snakers y FOTOS PRODUCCIÓN vacías). Candela dic: portadas VL libres a +14 días; quedan ~3-4 días de combinaciones sin repetir portada antes de reciclar fuerte. 28/12: sin sesiones nuevas (FRANCISCO, snakers, FOTOS PRODUCCIÓN VL/Niko vacías). Usadas 29/12 #22,#26,#41,#83,#58 (VL) y #98,#110,#72,#24,#57,#44,#94 (Niko). Quedan ~2-3 días de combinaciones antes de reciclar portadas fuerte. 29/12: sin sesiones nuevas (FRANCISCO, snakers vacías; FOTOS PRODUCCIÓN no lista). Se volvió a Candela primavera (1yKtsDiMJ…): looks casuales de verano (jean, short, encaje blanco, vestido blanco, cargo) con último uso VL a fines de nov → portadas frescas para VL ~5-7 días más (sin usar como portada: #15,#26,#27,#47-#55,#61-#75,#78-#81,#85,#88,#95-#98,#100-#113,#121-#134). Usadas 30/12: #117,#114,#118,#90,#94,#99,#23,#25 + MOV14. 30/12: Valentina Fontt tiene ~25 JPG nunca usadas (6-9,12-16,19,21,34-36,38,41,43,52,59,65,66,69,76,82,87,89,91); usadas 31/12 #35,#38,#82,#89. Drive Niko 3 tiene carpeta 'Semana 28 de diciembre al 02 de enero' con video del cartel 2x$50.000 y pared de sandalias. 31/12: sin carpetas nuevas en NIKO - PARA EDITAR ni FOTOS PRODUCCIÓN. Usadas 1/1 Candela primavera #72,#73,#74,#75 (sandalia blanca trenzada base suela). Ojo: en esa sesión hay DOS sandalias blancas trenzadas (base suela #72-#75 y plataforma blanca #63-#71): no mezclarlas en un mismo carrusel. Niko: 1/1 sin carrusel (último 31/12 10:00); próximo Niko 2/1 17:30, ya sin 2x$50.000."
  }
 }
