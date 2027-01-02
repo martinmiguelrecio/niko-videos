@@ -4315,8 +4315,26 @@
      "hora": "20:46"
     }
    },
-   "evaluado": false,
-   "resultado": null,
+   "evaluado": true,
+   "resultado": {
+    "evaluado_el": "2027-01-01",
+    "ig": {
+     "url": "https://www.instagram.com/p/DhjSjXlD_X9/",
+     "vistas": 823,
+     "alcance": 423,
+     "me_gusta": 4,
+     "comentarios": 0,
+     "guardados": 3,
+     "compartidos": 1,
+     "follows": 0
+    },
+    "fb_tt": "no relevado esta noche",
+    "vs_mediana": "alcance 0.56x mediana VL formatos viejos (~750)",
+    "veredicto": "FLOJO",
+    "observacion": "Cábala de colores a las 20:45: 423 de alcance. El NOTICIA de VL del 31/12 12:30 ya lleva 4.417 de alcance en 1 día.",
+    "hipotesis": "Las cábalas/consignas no viajan fuera de seguidores; el formato noticia sí.",
+    "recomendacion": "Formato descartado por la estrategia del 30/12; seguir con NOTICIA."
+   },
    "hecho_por": "rutina carruseles 28/12 noche"
   },
   {
@@ -4372,8 +4390,26 @@
     "uuid": "3146277872929685768",
     "hora": "12:30"
    },
-   "evaluado": false,
-   "resultado": null,
+   "evaluado": true,
+   "resultado": {
+    "evaluado_el": "2027-01-01",
+    "ig": {
+     "url": "https://www.instagram.com/p/DhiZ7d-nokG/",
+     "vistas": 8087,
+     "alcance": 4097,
+     "me_gusta": 38,
+     "comentarios": 0,
+     "guardados": 8,
+     "compartidos": 33,
+     "follows": 7
+    },
+    "fb_tt": "no relevado esta noche",
+    "vs_mediana": "alcance 1.78x mediana Niko formatos viejos (~2.300)",
+    "veredicto": "NORMAL",
+    "observacion": "Misma promo 2x$50.000 con fotos de sesión: 4.097 de alcance vs 82.549 del NOTICIA del mismo día (20x).",
+    "hipotesis": "Con la misma oferta, el titular-noticia con Martín real multiplica el alcance; la promo sola no alcanza.",
+    "recomendacion": "Mantener NOTICIA; testear una variable por vez."
+   },
    "hecho_por": "rutina carruseles 28/12 noche"
   },
   {
@@ -4719,6 +4755,172 @@
    },
    "evaluado": false,
    "hecho_por": "tarea nocturna"
+  },
+  {
+   "fecha_publicacion": "2027-01-02",
+   "hora": "12:30",
+   "marca": "vialola",
+   "formato": "NOTICIA",
+   "titular": "FABRICADA EN SAN JUAN: La sandalia negra de tiras cruzadas que se envía gratis a todo el país desde $100.000",
+   "titulares_puntuados": [
+    {
+     "texto": "FABRICADA EN SAN JUAN: La sandalia negra de tiras cruzadas que se envía gratis a todo el país desde $100.000",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "total": 19,
+     "elegido": true
+    },
+    {
+     "texto": "HECHA EN SAN JUAN: La sandalia negra de tiras cruzadas que una familia fabrica y vende solo online",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 4,
+     "credibilidad": 5,
+     "total": 18,
+     "nota": "repite estructura del 1/1"
+    },
+    {
+     "texto": "Una familia sanjuanina fabrica esta sandalia negra y la manda sin costo a todo el país desde $100.000",
+     "claridad": 4,
+     "curiosidad": 4,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "total": 18
+    },
+    {
+     "texto": "SANDALIA NEGRA HECHA EN SAN JUAN: con hebilla, tiras cruzadas y envío gratis desde $100.000",
+     "claridad": 4,
+     "curiosidad": 3,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "total": 17
+    },
+    {
+     "texto": "EN ENERO: La sandalia negra que se fabrica en San Juan y combina con todo",
+     "claridad": 3,
+     "curiosidad": 3,
+     "especificidad": 2,
+     "credibilidad": 4,
+     "total": 12,
+     "nota": "'combina con todo' es opinión"
+    }
+   ],
+   "placas": [
+    "1 Valentina sentada contra pared, vestido negro, sandalia negra tiras cruzadas (titular)",
+    "2 Valentina apoyada en la pared: solo online en vialola.com.ar, envío gratis desde $100.000",
+    "3 detalle en el pasto: hebilla al tobillo y dos tiras cruzadas, suela baja, familia sanjuanina",
+    "4 Valentina de pie en jardín: en la foto sandalia negra + buscala en vialola.com.ar"
+   ],
+   "fuentes": {
+    "hecha_en_san_juan_familia_solo_online": "instrucción de la tarea",
+    "envio_gratis_100000": "beneficio permanente indicado en la tarea (vialola.com.ar no accesible: WebFetch sin permiso; Nubea VL 401)",
+    "producto": "visible en fotos sesión Valentina Fontt (mismo modelo en #7, #9, #12, #14)"
+   },
+   "variable_testeada": "DATO NUMÉRICO EN EL TITULAR (envío gratis desde $100.000) + producto negro (vs 1/1 sin número, sandalia blanca). Portada sin cara visible.",
+   "fotos": [
+    "Valentina Fontt #14 1daT1WA1aep6_Kxr8hX5slr9eSHkO8rgF (portada)",
+    "#9 1-iILQI6VHGMKYS4-5GcEUByUS-F90ffV",
+    "#12 1UTmd821ZEkzMY2jKgoqbEo18O6oDAeHQ",
+    "#7 1psvgN7CAQmTBM1rno1FpaPNZ0VBKrX4E"
+   ],
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2027-01-02/vialola/",
+   "metricool": {
+    "id": 498718171,
+    "uuid": "542126228998081214",
+    "hora": "12:30",
+    "providers": [
+     "instagram",
+     "facebook",
+     "tiktok"
+    ]
+   },
+   "evaluado": false,
+   "hecho_por": "tarea nocturna"
+  },
+  {
+   "fecha_publicacion": "2027-01-02",
+   "hora": "17:30",
+   "marca": "niko",
+   "formato": "NOTICIA",
+   "titular": "EN SAN JUAN Y SAN LUIS: Para Reyes: zapatillas de chicos, 2 pares por $70.000",
+   "titulares_puntuados": [
+    {
+     "texto": "EN SAN JUAN Y SAN LUIS: Para Reyes: zapatillas de chicos, 2 pares por $70.000",
+     "claridad": 5,
+     "curiosidad": 4,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "total": 19,
+     "elegido": true
+    },
+    {
+     "texto": "REYES EN SAN JUAN: Un comercio baja sus zapatillas de chicos a 2 pares por $70.000",
+     "claridad": 4,
+     "curiosidad": 5,
+     "especificidad": 5,
+     "credibilidad": 4,
+     "total": 18
+    },
+    {
+     "texto": "HASTA EL 5 DE ENERO: Zapatillas Campus de chicos a 2 por $70.000",
+     "claridad": 5,
+     "curiosidad": 3,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "total": 18
+    },
+    {
+     "texto": "PARA REYES: Zapatillas de chicos de $44.999 salen 2 por $70.000",
+     "claridad": 4,
+     "curiosidad": 4,
+     "especificidad": 5,
+     "credibilidad": 5,
+     "total": 18
+    },
+    {
+     "texto": "EN SAN JUAN: Un zapatero arma el regalo de Reyes: 2 pares de zapatillas por $70.000",
+     "claridad": 4,
+     "curiosidad": 4,
+     "especificidad": 4,
+     "credibilidad": 4,
+     "total": 16
+    }
+   ],
+   "placas": [
+    "1 Martín (boca) con Campus blanca/verde en el local, fondo de estantes (titular)",
+    "2 Campus blanca/azul: hasta el martes 5 de enero, locales SJ y SL y niko.ar",
+    "3 Campus blanca/rosa: talles 27 al 34, blancas con rosa/verde/azul, blancas y negras",
+    "4 Campus negra: $44.999 el par + escribime al 264 567-8350"
+   ],
+   "fuentes": {
+    "promo": "Tiendanube Niko promoción 'Campus 2x70.000 Reyes' (LITHE CAMPUS LTP26-216 y LTP25-215), 01/01 a 05/01 23:59, leído 01/01 22:35; caption de Martín en short Niko programado 2/1 11:00 '2x$70.000 hasta el martes 5/1'",
+    "precio_par": "Tiendanube $44.999 (y cartel en local 'precio normal $44.999')",
+    "talles_colores": "Tiendanube: 27 a 34; LTP26-216 negro, blanco, blanco azul, blanco verde, blanco rosa; LTP25-215 negro con tiras negras",
+    "locales": "instrucción de la tarea",
+    "telefono": "placa 4 del ganador 29/12 y video de Reyes de Martín"
+   },
+   "variable_testeada": "NUEVA PROMO (chicos/Reyes) con portada de producto en mano de Martín sin cara completa; misma hora que el ganador (17:30).",
+   "fotos": [
+    "repo fotos/campus/f-verde-1.jpg (portada, recorte sin carteles)",
+    "fotos/campus/f-azul-2.jpg",
+    "fotos/campus/f-rosa-2.jpg",
+    "fotos/campus/f-negronegro-2.jpg"
+   ],
+   "url_base": "https://github.com/martinmiguelrecio/niko-videos/raw/main/carruseles/2027-01-02/niko/",
+   "metricool": {
+    "id": 498718197,
+    "uuid": "-6633227447869880298",
+    "hora": "17:30",
+    "providers": [
+     "instagram",
+     "facebook",
+     "tiktok"
+    ]
+   },
+   "evaluado": false,
+   "hecho_por": "tarea nocturna"
   }
  ],
  "instrucciones_martin": [
@@ -4766,8 +4968,11 @@
   }
  },
  "material_restante": {
-  "fecha": "2026-12-29",
+  "fecha": "2027-01-01",
   "candela_dic_sin_usar": "Ninguna JPG sin usar (#25 usada 26/12). Todo Candela dic usado al menos una vez.",
-  "nota": "Quedan sesiones viejas (Candela primavera, Valentina, Luz, Lali) y Candela dic para interiores/portadas a +14 días, ya muy vistas. Carpeta FRANCISCO (15/12) en NIKO - PARA EDITAR está vacía. Pedir sesión nueva (pileta/enero, zapatillas, video en el local con producto). 24/12: sin sesiones nuevas en Drive (FRANCISCO sigue vacía). Candela primavera tiene portadas frescas para Niko (#96, #111 usadas 25/12). 25/12: sin sesiones nuevas (FRANCISCO y snakers vacías). Quedan sólo reusos de interiores; portadas VL disponibles a +14 días. 26/12: sin sesiones nuevas (FRANCISCO y FOTOS PRODUCCIÓN vacías). Candela dic: casi todo usado; portadas VL libres a +14 días desde ~27/12 (las del 12-13/12). 27/12: sin sesiones nuevas (FRANCISCO, snakers y FOTOS PRODUCCIÓN vacías). Candela dic: portadas VL libres a +14 días; quedan ~3-4 días de combinaciones sin repetir portada antes de reciclar fuerte. 28/12: sin sesiones nuevas (FRANCISCO, snakers, FOTOS PRODUCCIÓN VL/Niko vacías). Usadas 29/12 #22,#26,#41,#83,#58 (VL) y #98,#110,#72,#24,#57,#44,#94 (Niko). Quedan ~2-3 días de combinaciones antes de reciclar portadas fuerte. 29/12: sin sesiones nuevas (FRANCISCO, snakers vacías; FOTOS PRODUCCIÓN no lista). Se volvió a Candela primavera (1yKtsDiMJ…): looks casuales de verano (jean, short, encaje blanco, vestido blanco, cargo) con último uso VL a fines de nov → portadas frescas para VL ~5-7 días más (sin usar como portada: #15,#26,#27,#47-#55,#61-#75,#78-#81,#85,#88,#95-#98,#100-#113,#121-#134). Usadas 30/12: #117,#114,#118,#90,#94,#99,#23,#25 + MOV14. 30/12: Valentina Fontt tiene ~25 JPG nunca usadas (6-9,12-16,19,21,34-36,38,41,43,52,59,65,66,69,76,82,87,89,91); usadas 31/12 #35,#38,#82,#89. Drive Niko 3 tiene carpeta 'Semana 28 de diciembre al 02 de enero' con video del cartel 2x$50.000 y pared de sandalias. 31/12: sin carpetas nuevas en NIKO - PARA EDITAR ni FOTOS PRODUCCIÓN. Usadas 1/1 Candela primavera #72,#73,#74,#75 (sandalia blanca trenzada base suela). Ojo: en esa sesión hay DOS sandalias blancas trenzadas (base suela #72-#75 y plataforma blanca #63-#71): no mezclarlas en un mismo carrusel. Niko: 1/1 sin carrusel (último 31/12 10:00); próximo Niko 2/1 17:30, ya sin 2x$50.000."
+  "nota": "Quedan sesiones viejas (Candela primavera, Valentina, Luz, Lali) y Candela dic para interiores/portadas a +14 días, ya muy vistas. Carpeta FRANCISCO (15/12) en NIKO - PARA EDITAR está vacía. Pedir sesión nueva (pileta/enero, zapatillas, video en el local con producto). 24/12: sin sesiones nuevas en Drive (FRANCISCO sigue vacía). Candela primavera tiene portadas frescas para Niko (#96, #111 usadas 25/12). 25/12: sin sesiones nuevas (FRANCISCO y snakers vacías). Quedan sólo reusos de interiores; portadas VL disponibles a +14 días. 26/12: sin sesiones nuevas (FRANCISCO y FOTOS PRODUCCIÓN vacías). Candela dic: casi todo usado; portadas VL libres a +14 días desde ~27/12 (las del 12-13/12). 27/12: sin sesiones nuevas (FRANCISCO, snakers y FOTOS PRODUCCIÓN vacías). Candela dic: portadas VL libres a +14 días; quedan ~3-4 días de combinaciones sin repetir portada antes de reciclar fuerte. 28/12: sin sesiones nuevas (FRANCISCO, snakers, FOTOS PRODUCCIÓN VL/Niko vacías). Usadas 29/12 #22,#26,#41,#83,#58 (VL) y #98,#110,#72,#24,#57,#44,#94 (Niko). Quedan ~2-3 días de combinaciones antes de reciclar portadas fuerte. 29/12: sin sesiones nuevas (FRANCISCO, snakers vacías; FOTOS PRODUCCIÓN no lista). Se volvió a Candela primavera (1yKtsDiMJ…): looks casuales de verano (jean, short, encaje blanco, vestido blanco, cargo) con último uso VL a fines de nov → portadas frescas para VL ~5-7 días más (sin usar como portada: #15,#26,#27,#47-#55,#61-#75,#78-#81,#85,#88,#95-#98,#100-#113,#121-#134). Usadas 30/12: #117,#114,#118,#90,#94,#99,#23,#25 + MOV14. 30/12: Valentina Fontt tiene ~25 JPG nunca usadas (6-9,12-16,19,21,34-36,38,41,43,52,59,65,66,69,76,82,87,89,91); usadas 31/12 #35,#38,#82,#89. Drive Niko 3 tiene carpeta 'Semana 28 de diciembre al 02 de enero' con video del cartel 2x$50.000 y pared de sandalias. 31/12: sin carpetas nuevas en NIKO - PARA EDITAR ni FOTOS PRODUCCIÓN. Usadas 1/1 Candela primavera #72,#73,#74,#75 (sandalia blanca trenzada base suela). Ojo: en esa sesión hay DOS sandalias blancas trenzadas (base suela #72-#75 y plataforma blanca #63-#71): no mezclarlas en un mismo carrusel. Niko: 1/1 sin carrusel (último 31/12 10:00); próximo Niko 2/1 17:30, ya sin 2x$50.000. 1/1: Drive Niko 3 'Semana 28 dic' tiene 4 videos nuevos del 31/12 (zapatillas de hombre en mano frente a la pared del local: slip-on azul, urbanas negras/marrones/blancas; sin carteles). Usadas 2/1 Valentina #14,#9,#12,#7 (sandalia negra tiras cruzadas) y fotos/campus (Lithe Campus). Ojo: las fotos de Campus tienen carteles '2X $69.999/$79.999/$29.999' en los bordes: recortar. Próximo Niko 4/1 17:30 (5/1 es último día de Campus 2x$70.000: si se hace el 5/1 va 10:00)."
+ },
+ "lecturas_tempranas": {
+  "2027-01-01": "Lecturas tempranas IG (no evaluadas, <3 días): Niko NOTICIA 31/12 10:00 (DhnSgOdlTWc) 7.026 vistas / 4.443 alcance en ~1,5 días; VL NOTICIA 31/12 12:30 (Dhnjfd8oNb7) 8.089 vistas / 4.417 alcance (≈5,9x mediana VL vieja). Ganador 29/12 17:33 ya en 140.010 vistas / 82.549 alcance / 462 compartidos en IG."
  }
 }
